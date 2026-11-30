@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Who Decides//RGV decision windows//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:¿Quién decide? — RGV
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VEVENT
+UID:tx-legislature-90th-rs-convenes-2027-01-12@who-decides
+DTSTAMP:20261130T224034Z
+DTSTART:20270112T180000Z
+DTEND:20270112T190000Z
+SUMMARY:[Sin verificar] Se instala la 90.ª Legislatura de Texas (sesión o
+ rdinaria)
+DESCRIPTION:Legislatura de Texas · 90th Legislature\, Regular Session\n\nL
+ as comisiones reciben testimonio público cuando se les turnan los proyect
+ os de ley. Siga las próximas reuniones de comisiones de la Cámara y del 
+ Senado en Texas Legislature Online.\n\nFuente oficial: https://tlc.texas.g
+ ov/docs/legref/Dates-of-Interest.pdf
+URL:https://tlc.texas.gov/docs/legref/Dates-of-Interest.pdf
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Who Decides//RGV decision windows//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Who Decides — RGV
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VEVENT
+UID:port-board-2026-10-20@who-decides
+DTSTAMP:20261130T224034Z
+DTSTART;VALUE=DATE:20261020
+DTEND;VALUE=DATE:20261021
+SUMMARY:[Unverified] Port of Brownsville board meeting
+DESCRIPTION:Port of Brownsville · Regular Board Meeting\n\nPublic comment 
+ ("Public Audience") comes near the start of the meeting. The agenda explai
+ ns how to sign up to speak.\n\nOfficial source: https://www.portofbrownsvi
+ lle.com/wp-content/uploads/2026/10/2026-10-20-Regular-Board-Agenda.pdf
+URL:https://www.portofbrownsville.com/wp-content/uploads/2026/10/2026-10-20
+ -Regular-Board-Agenda.pdf
+END:VEVENT
+END:VCALENDAR

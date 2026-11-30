@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Who Decides//RGV decision windows//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:¿Quién decide? — RGV
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VEVENT
+UID:ferc-2026-11880@who-decides
+DTSTAMP:20261130T224034Z
+DTSTART;VALUE=DATE:20260612
+DTEND;VALUE=DATE:20260613
+SUMMARY:[Sin verificar] FERC publicó un aviso: Ampliación Tren 6 de Rio G
+ rande LNG
+DESCRIPTION:FERC · CP26-532-000\n\nPresente su participación en FERC Onli
+ ne (eComment o eFiling) y cite el número de expediente. Reciba alertas po
+ r correo con eSubscription de FERC. Expediente: CP26-532-000.\n\nFuente of
+ icial: https://www.federalregister.gov/documents/2026/06/12/2026-11880/rio
+ -grande-lng-train-6-llc-notice-of-application-and-establishing-interventio
+ n-deadline
+URL:https://www.federalregister.gov/documents/2026/06/12/2026-11880/rio-gra
+ nde-lng-train-6-llc-notice-of-application-and-establishing-intervention-de
+ adline
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Who Decides//RGV decision windows//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Who Decides — RGV
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VEVENT
+UID:cameron-county-general-election-2026-11-03@who-decides
+DTSTAMP:20261130T224034Z
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20261104
+SUMMARY:[Unverified] Cameron County general election
+DESCRIPTION:Cameron County · November 3\, 2026 General and Special Electio
+ ns\n\nVote on Election Day at your assigned location. Look up your sample 
+ ballot and polling places on the Cameron County Elections page. Early voti
+ ng runs Oct 19–30\, 2026 (Texas Secretary of State).\n\nOfficial source:
+  https://www.cameroncountytx.gov/elections/
+URL:https://www.cameroncountytx.gov/elections/
+END:VEVENT
+END:VCALENDAR

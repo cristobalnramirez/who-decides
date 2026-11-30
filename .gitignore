@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+
+# Raw captures of official pages (used to test the fetchers offline) contain
+# names and contact details of individuals named in notices. They stay local
+# and are never published.
+data/captures/

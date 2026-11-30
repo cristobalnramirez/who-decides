@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Who Decides//RGV decision windows//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Who Decides — RGV
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VEVENT
+UID:ferc-2026-17848@who-decides
+DTSTAMP:20261130T224034Z
+DTSTART;VALUE=DATE:20260901
+DTEND;VALUE=DATE:20260902
+SUMMARY:[Unverified] FERC notice published: Rio Grande LNG Train 6 expansio
+ n
+DESCRIPTION:FERC · CP26-532-000\n\nFile through FERC Online (eComment or e
+ Filing) and cite the docket number. Get email alerts for the docket with F
+ ERC eSubscription. Docket: CP26-532-000.\n\nOfficial source: https://www.f
+ ederalregister.gov/documents/2026/09/01/2026-17848/rio-grande-lng-train-6-
+ llc-notice-of-rescheduled-virtual-scoping-session-for-the-proposed-rio-gra
+ nde
+URL:https://www.federalregister.gov/documents/2026/09/01/2026-17848/rio-gra
+ nde-lng-train-6-llc-notice-of-rescheduled-virtual-scoping-session-for-the-
+ proposed-rio-grande
+END:VEVENT
+END:VCALENDAR

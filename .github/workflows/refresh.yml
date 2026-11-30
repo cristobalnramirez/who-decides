@@ -1,0 +1,83 @@
+# Daily refresh: fetch FERC notices, rebuild the site data, commit if anything changed.
+# This file does nothing until the repository exists on GitHub and Actions is enabled.
+name: Refresh data
+
+on:
+  schedule:
+    - cron: "17 11 * * *"   # daily at 11:17 UTC (5:17 or 6:17 a.m. Central)
+  workflow_dispatch: {}      # lets you run it by hand from the Actions tab
+
+permissions:
+  contents: write            # needed to commit the refreshed data
+
+concurrency:
+  group: refresh-data
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Fetch FERC notices
+        id: ferc
+        # On failure the previous data/sources/ferc.json is kept and the build still runs.
+        continue-on-error: true
+        run: python scripts/fetch_ferc.py
+
+      - name: Collect Port of Brownsville meeting links
+        id: port
+        continue-on-error: true
+        run: python scripts/fetch_port.py
+
+      - name: Report failed sources
+        if: steps.ferc.outcome == 'failure' || steps.port.outcome == 'failure'
+        run: |
+          {
+            echo "### Some sources did not refresh"
+            [ "${{ steps.ferc.outcome }}" = "failure" ] && echo "- FERC (Federal Register API) failed; previous data kept."
+            [ "${{ steps.port.outcome }}" = "failure" ] && echo "- Port of Brownsville Commission page failed; previous data kept. If this repeats, the site may be blocking GitHub. Fallback: capture the page in a browser and run fetch_port.py --html."
+            echo "The public page shows a warning once a source is more than 7 days old."
+          } >> "$GITHUB_STEP_SUMMARY"
+          echo "::warning::One or more sources failed to refresh. See the run summary."
+
+      - name: Build events.json and calendars
+        run: python scripts/build.py
+
+      - name: Commit changes
+        run: |
+          git config user.name "who-decides-bot"
+          git config user.email "who-decides-bot@users.noreply.github.com"
+          # Commit when events change or a source was checked on a new day (at most daily),
+          # so the page's "last checked" date stays true.
+          changed=$(python - <<'PY'
+          import json, subprocess
+          def key(d):
+              # the events, plus the day each source was last checked
+              days = {k: (v.get("checked_at") or "")[:10] for k, v in d.get("sources", {}).items()}
+              return d["events"], days
+          new = key(json.load(open("data/events.json")))
+          try:
+              old = key(json.loads(subprocess.check_output(["git", "show", "HEAD:data/events.json"])))
+          except Exception:
+              old = None
+          print("yes" if new != old else "no")
+          PY
+          )
+          if [ "$changed" = "yes" ]; then
+            git add data docs
+            git commit -m "Refresh data $(date -u +%Y-%m-%d)"
+            git push
+          else
+            echo "No event changes."
+          fi

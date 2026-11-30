@@ -1,0 +1,26 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Who Decides//RGV decision windows//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:¿Quién decide? — RGV
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VEVENT
+UID:ferc-2026-08707-deadline@who-decides
+DTSTAMP:20261130T224034Z
+DTSTART;VALUE=DATE:20260515
+DTEND;VALUE=DATE:20260516
+SUMMARY:[Sin verificar] Fecha límite: Fecha límite para comentar la solic
+ itud de prórroga: Terminal Rio Grande LNG / Trenes 4 y 5 de Rio Grande LN
+ G
+DESCRIPTION:FERC · CP16-454-000\, CP24-70-000\n\nInicia: 2026-05-05\n\nPre
+ sente su participación en FERC Online (eComment o eFiling) y cite el núm
+ ero de expediente. Reciba alertas por correo con eSubscription de FERC. Ex
+ pediente: CP16-454-000\, CP24-70-000.\n\nFuente oficial: https://www.feder
+ alregister.gov/documents/2026/05/05/2026-08707/rio-grande-lng-llc-rio-gran
+ de-lng-train-4-llc-rio-grande-lng-train-5-llc-notice-of-request-for
+URL:https://www.federalregister.gov/documents/2026/05/05/2026-08707/rio-gra
+ nde-lng-llc-rio-grande-lng-train-4-llc-rio-grande-lng-train-5-llc-notice-o
+ f-request-for
+END:VEVENT
+END:VCALENDAR

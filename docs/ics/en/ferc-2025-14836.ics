@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Who Decides//RGV decision windows//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Who Decides — RGV
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VEVENT
+UID:ferc-2025-14836@who-decides
+DTSTAMP:20261130T224034Z
+DTSTART;VALUE=DATE:20250805
+DTEND;VALUE=DATE:20250806
+SUMMARY:[Unverified] FERC notice published: Texas LNG terminal
+DESCRIPTION:FERC · CP16-116-000\n\nFile through FERC Online (eComment or e
+ Filing) and cite the docket number. Get email alerts for the docket with F
+ ERC eSubscription. Docket: CP16-116-000.\n\nOfficial source: https://www.f
+ ederalregister.gov/documents/2025/08/05/2025-14836/texas-lng-brownsville-l
+ lc-notice-of-availability-of-the-final-supplemental-environmental-impact
+URL:https://www.federalregister.gov/documents/2025/08/05/2025-14836/texas-l
+ ng-brownsville-llc-notice-of-availability-of-the-final-supplemental-enviro
+ nmental-impact
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Who Decides//RGV decision windows//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:¿Quién decide? — RGV — Condado de Cameron
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VEVENT
+UID:cameron-county-general-election-2026-11-03@who-decides
+DTSTAMP:20261130T224034Z
+DTSTART;VALUE=DATE:20261103
+DTEND;VALUE=DATE:20261104
+SUMMARY:[Sin verificar] Elección general en el condado de Cameron
+DESCRIPTION:Condado de Cameron · November 3\, 2026 General and Special Ele
+ ctions\n\nVote el día de la elección en su casilla asignada. Consulte su
+  boleta de muestra y los lugares de votación en la página de Elecciones 
+ del condado de Cameron. La votación anticipada es del 19 al 30 de octubre
+  de 2026 (Secretaría de Estado de Texas).\n\nFuente oficial: https://www.
+ cameroncountytx.gov/elections/
+URL:https://www.cameroncountytx.gov/elections/
+END:VEVENT
+END:VCALENDAR

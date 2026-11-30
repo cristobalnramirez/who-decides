@@ -1,0 +1,130 @@
+{
+  "source": "Port of Brownsville Commission page (saved copy: port-commission-2026-11-30.html)",
+  "fetched_at": "2026-11-30T22:24:00Z",
+  "warnings": [],
+  "events": [
+    {
+      "id": "port-board-2026-10-07",
+      "body": "port_brownsville",
+      "docket_or_item": "Regular Board Meeting",
+      "title_en": "Port of Brownsville board meeting",
+      "title_es": "Reunión de la junta del Puerto de Brownsville",
+      "event_type": "meeting",
+      "start_date": "2026-10-07",
+      "deadline_date": null,
+      "how_to_participate_en": "Public comment (\"Public Audience\") comes near the start of the meeting. The agenda explains how to sign up to speak.",
+      "how_to_participate_es": "El comentario público (\"Public Audience\") es al inicio de la reunión. La agenda explica cómo inscribirse para hablar.",
+      "source_url": "https://www.portofbrownsville.com/wp-content/uploads/2026/10/2026-10-07-Amended-Regular-Board-Agenda.pdf",
+      "retrieved_at": "2026-11-30",
+      "needs_review": true,
+      "links": {
+        "agenda": "https://www.portofbrownsville.com/wp-content/uploads/2026/10/2026-10-07-Amended-Regular-Board-Agenda.pdf",
+        "minutes": "https://www.portofbrownsville.com/wp-content/uploads/2026/10/2026-10-07-Minutes.pdf",
+        "video": "https://www.youtube.com/watch?v=41SMq28z1UA",
+        "agenda_original": "https://www.portofbrownsville.com/wp-content/uploads/2026/10/10.7.26-Regular-Board-Agenda.pdf"
+      },
+      "actions": [
+        {
+          "kind": "speak",
+          "label_en": "How to speak at this meeting (agenda)",
+          "label_es": "Cómo hablar en esta reunión (agenda)",
+          "note_en": "The agenda explains how to sign up for Public Audience.",
+          "note_es": "La agenda explica cómo inscribirse para el comentario público.",
+          "url": "https://www.portofbrownsville.com/wp-content/uploads/2026/10/2026-10-07-Amended-Regular-Board-Agenda.pdf"
+        }
+      ],
+      "notes": "Commission page label: \"Amended Agenda 10-07-26\". Commission page label: \"10-7-26\"."
+    },
+    {
+      "id": "port-board-2026-10-20",
+      "body": "port_brownsville",
+      "docket_or_item": "Regular Board Meeting",
+      "title_en": "Port of Brownsville board meeting",
+      "title_es": "Reunión de la junta del Puerto de Brownsville",
+      "event_type": "meeting",
+      "start_date": "2026-10-20",
+      "deadline_date": null,
+      "how_to_participate_en": "Public comment (\"Public Audience\") comes near the start of the meeting. The agenda explains how to sign up to speak.",
+      "how_to_participate_es": "El comentario público (\"Public Audience\") es al inicio de la reunión. La agenda explica cómo inscribirse para hablar.",
+      "source_url": "https://www.portofbrownsville.com/wp-content/uploads/2026/10/2026-10-20-Regular-Board-Agenda.pdf",
+      "retrieved_at": "2026-11-30",
+      "needs_review": true,
+      "links": {
+        "agenda": "https://www.portofbrownsville.com/wp-content/uploads/2026/10/2026-10-20-Regular-Board-Agenda.pdf",
+        "minutes": "https://www.portofbrownsville.com/wp-content/uploads/2026/11/2026-10-20-Minutes.pdf",
+        "video": "https://www.youtube.com/watch?v=2XZStHr5x5g"
+      },
+      "actions": [
+        {
+          "kind": "speak",
+          "label_en": "How to speak at this meeting (agenda)",
+          "label_es": "Cómo hablar en esta reunión (agenda)",
+          "note_en": "The agenda explains how to sign up for Public Audience.",
+          "note_es": "La agenda explica cómo inscribirse para el comentario público.",
+          "url": "https://www.portofbrownsville.com/wp-content/uploads/2026/10/2026-10-20-Regular-Board-Agenda.pdf"
+        }
+      ],
+      "notes": "Commission page label: \"10-20-2026\"."
+    },
+    {
+      "id": "port-board-2026-11-04",
+      "body": "port_brownsville",
+      "docket_or_item": "Regular Board Meeting",
+      "title_en": "Port of Brownsville board meeting",
+      "title_es": "Reunión de la junta del Puerto de Brownsville",
+      "event_type": "meeting",
+      "start_date": "2026-11-04",
+      "deadline_date": null,
+      "how_to_participate_en": "Public comment (\"Public Audience\") comes near the start of the meeting. The agenda explains how to sign up to speak.",
+      "how_to_participate_es": "El comentario público (\"Public Audience\") es al inicio de la reunión. La agenda explica cómo inscribirse para hablar.",
+      "source_url": "https://www.portofbrownsville.com/wp-content/uploads/2026/10/2026-11-04-Regular-Board-Agenda.pdf",
+      "retrieved_at": "2026-11-30",
+      "needs_review": true,
+      "links": {
+        "agenda": "https://www.portofbrownsville.com/wp-content/uploads/2026/10/2026-11-04-Regular-Board-Agenda.pdf",
+        "video": "https://www.youtube.com/watch?v=x3NGziakx2E"
+      },
+      "actions": [
+        {
+          "kind": "speak",
+          "label_en": "How to speak at this meeting (agenda)",
+          "label_es": "Cómo hablar en esta reunión (agenda)",
+          "note_en": "The agenda explains how to sign up for Public Audience.",
+          "note_es": "La agenda explica cómo inscribirse para el comentario público.",
+          "url": "https://www.portofbrownsville.com/wp-content/uploads/2026/10/2026-11-04-Regular-Board-Agenda.pdf"
+        }
+      ],
+      "notes": "Commission page label: \"11-04-2026\"."
+    },
+    {
+      "id": "port-board-2026-11-18",
+      "body": "port_brownsville",
+      "docket_or_item": "Regular Board Meeting",
+      "title_en": "Port of Brownsville board meeting",
+      "title_es": "Reunión de la junta del Puerto de Brownsville",
+      "event_type": "meeting",
+      "start_date": "2026-11-18",
+      "deadline_date": null,
+      "how_to_participate_en": "Public comment (\"Public Audience\") comes near the start of the meeting. The agenda explains how to sign up to speak.",
+      "how_to_participate_es": "El comentario público (\"Public Audience\") es al inicio de la reunión. La agenda explica cómo inscribirse para hablar.",
+      "source_url": "https://www.portofbrownsville.com/wp-content/uploads/2026/11/2026-11-18-Regular-Board-Agenda.pdf",
+      "retrieved_at": "2026-11-30",
+      "needs_review": true,
+      "links": {
+        "agenda": "https://www.portofbrownsville.com/wp-content/uploads/2026/11/2026-11-18-Regular-Board-Agenda.pdf",
+        "video": "https://www.youtube.com/watch?v=2mb5HX-O508"
+      },
+      "actions": [
+        {
+          "kind": "speak",
+          "label_en": "How to speak at this meeting (agenda)",
+          "label_es": "Cómo hablar en esta reunión (agenda)",
+          "note_en": "The agenda explains how to sign up for Public Audience.",
+          "note_es": "La agenda explica cómo inscribirse para el comentario público.",
+          "url": "https://www.portofbrownsville.com/wp-content/uploads/2026/11/2026-11-18-Regular-Board-Agenda.pdf"
+        }
+      ],
+      "notes": "Commission page label: \"11-18-2026\"."
+    }
+  ]
+}

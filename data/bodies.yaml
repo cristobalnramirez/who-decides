@@ -1,0 +1,138 @@
+# Who decides each body, and how far that is from a voter.
+# Every claim needs a citation to an official source. needs_review: true until a
+# person checks the wording against the citations. No names: offices only.
+# Checked against sources 2026-11-30.
+
+bodies:
+
+  ferc:
+    steps: 2
+    electorate_en: Voters nationwide
+    electorate_es: Votantes de todo el país
+    chain:
+      - en: You vote for President and for U.S. senators.
+        es: Usted vota por la presidencia y por los senadores de EE. UU.
+      - en: The President nominates FERC commissioners, and the U.S. Senate confirms them.
+        es: La presidencia nomina a los comisionados de FERC y el Senado de EE. UU. los confirma.
+    deciders_en: Five FERC commissioners serve 5-year terms, and no more than three can belong to the same party.
+    deciders_es: Cinco comisionados de FERC con periodos de 5 años; no más de tres pueden ser del mismo partido.
+    citations:
+      - label: 42 U.S.C. § 7171(b)(1)
+        url: https://www.govinfo.gov/link/uscode/42/7171
+    needs_review: true
+
+  tceq:
+    steps: 2
+    electorate_en: Texas voters
+    electorate_es: Votantes de Texas
+    chain:
+      - en: You vote for governor and for your state senator.
+        es: Usted vota por la gubernatura y por su senador estatal.
+      - en: The governor appoints TCEQ commissioners, and the Texas Senate confirms them.
+        es: La gubernatura nombra a los comisionados de la TCEQ y el Senado de Texas los confirma.
+    deciders_en: Three TCEQ commissioners serve staggered 6-year terms, so one seat opens every two years.
+    deciders_es: Tres comisionados de la TCEQ con periodos escalonados de 6 años; un puesto se abre cada dos años.
+    note_en: >-
+      Uncontested permits can be delegated to TCEQ's executive director, one step
+      further from voters, unless someone requests a contested case hearing. A new
+      governor is installed after the Legislature organizes in January.
+    note_es: >-
+      Los permisos sin impugnación pueden delegarse al director ejecutivo de la
+      TCEQ, un paso más lejos de los votantes, salvo que alguien solicite una
+      audiencia de caso impugnado. Una nueva gubernatura asume el cargo después de
+      que se organiza la Legislatura en enero.
+    citations:
+      - label: Tex. Water Code § 5.052
+        url: https://statutes.capitol.texas.gov/Docs/WA/htm/WA.5.htm#5.052
+      - label: Tex. Water Code § 5.056
+        url: https://statutes.capitol.texas.gov/Docs/WA/htm/WA.5.htm#5.056
+      - label: Tex. Water Code § 5.122
+        url: https://statutes.capitol.texas.gov/Docs/WA/htm/WA.5.htm#5.122
+      - label: Tex. Const. art. IV, § 4
+        url: https://statutes.capitol.texas.gov/Docs/CN/htm/CN.4.htm#4.4
+    needs_review: true
+
+  cameron_county:
+    steps: 1
+    electorate_en: Cameron County voters
+    electorate_es: Votantes del condado de Cameron
+    chain:
+      - en: You vote for your precinct's county commissioner and for county judge.
+        es: Usted vota por el comisionado de su precinto y por el juez del condado.
+    deciders_en: >-
+      Commissioners Court: the county judge, elected countywide, and four
+      commissioners, one per precinct, all serving 4-year terms.
+    deciders_es: >-
+      La Corte de Comisionados: el juez del condado, elegido en todo el condado, y
+      cuatro comisionados, uno por precinto, todos con periodos de 4 años.
+    citations:
+      - label: Tex. Const. art. V, § 18(b)
+        url: https://statutes.capitol.texas.gov/Docs/CN/htm/CN.5.htm#5.18
+      - label: Tex. Const. art. V, § 15
+        url: https://statutes.capitol.texas.gov/Docs/CN/htm/CN.5.htm#5.15
+    needs_review: true
+
+  port_brownsville:
+    steps: 1
+    electorate_en: Voters who live in the Brownsville Navigation District
+    electorate_es: Votantes que viven en el Distrito de Navegación de Brownsville
+    chain:
+      - en: Voters in the navigation district elect the Port's commissioners in May.
+        es: Los votantes del distrito de navegación eligen en mayo a los comisionados del Puerto.
+    deciders_en: >-
+      Five commissioners, one per place. The terms listed on the Port's site run
+      four years.
+    deciders_es: >-
+      Cinco comisionados, uno por puesto. Los periodos que muestra el sitio del
+      Puerto son de cuatro años.
+    citations:
+      - label: Port of Brownsville, BND elections
+        url: https://www.portofbrownsville.com/commission/bnd-election/
+    notes: >-
+      The district's enabling statute was not located on 2026-11-30 (Special
+      District Local Laws Code ch. 5015 did not load). Find and cite it before
+      marking reviewed.
+    needs_review: true
+
+  starbase:
+    steps: 1
+    electorate_en: Voters who live in the City of Starbase
+    electorate_es: Votantes que viven en la Ciudad de Starbase
+    chain:
+      - en: Voters who live in Starbase elect the city commission.
+        es: Los votantes que viven en Starbase eligen a la comisión de la ciudad.
+    deciders_en: A mayor and two commissioners. The first were elected in May 2025.
+    deciders_es: Un alcalde y dos comisionados. Los primeros fueron elegidos en mayo de 2025.
+    note_en: Beach closure orders are issued by the mayor under city ordinance and a Texas Space Commission order.
+    note_es: Las órdenes de cierre de playa las emite el alcalde con base en una ordenanza de la ciudad y una orden de la Comisión Espacial de Texas.
+    citations:
+      - label: City of Starbase, City Commission and Staff
+        url: https://www.starbase.texas.gov/city-commission-and-staff
+      - label: City of Starbase, Beach and Road Access
+        url: https://www.starbase.texas.gov/beach-road-access
+    needs_review: true
+
+  tx_legislature:
+    steps: 1
+    electorate_en: Voters in each district
+    electorate_es: Votantes de cada distrito
+    chain:
+      - en: You vote for your state representative every 2 years and your state senator every 4 years.
+        es: Usted vota por su representante estatal cada 2 años y por su senador estatal cada 4 años.
+    deciders_en: >-
+      Cameron County is in House Districts 35, 37 and 38 and Senate District 27
+      (89th Legislature). New House members take office on the day the regular
+      session convenes.
+    deciders_es: >-
+      El condado de Cameron está en los distritos 35, 37 y 38 de la Cámara y en el
+      distrito 27 del Senado (89.ª Legislatura). Los nuevos miembros de la Cámara
+      asumen el cargo el día en que inicia la sesión ordinaria.
+    citations:
+      - label: Tex. Const. art. III, §§ 3–4
+        url: https://statutes.capitol.texas.gov/Docs/CN/htm/CN.3.htm#3.3
+      - label: Legislative Reference Library, House members by county
+        url: https://lrl.texas.gov/legeLeaders/ceo/ceoByCounty.cfm?chamber=h
+      - label: Legislative Reference Library, Senate members by county
+        url: https://lrl.texas.gov/legeLeaders/ceo/ceoByCounty.cfm?chamber=s
+    notes: District numbers are for the 89th Legislature; confirm for the 90th before launch.
+    needs_review: true

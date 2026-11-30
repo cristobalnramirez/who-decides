@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Who Decides//RGV decision windows//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Who Decides — RGV — Texas Legislature
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VEVENT
+UID:tx-legislature-90th-rs-convenes-2027-01-12@who-decides
+DTSTAMP:20261130T224034Z
+DTSTART:20270112T180000Z
+DTEND:20270112T190000Z
+SUMMARY:[Unverified] 90th Texas Legislature convenes (regular session)
+DESCRIPTION:Texas Legislature · 90th Legislature\, Regular Session\n\nComm
+ ittee hearings take public testimony once bills are referred. Watch upcomi
+ ng House and Senate committee meetings on Texas Legislature Online.\n\nOff
+ icial source: https://tlc.texas.gov/docs/legref/Dates-of-Interest.pdf
+URL:https://tlc.texas.gov/docs/legref/Dates-of-Interest.pdf
+END:VEVENT
+END:VCALENDAR

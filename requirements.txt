@@ -1,0 +1,3 @@
+# Python 3.11+. Two dependencies:
+PyYAML>=6.0        # reads the hand-edited data/manual.yaml (build and FERC fetcher)
+jsonschema>=4.18   # validates every event against schema/event.schema.json before publishing

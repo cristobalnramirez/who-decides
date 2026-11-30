@@ -1,0 +1,709 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Who Decides? ¿Quién decide?</title>
+<meta name="description" content="Deadlines, hearings, and votes where outside projects in the Rio Grande Valley get approved, permitted, financed, or taxed.">
+<style>
+  :root {
+    --ink: #13302e;
+    --ink-soft: #4a615f;
+    --paper: #f7f8f5;
+    --channel: #1f5e5b;
+    --rule: #cfd8d4;
+    --sand: #ebe3d0;
+    --flag: #f0b429;
+    --unverified: #8f3636;
+    --focus: #1f5e5b;
+    --condensed: "Avenir Next Condensed", "Roboto Condensed", "Arial Narrow", "Helvetica Neue", Arial, sans-serif;
+    --text: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --ink: #e4ece9;
+      --ink-soft: #a7b8b4;
+      --paper: #0f1f1e;
+      --channel: #7cc3bd;
+      --rule: #2b4442;
+      --sand: #1c302e;
+      --unverified: #f0a1a1;
+      --focus: #7cc3bd;
+    }
+  }
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; }
+  body {
+    margin: 0;
+    background: var(--paper);
+    color: var(--ink);
+    font: 1rem/1.5 var(--text);
+  }
+  a { color: var(--channel); text-underline-offset: .15em; }
+  :focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+
+  .wrap { max-width: 46rem; margin: 0 auto; padding: 0 1rem 4rem; }
+
+  /* Masthead */
+  header { padding: 1.25rem 0 1.5rem; border-bottom: 3px solid var(--ink); }
+  .topbar { display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+  .lang { display: inline-flex; border: 1.5px solid var(--ink); border-radius: 999px; overflow: hidden; }
+  .lang button {
+    font: 600 .875rem/1 var(--text); color: var(--ink); background: none;
+    border: 0; padding: .45rem .8rem; cursor: pointer; min-height: 2.25rem;
+  }
+  .lang button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+  .updated { font-size: .8125rem; color: var(--ink-soft); }
+  h1 {
+    font: 700 clamp(2.75rem, 13vw, 4.75rem)/.92 var(--condensed);
+    font-stretch: condensed;
+    letter-spacing: -.01em;
+    margin: 1.25rem 0 .75rem;
+  }
+  h1 .other { display: block; color: var(--channel); font-weight: 600; }
+  .lede { max-width: 36rem; margin: 0 0 1rem; font-size: 1.0625rem; }
+  .subscribe { font-size: .9375rem; margin: 0; }
+  .subscribe a { font-weight: 600; }
+  .subscribe small { display: block; color: var(--ink-soft); font-size: .8125rem; margin-top: .2rem; }
+
+  /* Filters */
+  .filters { margin: 1.25rem 0 .25rem; }
+  .filters legend { font-weight: 600; font-size: .875rem; padding: 0; margin-bottom: .5rem; }
+  .filters fieldset { border: 0; padding: 0; margin: 0; }
+  .chips { display: flex; flex-wrap: wrap; gap: .4rem; }
+  .chips button {
+    font: 500 .875rem/1 var(--text); color: var(--ink); background: transparent;
+    border: 1.5px solid var(--rule); border-radius: 999px; padding: .5rem .75rem;
+    cursor: pointer; min-height: 2.25rem;
+  }
+  .chips button[aria-pressed="true"] { border-color: var(--ink); background: var(--ink); color: var(--paper); }
+  .chips .n { opacity: .7; margin-left: .25rem; font-variant-numeric: tabular-nums; }
+  .filters fieldset + fieldset { margin-top: .9rem; }
+  .status {
+    display: inline-block; font: 600 .75rem/1 var(--text); padding: .3rem .5rem; border-radius: 999px;
+    margin-bottom: .4rem; border: 1.5px solid var(--rule); color: var(--ink-soft);
+  }
+  .status.s-open { background: var(--channel); border-color: var(--channel); color: var(--paper); }
+  .status.s-scheduled, .status.s-opens, .status.s-expected { border-color: var(--channel); color: var(--channel); }
+  .status.s-decided { border-color: var(--ink); color: var(--ink); }
+  .soon.calm { background: transparent; color: var(--ink-soft); border: 1.5px solid var(--rule); }
+  .act { margin: .6rem 0 .5rem; }
+  .act-h { font-weight: 700; margin: 0 0 .4rem; font-size: .9375rem; }
+  .act-h .countdown { font-weight: 600; color: var(--channel); margin-left: .35rem; }
+  ul.actions { list-style: none; margin: 0; padding: 0; display: grid; gap: .5rem; max-width: 36rem; }
+  ul.actions a {
+    display: inline-block; font-weight: 600; text-decoration: none; color: var(--paper);
+    background: var(--channel); padding: .55rem .8rem; border-radius: 6px; min-height: 2.25rem;
+  }
+  ul.actions li.k-alerts a, ul.actions li.k-help a, ul.actions li.k-watch a {
+    background: transparent; color: var(--channel); border: 1.5px solid var(--channel);
+  }
+  ul.actions .note { display: block; font-size: .8125rem; color: var(--ink-soft); margin-top: .25rem; }
+  .util { display: flex; flex-wrap: wrap; gap: .25rem 1.25rem; margin: .6rem 0 0; font-size: .875rem; }
+  .util a { color: var(--ink-soft); }
+  .event:target { outline: 3px solid var(--flag); outline-offset: 4px; }
+  /* Distance from your vote */
+  details.chain { margin: 0 0 .5rem; font-size: .875rem; }
+  details.chain summary { cursor: pointer; color: var(--ink-soft); list-style: none; display: inline-flex; align-items: center; gap: .45rem; }
+  details.chain summary::-webkit-details-marker { display: none; }
+  details.chain summary::after { content: "+"; font-weight: 700; color: var(--channel); }
+  details.chain[open] summary::after { content: "−"; }
+  .dots { display: inline-flex; align-items: center; }
+  .dots i { width: .5rem; height: .5rem; border-radius: 50%; background: var(--channel); display: block; }
+  .dots i.end { width: .6rem; height: .6rem; border-radius: 2px; background: var(--ink); }
+  .dots b { width: .8rem; height: 2px; background: var(--channel); display: block; }
+  ol.steps { margin: .5rem 0 .4rem; padding: 0; list-style: none; }
+  ol.steps li { position: relative; padding: 0 0 .5rem 1.25rem; }
+  ol.steps li::before { content: ""; position: absolute; left: .3rem; top: .45rem; width: .45rem; height: .45rem; border-radius: 50%; background: var(--channel); }
+  ol.steps li::after { content: ""; position: absolute; left: .48rem; top: 1rem; bottom: 0; width: 2px; background: var(--rule); }
+  ol.steps li.end::before { border-radius: 2px; background: var(--ink); }
+  ol.steps li.end::after { display: none; }
+  .chain-meta { margin: .1rem 0 .35rem; color: var(--ink-soft); }
+  .chain-cite { margin: 0; color: var(--ink-soft); }
+  .chain-cite a { color: var(--ink-soft); }
+  .body-card { margin: 1rem 0 0; padding: .9rem 1rem; border: 1.5px solid var(--rule); border-radius: 6px; font-size: .9375rem; }
+  .body-card h3 { font: 700 1.125rem/1.2 var(--condensed); font-stretch: condensed; margin: 0 0 .25rem; }
+  .body-card details.chain { font-size: .9375rem; margin: 0; }
+
+  /* Upcoming list: the date column is the spine */
+  h2 {
+    font: 700 1.5rem/1.1 var(--condensed); font-stretch: condensed;
+    margin: 2rem 0 0; padding-bottom: .5rem; border-bottom: 1px solid var(--rule);
+  }
+  ol.events { list-style: none; margin: 0; padding: 0; }
+  .event {
+    display: grid; grid-template-columns: 4.25rem 1fr; gap: 0 1rem;
+    padding: 1.1rem 0; border-bottom: 1px solid var(--rule);
+  }
+  .when { text-align: left; font-family: var(--condensed); font-stretch: condensed; line-height: 1; }
+  .when .mon { display: block; font-size: 1rem; font-weight: 600; color: var(--channel); }
+  .when .day { display: block; font-size: 2.5rem; font-weight: 700; margin: .1rem 0 .15rem; font-variant-numeric: tabular-nums; }
+  .when .dow { display: block; font-size: .875rem; color: var(--ink-soft); font-family: var(--text); }
+  .soon {
+    display: inline-block; margin-top: .5rem; background: var(--flag); color: #13302e;
+    font: 700 .75rem/1 var(--text); padding: .3rem .4rem; border-radius: 3px;
+  }
+  .what h3 { font-size: 1.125rem; line-height: 1.3; margin: 0 0 .25rem; }
+  .meta { font-size: .875rem; color: var(--ink-soft); margin: 0 0 .5rem; }
+  .meta b { color: var(--ink); font-weight: 600; }
+  .deadline { font-size: .9375rem; font-weight: 600; margin: 0 0 .5rem; }
+  .how { margin: 0 0 .5rem; max-width: 36rem; }
+  .src { font-size: .9375rem; font-weight: 600; }
+  .flag {
+    display: inline-block; vertical-align: .1em; margin-left: .35rem;
+    font: 600 .75rem/1 var(--text); color: var(--unverified);
+    border: 1.5px dashed var(--unverified); border-radius: 3px; padding: .2rem .35rem;
+    white-space: nowrap;
+  }
+  .flag-note { font-size: .8125rem; color: var(--ink-soft); }
+
+  /* Notices: small, one line, low emphasis */
+  .event.notice { grid-template-columns: 4.25rem 1fr; padding: .6rem 0; }
+  .event.notice .when .day { font-size: 1.25rem; display: inline; margin: 0 0 0 .2rem; }
+  .event.notice .when .mon { display: inline; font-size: .875rem; }
+  .event.notice .when .dow { display: none; }
+  .event.notice h3 { font-size: .9375rem; font-weight: 500; display: inline; }
+  .event.notice .meta, .event.notice .how { display: none; }
+  .event.notice .src { font-size: .8125rem; margin-left: .35rem; }
+
+  .listhead {
+    display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between;
+    gap: .5rem 1rem; margin: 2rem 0 0; padding-bottom: .5rem; border-bottom: 1px solid var(--rule);
+  }
+  .listhead h2 { margin: 0; padding: 0; border: 0; }
+  .view { display: inline-flex; border: 1.5px solid var(--ink); border-radius: 999px; overflow: hidden; }
+  .view button {
+    font: 600 .875rem/1 var(--text); color: var(--ink); background: none;
+    border: 0; padding: .45rem .8rem; cursor: pointer; min-height: 2.25rem;
+  }
+  .view button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+  .links { display: flex; flex-wrap: wrap; gap: .25rem 1rem; margin: 0 0 .5rem; font-size: .9375rem; font-weight: 600; }
+  .decisions-h { font-weight: 700; margin: .75rem 0 .35rem; font-size: .9375rem; }
+  ul.decisions { list-style: none; margin: 0 0 .5rem; padding: 0; max-width: 36rem; }
+  ul.decisions li { padding: .5rem 0 .5rem .75rem; border-left: 3px solid var(--rule); margin-bottom: .5rem; }
+  ul.decisions li.o-approved { border-left-color: var(--channel); }
+  ul.decisions li.o-denied { border-left-color: var(--unverified); }
+  ul.decisions li.o-tabled { border-left-color: var(--flag); }
+  .outcome { font-weight: 700; }
+  .item-no { color: var(--ink-soft); font-size: .875rem; }
+  .vote { display: block; font-size: .8125rem; color: var(--ink-soft); margin-top: .2rem; }
+  .event.past .when .day { color: var(--ink-soft); }
+  .empty { padding: 1.25rem 0; color: var(--ink-soft); }
+  .empty a { font-weight: 600; }
+
+  /* Watching */
+  details.watching { margin-top: 2.5rem; background: var(--sand); border-radius: 6px; padding: 0 1rem; }
+  details.watching summary {
+    cursor: pointer; padding: 1rem 0; font: 700 1.25rem/1.1 var(--condensed); font-stretch: condensed;
+    list-style-position: inside;
+  }
+  details.watching summary .n { font-family: var(--text); font-size: .875rem; font-weight: 500; color: var(--ink-soft); margin-left: .35rem; }
+  .watch-intro { margin: 0 0 .75rem; font-size: .9375rem; max-width: 36rem; }
+  ul.watch { list-style: none; margin: 0; padding: 0 0 .5rem; }
+  ul.watch li { padding: .75rem 0; border-top: 1px solid var(--rule); }
+  .docket { font-weight: 700; font-variant-numeric: tabular-nums; display: block; font-size: .9375rem; }
+  ul.watch .title { display: block; margin: .1rem 0 .25rem; }
+
+  .stale {
+    margin: 1rem 0 0; padding: .75rem 1rem; border-radius: 6px;
+    background: var(--sand); border-left: 4px solid var(--unverified); font-size: .9375rem;
+  }
+  .stale a { font-weight: 600; }
+  .stale p { margin: 0; }
+  .stale p + p { margin-top: .5rem; }
+  footer p { margin: 0 0 .75rem; }
+  footer { margin-top: 3rem; font-size: .8125rem; color: var(--ink-soft); max-width: 36rem; }
+  noscript p { padding: 1rem; background: var(--sand); }
+  @media (prefers-reduced-motion: no-preference) {
+    details.watching[open] ul.watch { animation: open .18s ease-out; }
+    @keyframes open { from { opacity: 0; transform: translateY(-4px); } to { opacity: 1; transform: none; } }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="topbar">
+      <div class="lang" role="group" aria-label="Language / Idioma">
+        <button type="button" data-lang="en" aria-pressed="true">English</button>
+        <button type="button" data-lang="es" aria-pressed="false">Español</button>
+      </div>
+      <span class="updated" id="updated"></span>
+    </div>
+    <h1 id="title"></h1>
+    <p class="lede" id="lede"></p>
+    <p class="subscribe" id="subscribe"></p>
+  </header>
+
+  <div class="stale" id="stale" role="status" hidden></div>
+
+  <div class="filters">
+    <fieldset>
+      <legend id="filter-label"></legend>
+      <div class="chips" id="chips"></div>
+    </fieldset>
+    <fieldset>
+      <legend id="project-label"></legend>
+      <div class="chips" id="project-chips"></div>
+    </fieldset>
+  </div>
+
+  <main>
+    <div class="listhead">
+      <h2 id="upcoming-h"></h2>
+      <div class="view" role="group" id="view-switch">
+        <button type="button" data-view="upcoming" aria-pressed="true"></button>
+        <button type="button" data-view="past" aria-pressed="false"></button>
+      </div>
+    </div>
+    <div id="body-card"></div>
+    <ol class="events" id="events" aria-live="polite"></ol>
+
+    <details class="watching" id="watching">
+      <summary id="watch-summary"></summary>
+      <p class="watch-intro" id="watch-intro"></p>
+      <ul class="watch" id="watch-list"></ul>
+    </details>
+  </main>
+
+  <footer>
+    <p id="footer"></p>
+    <p id="checked"></p>
+  </footer>
+  <noscript><p>This page needs JavaScript to show the calendar. The data is also at <a href="events.json">events.json</a> and <a href="calendar.ics">calendar.ics</a>.</p></noscript>
+</div>
+
+<script>
+(() => {
+  const TZ = "America/Chicago";
+  // Public inbox for corrections. Leave empty to hide the "Report a problem" links.
+  const REPORT_EMAIL = "";
+
+  const PROJECTS = {
+    rio_grande_lng:  { en: "Rio Grande LNG", es: "Rio Grande LNG" },
+    texas_lng:       { en: "Texas LNG", es: "Texas LNG" },
+    spacex_starbase: { en: "SpaceX / Starbase", es: "SpaceX / Starbase" },
+  };
+
+  const BODIES = {
+    ferc:             { en: "FERC", es: "FERC", home: "https://www.ferc.gov/brownsville-projects" },
+    tceq:             { en: "TCEQ", es: "TCEQ", home: "https://www.tceq.texas.gov/agency/decisions/agendas/comm/comm_agendas.html" },
+    cameron_county:   { en: "Cameron County", es: "Condado de Cameron", home: "https://www.cameroncountytx.gov/commissioners-court-agendas/" },
+    port_brownsville: { en: "Port of Brownsville", es: "Puerto de Brownsville", home: "https://www.portofbrownsville.com/commission/" },
+    starbase:         { en: "City of Starbase", es: "Ciudad de Starbase", home: "https://www.starbase.texas.gov/city-commission-meetings" },
+    tx_legislature:   { en: "Texas Legislature", es: "Legislatura de Texas", home: "https://capitol.texas.gov/Committees/MeetingsUpcoming.aspx?Chamber=H" },
+  };
+
+  const TYPES = {
+    comment_deadline: { en: "Comment deadline", es: "Fecha límite para comentarios" },
+    hearing:  { en: "Hearing", es: "Audiencia" },
+    meeting:  { en: "Meeting", es: "Reunión" },
+    vote:     { en: "Vote", es: "Votación" },
+    filing:   { en: "Filing", es: "Solicitud" },
+    session:  { en: "Session", es: "Sesión" },
+    election: { en: "Election", es: "Elección" },
+    notice:   { en: "Notice", es: "Aviso" },
+    watch:    { en: "Watching", es: "En seguimiento" },
+  };
+
+  const T = {
+    en: {
+      title: "Who decides?", other: "¿Quién decide?",
+      lede: "Deadlines, hearings, and votes where outside projects in the Rio Grande Valley get approved, permitted, financed, or taxed. Each one links to the official source.",
+      subscribe: "Add this calendar to your phone",
+      subHelp: "Opens in Apple Calendar. In Google Calendar, paste the link under Other calendars, From URL.",
+      updated: "Updated",
+      filter: "Show",
+      all: "All",
+      upcoming: "Coming up",
+      past: "Past",
+      project: "Project",
+      allProjects: "All projects",
+      statuses: { open: "Open for comment", opens: "Opens soon", closed: "Closed", scheduled: "Scheduled",
+                  decided: "Decided", held: "Held", expected: "Expected", published: "Published", notice: "Notice" },
+      takePart: "Take part",
+      daysAct: n => n === 0 ? "Last day to act" : n === 1 ? "1 day left to act" : `${n} days left to act`,
+      addToCal: "Add to calendar",
+      report: "Report a problem",
+      subscribeBody: name => `Add ${name} items to your calendar`,
+      stepsLabel: n => n === 1 ? "1 step from your vote" : `${n} steps from your vote`,
+      whoVotes: "Who votes:",
+      whoDecides: "Who decides",
+      lawSources: "Law and sources:",
+      chainUnverified: "Not yet checked by a person against these sources.",
+      emptyPast: "Nothing in the archive for this body yet.",
+      decided: "What they decided:",
+      outcomes: { approved: "Approved", denied: "Rejected", tabled: "Postponed", other: "" },
+      item: "Item",
+      linkNames: { agenda: "Agenda", agenda_original: "Original agenda", minutes: "Minutes", video: "Video" },
+      decisionsNote: "Summary written from the official minutes. Not yet checked by a person; the minutes are the record.",
+      deadline: "Deadline",
+      opens: "Starts",
+      how: "How to take part:",
+      source: "Official source",
+      unverified: "Unverified",
+      unverifiedNote: "Not yet checked by a person. Confirm the date at the official source.",
+      days: n => n === 0 ? "Today" : n === 1 ? "Tomorrow" : `${n} days left`,
+      empty: "Nothing on the calendar for this body yet.",
+      emptyLink: "Check its official page",
+      emptyAll: "Nothing on the calendar right now.",
+      watching: "Watching",
+      watchIntro: "Open cases with no date yet. When one of them posts a deadline or hearing, it shows up in the list above.",
+      footer: "Who Decides tracks institutions and their decisions only. It does not collect or show information about residents, commenters, or landowners. If a date here disagrees with the official source, the official source is right.",
+      error: "The calendar data didn't load. Reload the page, or open events.json directly.",
+      sourceNames: { ferc: "FERC notices", port: "Port of Brownsville meetings" },
+      sourceShort: { ferc: "FERC notices", port: "Port of Brownsville meetings" },
+      lastChecked: "Last checked:",
+      stale: (name, when) => `${name} haven't refreshed since ${when}, so newer items may be missing. Check the official page directly:`,
+    },
+    es: {
+      title: "¿Quién decide?", other: "Who decides?",
+      lede: "Fechas límite, audiencias y votaciones donde se aprueban, permiten, financian o gravan proyectos de fuera en el Valle del Río Grande. Cada una enlaza a la fuente oficial.",
+      subscribe: "Agregue este calendario a su teléfono",
+      subHelp: "Se abre en Apple Calendar. En Google Calendar, pegue el enlace en Otros calendarios, Desde URL.",
+      updated: "Actualizado",
+      filter: "Mostrar",
+      all: "Todo",
+      upcoming: "Próximamente",
+      past: "Anteriores",
+      project: "Proyecto",
+      allProjects: "Todos los proyectos",
+      statuses: { open: "Abierto a comentarios", opens: "Abre pronto", closed: "Cerrado", scheduled: "Programado",
+                  decided: "Decidido", held: "Realizado", expected: "Previsto", published: "Publicado", notice: "Aviso" },
+      takePart: "Participe",
+      daysAct: n => n === 0 ? "Último día para actuar" : n === 1 ? "Queda 1 día para actuar" : `Quedan ${n} días para actuar`,
+      addToCal: "Agregar al calendario",
+      report: "Reportar un problema",
+      subscribeBody: name => `Agregue los asuntos de ${name} a su calendario`,
+      stepsLabel: n => n === 1 ? "A 1 paso de su voto" : `A ${n} pasos de su voto`,
+      whoVotes: "Quién vota:",
+      whoDecides: "Quién decide",
+      lawSources: "Ley y fuentes:",
+      chainUnverified: "Una persona aún no lo ha revisado contra estas fuentes.",
+      emptyPast: "Todavía no hay nada en el archivo de esta institución.",
+      decided: "Lo que decidieron:",
+      outcomes: { approved: "Aprobado", denied: "Rechazado", tabled: "Pospuesto", other: "" },
+      item: "Punto",
+      linkNames: { agenda: "Agenda", agenda_original: "Agenda original", minutes: "Acta", video: "Video" },
+      decisionsNote: "Resumen escrito a partir del acta oficial. Una persona aún no lo ha revisado; el acta es el registro oficial.",
+      deadline: "Fecha límite",
+      opens: "Inicia",
+      how: "Cómo participar:",
+      source: "Fuente oficial",
+      unverified: "Sin verificar",
+      unverifiedNote: "Una persona aún no lo ha revisado. Confirme la fecha en la fuente oficial.",
+      days: n => n === 0 ? "Hoy" : n === 1 ? "Mañana" : `Faltan ${n} días`,
+      empty: "Todavía no hay nada en el calendario de esta institución.",
+      emptyLink: "Consulte su página oficial",
+      emptyAll: "No hay nada en el calendario por ahora.",
+      watching: "En seguimiento",
+      watchIntro: "Casos abiertos que aún no tienen fecha. Cuando alguno publique una fecha límite o audiencia, aparecerá en la lista de arriba.",
+      footer: "¿Quién decide? sigue solo a las instituciones y sus decisiones. No recopila ni muestra información de residentes, personas que comentan ni propietarios. Si una fecha aquí no coincide con la fuente oficial, la fuente oficial es la correcta.",
+      error: "No se cargaron los datos del calendario. Vuelva a cargar la página o abra events.json directamente.",
+      sourceNames: { ferc: "Los avisos de FERC", port: "Las reuniones del Puerto de Brownsville" },
+      sourceShort: { ferc: "avisos de FERC", port: "reuniones del Puerto de Brownsville" },
+      lastChecked: "Última revisión:",
+      stale: (name, when) => `${name} no se han actualizado desde el ${when}, así que pueden faltar asuntos recientes. Consulte directamente la página oficial:`,
+    },
+  };
+
+  const store = {
+    get(k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+    set(k, v) { try { localStorage.setItem(k, v); } catch (e) {} },
+  };
+
+  const params = new URLSearchParams(location.search);
+  let lang = params.get("lang") || store.get("wd-lang") ||
+             ((navigator.language || "").toLowerCase().startsWith("es") ? "es" : "en");
+  if (!T[lang]) lang = "en";
+  let bodyFilter = params.get("body") || store.get("wd-body") || "all";
+  let view = params.get("view") === "past" ? "past" : "upcoming";
+  let projectFilter = params.get("project") || store.get("wd-project") || "all";
+  let data = null;
+
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const safeUrl = u => /^https:\/\//.test(u) ? u : "#";
+
+  // Dates. Date-only values are calendar days; date-times are shown in Central time.
+  const isDateOnly = v => !v.includes("T");
+  const todayCentral = () => new Intl.DateTimeFormat("en-CA", { timeZone: TZ }).format(new Date());
+  const dayOf = v => isDateOnly(v) ? v : new Intl.DateTimeFormat("en-CA", { timeZone: TZ }).format(new Date(v));
+  const asDate = v => isDateOnly(v) ? new Date(v + "T12:00:00Z") : new Date(v);
+  const fmtZone = v => isDateOnly(v) ? "UTC" : TZ;
+  const locale = () => lang === "es" ? "es-MX" : "en-US";
+  const part = (v, opts) => new Intl.DateTimeFormat(locale(), { timeZone: fmtZone(v), ...opts }).format(asDate(v));
+  const fullDate = v => {
+    let s = part(v, { weekday: "long", month: "long", day: "numeric", year: "numeric" });
+    if (!isDateOnly(v)) s += ", " + part(v, { hour: "numeric", minute: "2-digit" }) + (lang === "es" ? " (hora del Centro)" : " Central");
+    return s;
+  };
+  const daysBetween = (a, b) => Math.round((Date.parse(b + "T00:00:00Z") - Date.parse(a + "T00:00:00Z")) / 86400000);
+  const anchor = ev => ev.deadline_date || ev.start_date;
+
+  function renderStatic() {
+    const t = T[lang];
+    document.documentElement.lang = lang;
+    document.title = lang === "es" ? "¿Quién decide? Who Decides?" : "Who Decides? ¿Quién decide?";
+    document.querySelectorAll(".lang button").forEach(b => b.setAttribute("aria-pressed", String(b.dataset.lang === lang)));
+    $("title").innerHTML = `${esc(t.title)}<span class="other" lang="${lang === "es" ? "en" : "es"}">${esc(t.other)}</span>`;
+    $("lede").textContent = t.lede;
+    const oneBody = bodyFilter !== "all" && BODIES[bodyFilter];
+    const file = (lang === "es" ? "calendario" : "calendar") + (oneBody ? "-" + bodyFilter : "") + ".ics";
+    const href = location.protocol.startsWith("http")
+      ? "webcal://" + location.host + location.pathname.replace(/[^/]*$/, "") + file
+      : file;
+    const subLabel = oneBody ? t.subscribeBody(BODIES[bodyFilter][lang]) : t.subscribe;
+    $("subscribe").innerHTML = `<a href="${esc(href)}">${esc(subLabel)}</a><small>${esc(t.subHelp)}</small>`;
+    $("filter-label").textContent = t.filter;
+    $("project-label").textContent = t.project;
+    $("upcoming-h").textContent = view === "past" ? t.past : t.upcoming;
+    document.querySelectorAll("#view-switch button").forEach(b => {
+      b.textContent = t[b.dataset.view];
+      b.setAttribute("aria-pressed", String(b.dataset.view === view));
+    });
+    $("watch-intro").textContent = t.watchIntro;
+    $("footer").textContent = t.footer;
+  }
+
+  function render() {
+    renderStatic();
+    if (!data) return;
+    const t = T[lang];
+    const today = todayCentral();
+
+    const gen = new Date(data.generated_at);
+    $("updated").textContent = `${t.updated} ${new Intl.DateTimeFormat(locale(), { timeZone: TZ, month: "short", day: "numeric", hour: "numeric", minute: "2-digit" }).format(gen)}`;
+    $("updated").title = data.generated_at;
+
+    // Each fetcher keeps its last good file when a run fails, so checked_at is
+    // the last successful check. Warn when a source is more than 7 days old.
+    const SOURCE_BODY = { ferc: "ferc", port: "port_brownsville" };
+    const srcs = Object.entries(data.sources || {}).filter(([k]) => t.sourceNames[k]);
+    const shortDate = iso => new Intl.DateTimeFormat(locale(), { timeZone: TZ, month: "short", day: "numeric" }).format(new Date(iso));
+    $("checked").textContent = srcs.length
+      ? `${t.lastChecked} ` + srcs.map(([k, v]) => `${t.sourceShort[k]}, ${v.checked_at ? shortDate(v.checked_at) : "?"}`).join("; ")
+      : "";
+    const stale = srcs.filter(([, v]) => !v.checked_at || (Date.now() - new Date(v.checked_at)) > 7 * 86400000);
+    $("stale").hidden = !stale.length;
+    $("stale").innerHTML = stale.map(([k, v]) => {
+      const home = BODIES[SOURCE_BODY[k]] ? BODIES[SOURCE_BODY[k]].home : "#";
+      return `<p>${esc(t.stale(t.sourceNames[k], v.checked_at ? shortDate(v.checked_at) : "?"))} <a href="${safeUrl(home)}" rel="noopener">${esc(home.replace(/^https:\/\/(www\.)?/, "").split("/")[0])}</a></p>`;
+    }).join("");
+
+    const isPast = ev => dayOf(anchor(ev)) < today;
+    const dated = data.events.filter(ev => ev.event_type !== "watch" && anchor(ev) && (view === "past" ? isPast(ev) : !isPast(ev)));
+    const watched = data.events.filter(ev => ev.event_type === "watch");
+
+    // Two filters: body and project. Each row's counts respect the other filter.
+    const keys = ["all", ...Object.keys(BODIES)];
+    if (!keys.includes(bodyFilter)) bodyFilter = "all";
+    const pkeys = ["all", ...Object.keys(PROJECTS)];
+    if (!pkeys.includes(projectFilter)) projectFilter = "all";
+    const matchBody = ev => bodyFilter === "all" || ev.body === bodyFilter;
+    const matchProject = ev => projectFilter === "all" || (ev.projects || []).includes(projectFilter);
+
+    const byProject = dated.filter(matchProject);
+    $("chips").innerHTML = keys.map(k => {
+      const label = k === "all" ? t.all : BODIES[k][lang];
+      const n = k === "all" ? byProject.length : byProject.filter(ev => ev.body === k).length;
+      return `<button type="button" data-body="${k}" aria-pressed="${k === bodyFilter}">${esc(label)}<span class="n">${n}</span></button>`;
+    }).join("");
+    const byBody = dated.filter(matchBody);
+    $("project-chips").innerHTML = pkeys.map(k => {
+      const label = k === "all" ? t.allProjects : PROJECTS[k][lang];
+      const n = k === "all" ? byBody.length : byBody.filter(ev => (ev.projects || []).includes(k)).length;
+      return `<button type="button" data-project="${k}" aria-pressed="${k === projectFilter}">${esc(label)}<span class="n">${n}</span></button>`;
+    }).join("");
+
+    $("body-card").innerHTML = bodyFilter !== "all" && data.bodies && data.bodies[bodyFilter]
+      ? `<section class="body-card"><h3>${esc(t.whoDecides)}: ${esc(BODIES[bodyFilter][lang])}</h3>${chainHtml(bodyFilter, true)}</section>`
+      : "";
+
+    const shown = dated
+      .filter(ev => matchBody(ev) && matchProject(ev))
+      .sort((a, b) => (view === "past" ? -1 : 1) * (asDate(anchor(a)) - asDate(anchor(b))));
+
+    if (!shown.length) {
+      const msg = view === "past" ? t.emptyPast : (bodyFilter === "all" ? t.emptyAll : t.empty);
+      $("events").innerHTML = bodyFilter === "all"
+        ? `<li class="empty">${esc(msg)}</li>`
+        : `<li class="empty">${esc(msg)} <a href="${safeUrl(BODIES[bodyFilter].home)}" rel="noopener">${esc(t.emptyLink)}</a></li>`;
+    } else {
+      $("events").innerHTML = shown.map(ev => eventHtml(ev, today, view === "past")).join("");
+    }
+
+    const watchShown = watched.filter(ev => matchBody(ev) && matchProject(ev));
+    $("watching").hidden = view === "past" || !watchShown.length;
+    $("watch-summary").innerHTML = `${esc(t.watching)}<span class="n">${watchShown.length}</span>`;
+    $("watch-list").innerHTML = watchShown.map(ev => `
+      <li>
+        <span class="docket">${esc(BODIES[ev.body][lang])} ${esc(ev.docket_or_item)}${flag(ev)}</span>
+        <span class="title">${esc(ev["title_" + lang])}</span>
+        <span class="util"><a class="src" href="${safeUrl(ev.source_url)}" rel="noopener">${esc(t.source)}</a>${(ev.actions || []).map(a => `<a href="${safeUrl(a.url)}" rel="noopener">${esc(a["label_" + lang])}</a>`).join("")}</span>
+      </li>`).join("");
+  }
+
+  // Distance from your vote: ballot -> ... -> the people who decide.
+  function chainHtml(bodyKey, open) {
+    const t = T[lang];
+    const b = data && data.bodies && data.bodies[bodyKey];
+    if (!b) return "";
+    const dots = `<span class="dots" aria-hidden="true">${"<i></i><b></b>".repeat(b.steps)}<i class="end"></i></span>`;
+    const steps = b.chain.map(l => `<li>${esc(l[lang])}</li>`).join("") + `<li class="end">${esc(b["deciders_" + lang])}</li>`;
+    const note = b["note_" + lang] ? `<p class="chain-meta">${esc(b["note_" + lang])}</p>` : "";
+    const cites = b.citations.map(c => `<a href="${safeUrl(c.url)}" rel="noopener">${esc(c.label)}</a>`).join(", ");
+    const review = b.needs_review ? ` ${esc(t.chainUnverified)}` : "";
+    return `<details class="chain"${open ? " open" : ""}>
+      <summary>${dots}<span>${esc(t.stepsLabel(b.steps))}</span></summary>
+      <p class="chain-meta">${esc(t.whoVotes)} ${esc(b["electorate_" + lang])}</p>
+      <ol class="steps">${steps}</ol>
+      ${note}
+      <p class="chain-cite">${esc(t.lawSources)} ${cites}.${review}</p>
+    </details>`;
+  }
+
+  // One shared set of status words across all bodies.
+  function statusOf(ev, today, past) {
+    const ty = ev.event_type;
+    if (ty === "notice") return "notice";
+    if (ty === "comment_deadline") {
+      if (past) return "closed";
+      return ev.start_date && dayOf(ev.start_date) > today ? "opens" : "open";
+    }
+    if (ty === "filing") return past ? "published" : "expected";
+    if (past) return ev.decisions && ev.decisions.length ? "decided" : "held";
+    return "scheduled";
+  }
+
+  function actionsHtml(ev, today) {
+    const t = T[lang];
+    const acts = ev.actions || [];
+    if (!acts.length) return "";
+    const countdown = ev.event_type === "comment_deadline" && ev.deadline_date
+      ? `<span class="countdown">${esc(t.daysAct(daysBetween(today, dayOf(ev.deadline_date))))}</span>` : "";
+    const items = acts.map(a => `<li class="k-${esc(a.kind)}"><a href="${safeUrl(a.url)}" rel="noopener">${esc(a["label_" + lang])}</a>${a["note_" + lang] ? `<span class="note">${esc(a["note_" + lang])}</span>` : ""}</li>`).join("");
+    return `<div class="act"><p class="act-h">${esc(t.takePart)}${countdown}</p><ul class="actions">${items}</ul></div>`;
+  }
+
+  function utilHtml(ev, past) {
+    const t = T[lang];
+    const parts = [];
+    if (!past) parts.push(`<a href="ics/${lang}/${encodeURIComponent(ev.id)}.ics">${esc(t.addToCal)}</a>`);
+    if (REPORT_EMAIL) {
+      const link = location.origin + location.pathname + "#" + ev.id;
+      const subject = `Who Decides: ${ev.id}`;
+      parts.push(`<a href="mailto:${esc(REPORT_EMAIL)}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(link + "\n\n")}">${esc(t.report)}</a>`);
+    }
+    return parts.length ? `<p class="util">${parts.join("")}</p>` : "";
+  }
+
+  function flag(ev) {
+    const t = T[lang];
+    return ev.needs_review ? `<span class="flag" title="${esc(t.unverifiedNote)}">${esc(t.unverified)}</span>` : "";
+  }
+
+  function linksHtml(ev) {
+    const t = T[lang];
+    if (!ev.links) return "";
+    const order = ["agenda", "minutes", "video", "agenda_original"];
+    const items = order.filter(k => ev.links[k])
+      .map(k => `<a href="${safeUrl(ev.links[k])}" rel="noopener">${esc(t.linkNames[k])}</a>`);
+    return items.length ? `<p class="links">${items.join("")}</p>` : "";
+  }
+
+  function decisionsHtml(ev) {
+    const t = T[lang];
+    if (!ev.decisions || !ev.decisions.length) return "";
+    const rows = ev.decisions.map(d => {
+      const label = t.outcomes[d.outcome];
+      return `<li class="o-${esc(d.outcome)}">
+        ${esc(d["summary_" + lang])}
+        <span class="vote">${label ? `<span class="outcome">${esc(label)}</span>, ` : ""}<span class="item-no">${esc(t.item.toLowerCase())} ${esc(d.item)}</span>${d["vote_" + lang] ? `. ${esc(d["vote_" + lang])}` : ""}</span>
+      </li>`;
+    }).join("");
+    const note = ev.needs_review ? `<p class="flag-note">${esc(t.decisionsNote)}</p>` : "";
+    return `<p class="decisions-h">${esc(t.decided)}</p><ul class="decisions">${rows}</ul>${note}`;
+  }
+
+  function eventHtml(ev, today, past) {
+    const t = T[lang];
+    const a = anchor(ev);
+    const left = daysBetween(today, dayOf(a));
+    const showCount = !past && (left <= 14 || ev.event_type === "comment_deadline");
+    const soon = showCount ? `<span class="soon${left > 14 ? " calm" : ""}">${esc(t.days(left))}</span>` : "";
+    const st = statusOf(ev, today, past);
+    const when = `
+      <div class="when" aria-hidden="true">
+        <span class="mon">${esc(part(a, { month: "short" }).replace(".", ""))}</span>
+        <span class="day">${esc(part(a, { day: "numeric" }))}</span>
+        <span class="dow">${esc(part(a, { weekday: "short" }).replace(".", ""))}</span>
+        ${soon}
+      </div>`;
+    const typeLabel = TYPES[ev.event_type][lang];
+    const deadlineLine = ev.deadline_date
+      ? `<p class="deadline">${esc(t.deadline)}: ${esc(fullDate(ev.deadline_date))}${ev.start_date ? ` <span class="meta">(${esc(t.opens)}: ${esc(fullDate(ev.start_date))})</span>` : ""}</p>`
+      : `<p class="deadline">${esc(fullDate(ev.start_date))}</p>`;
+    const how = ev["how_to_participate_" + lang];
+    return `
+      <li class="event ${ev.event_type === "notice" ? "notice" : ""} ${past ? "past" : ""}" id="${esc(ev.id)}">
+        ${when}
+        <div class="what">
+          ${ev.event_type === "notice" ? "" : `<span class="status s-${st}">${esc(t.statuses[st])}</span>`}
+          <h3>${esc(ev["title_" + lang])}${flag(ev)}</h3>
+          <p class="meta"><b>${esc(BODIES[ev.body][lang])}</b>, ${esc(typeLabel.toLowerCase())}. ${esc(ev.docket_or_item)}</p>
+          ${ev.event_type === "notice" || bodyFilter !== "all" ? "" : chainHtml(ev.body, false)}
+          ${ev.event_type === "notice" ? "" : deadlineLine}
+          ${!past && ev.actions && ev.actions.length ? actionsHtml(ev, today)
+              : (how && !past && ev.event_type !== "notice" ? `<p class="how"><b>${esc(t.how)}</b> ${esc(how)}</p>` : "")}
+          ${decisionsHtml(ev)}
+          ${ev.needs_review && !ev.decisions && ev.event_type !== "notice" ? `<p class="flag-note">${esc(t.unverifiedNote)}</p>` : ""}
+          ${linksHtml(ev)}
+          ${ev.links ? "" : `<a class="src" href="${safeUrl(ev.source_url)}" rel="noopener">${esc(t.source)}</a>`}
+          ${utilHtml(ev, past)}
+        </div>
+      </li>`;
+  }
+
+  document.querySelector(".lang").addEventListener("click", e => {
+    const b = e.target.closest("button[data-lang]");
+    if (!b) return;
+    lang = b.dataset.lang; store.set("wd-lang", lang); render();
+  });
+  $("view-switch").addEventListener("click", e => {
+    const b = e.target.closest("button[data-view]");
+    if (!b) return;
+    view = b.dataset.view; render();
+  });
+  $("project-chips").addEventListener("click", e => {
+    const b = e.target.closest("button[data-project]");
+    if (!b) return;
+    projectFilter = b.dataset.project; store.set("wd-project", projectFilter); render();
+  });
+  $("chips").addEventListener("click", e => {
+    const b = e.target.closest("button[data-body]");
+    if (!b) return;
+    bodyFilter = b.dataset.body; store.set("wd-body", bodyFilter); render();
+  });
+
+  renderStatic();
+  fetch("events.json", { cache: "no-cache" })
+    .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(j => {
+      data = j;
+      // Shared links point at one item (#id): open the right view and scroll to it.
+      const id = decodeURIComponent(location.hash.slice(1));
+      const target = id && data.events.find(ev => ev.id === id);
+      if (target && anchor(target)) {
+        view = dayOf(anchor(target)) < todayCentral() ? "past" : "upcoming";
+        bodyFilter = "all"; projectFilter = "all";
+      }
+      render();
+      const el = id && document.getElementById(id);
+      if (el) el.scrollIntoView();
+    })
+    .catch(() => { $("events").innerHTML = `<li class="empty">${esc(T[lang].error)}</li>`; });
+})();
+</script>
+</body>
+</html>

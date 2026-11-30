@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Who Decides//RGV decision windows//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Who Decides — RGV
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VEVENT
+UID:ferc-2026-08707-deadline@who-decides
+DTSTAMP:20261130T224034Z
+DTSTART;VALUE=DATE:20260515
+DTEND;VALUE=DATE:20260516
+SUMMARY:[Unverified] Deadline: Comments due on extension request: Rio Grand
+ e LNG Trains 4 and 5 / Rio Grande LNG terminal
+DESCRIPTION:FERC · CP16-454-000\, CP24-70-000\n\nStarts: 2026-05-05\n\nFil
+ e through FERC Online (eComment or eFiling) and cite the docket number. Ge
+ t email alerts for the docket with FERC eSubscription. Docket: CP16-454-00
+ 0\, CP24-70-000.\n\nOfficial source: https://www.federalregister.gov/docum
+ ents/2026/05/05/2026-08707/rio-grande-lng-llc-rio-grande-lng-train-4-llc-r
+ io-grande-lng-train-5-llc-notice-of-request-for
+URL:https://www.federalregister.gov/documents/2026/05/05/2026-08707/rio-gra
+ nde-lng-llc-rio-grande-lng-train-4-llc-rio-grande-lng-train-5-llc-notice-o
+ f-request-for
+END:VEVENT
+END:VCALENDAR

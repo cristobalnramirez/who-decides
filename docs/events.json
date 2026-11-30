@@ -1,0 +1,1157 @@
+{
+  "generated_at": "2026-11-30T22:40:34Z",
+  "sources": {
+    "ferc": {
+      "checked_at": "2026-11-30T21:51:56.326Z",
+      "name": "Federal Register API (FERC notices for watched dockets) — replayed from capture taken 2026-11-30T21:51:56.326Z"
+    },
+    "port": {
+      "checked_at": "2026-11-30T22:24:00Z",
+      "name": "Port of Brownsville Commission page (saved copy: port-commission-2026-11-30.html)"
+    }
+  },
+  "bodies": {
+    "ferc": {
+      "steps": 2,
+      "electorate_en": "Voters nationwide",
+      "electorate_es": "Votantes de todo el país",
+      "chain": [
+        {
+          "en": "You vote for President and for U.S. senators.",
+          "es": "Usted vota por la presidencia y por los senadores de EE. UU."
+        },
+        {
+          "en": "The President nominates FERC commissioners, and the U.S. Senate confirms them.",
+          "es": "La presidencia nomina a los comisionados de FERC y el Senado de EE. UU. los confirma."
+        }
+      ],
+      "deciders_en": "Five FERC commissioners serve 5-year terms, and no more than three can belong to the same party.",
+      "deciders_es": "Cinco comisionados de FERC con periodos de 5 años; no más de tres pueden ser del mismo partido.",
+      "citations": [
+        {
+          "label": "42 U.S.C. § 7171(b)(1)",
+          "url": "https://www.govinfo.gov/link/uscode/42/7171"
+        }
+      ],
+      "needs_review": true
+    },
+    "tceq": {
+      "steps": 2,
+      "electorate_en": "Texas voters",
+      "electorate_es": "Votantes de Texas",
+      "chain": [
+        {
+          "en": "You vote for governor and for your state senator.",
+          "es": "Usted vota por la gubernatura y por su senador estatal."
+        },
+        {
+          "en": "The governor appoints TCEQ commissioners, and the Texas Senate confirms them.",
+          "es": "La gubernatura nombra a los comisionados de la TCEQ y el Senado de Texas los confirma."
+        }
+      ],
+      "deciders_en": "Three TCEQ commissioners serve staggered 6-year terms, so one seat opens every two years.",
+      "deciders_es": "Tres comisionados de la TCEQ con periodos escalonados de 6 años; un puesto se abre cada dos años.",
+      "note_en": "Uncontested permits can be delegated to TCEQ's executive director, one step further from voters, unless someone requests a contested case hearing. A new governor is installed after the Legislature organizes in January.",
+      "note_es": "Los permisos sin impugnación pueden delegarse al director ejecutivo de la TCEQ, un paso más lejos de los votantes, salvo que alguien solicite una audiencia de caso impugnado. Una nueva gubernatura asume el cargo después de que se organiza la Legislatura en enero.",
+      "citations": [
+        {
+          "label": "Tex. Water Code § 5.052",
+          "url": "https://statutes.capitol.texas.gov/Docs/WA/htm/WA.5.htm#5.052"
+        },
+        {
+          "label": "Tex. Water Code § 5.056",
+          "url": "https://statutes.capitol.texas.gov/Docs/WA/htm/WA.5.htm#5.056"
+        },
+        {
+          "label": "Tex. Water Code § 5.122",
+          "url": "https://statutes.capitol.texas.gov/Docs/WA/htm/WA.5.htm#5.122"
+        },
+        {
+          "label": "Tex. Const. art. IV, § 4",
+          "url": "https://statutes.capitol.texas.gov/Docs/CN/htm/CN.4.htm#4.4"
+        }
+      ],
+      "needs_review": true
+    },
+    "cameron_county": {
+      "steps": 1,
+      "electorate_en": "Cameron County voters",
+      "electorate_es": "Votantes del condado de Cameron",
+      "chain": [
+        {
+          "en": "You vote for your precinct's county commissioner and for county judge.",
+          "es": "Usted vota por el comisionado de su precinto y por el juez del condado."
+        }
+      ],
+      "deciders_en": "Commissioners Court: the county judge, elected countywide, and four commissioners, one per precinct, all serving 4-year terms.",
+      "deciders_es": "La Corte de Comisionados: el juez del condado, elegido en todo el condado, y cuatro comisionados, uno por precinto, todos con periodos de 4 años.",
+      "citations": [
+        {
+          "label": "Tex. Const. art. V, § 18(b)",
+          "url": "https://statutes.capitol.texas.gov/Docs/CN/htm/CN.5.htm#5.18"
+        },
+        {
+          "label": "Tex. Const. art. V, § 15",
+          "url": "https://statutes.capitol.texas.gov/Docs/CN/htm/CN.5.htm#5.15"
+        }
+      ],
+      "needs_review": true
+    },
+    "port_brownsville": {
+      "steps": 1,
+      "electorate_en": "Voters who live in the Brownsville Navigation District",
+      "electorate_es": "Votantes que viven en el Distrito de Navegación de Brownsville",
+      "chain": [
+        {
+          "en": "Voters in the navigation district elect the Port's commissioners in May.",
+          "es": "Los votantes del distrito de navegación eligen en mayo a los comisionados del Puerto."
+        }
+      ],
+      "deciders_en": "Five commissioners, one per place. The terms listed on the Port's site run four years.",
+      "deciders_es": "Cinco comisionados, uno por puesto. Los periodos que muestra el sitio del Puerto son de cuatro años.",
+      "citations": [
+        {
+          "label": "Port of Brownsville, BND elections",
+          "url": "https://www.portofbrownsville.com/commission/bnd-election/"
+        }
+      ],
+      "notes": "The district's enabling statute was not located on 2026-11-30 (Special District Local Laws Code ch. 5015 did not load). Find and cite it before marking reviewed.",
+      "needs_review": true
+    },
+    "starbase": {
+      "steps": 1,
+      "electorate_en": "Voters who live in the City of Starbase",
+      "electorate_es": "Votantes que viven en la Ciudad de Starbase",
+      "chain": [
+        {
+          "en": "Voters who live in Starbase elect the city commission.",
+          "es": "Los votantes que viven en Starbase eligen a la comisión de la ciudad."
+        }
+      ],
+      "deciders_en": "A mayor and two commissioners. The first were elected in May 2025.",
+      "deciders_es": "Un alcalde y dos comisionados. Los primeros fueron elegidos en mayo de 2025.",
+      "note_en": "Beach closure orders are issued by the mayor under city ordinance and a Texas Space Commission order.",
+      "note_es": "Las órdenes de cierre de playa las emite el alcalde con base en una ordenanza de la ciudad y una orden de la Comisión Espacial de Texas.",
+      "citations": [
+        {
+          "label": "City of Starbase, City Commission and Staff",
+          "url": "https://www.starbase.texas.gov/city-commission-and-staff"
+        },
+        {
+          "label": "City of Starbase, Beach and Road Access",
+          "url": "https://www.starbase.texas.gov/beach-road-access"
+        }
+      ],
+      "needs_review": true
+    },
+    "tx_legislature": {
+      "steps": 1,
+      "electorate_en": "Voters in each district",
+      "electorate_es": "Votantes de cada distrito",
+      "chain": [
+        {
+          "en": "You vote for your state representative every 2 years and your state senator every 4 years.",
+          "es": "Usted vota por su representante estatal cada 2 años y por su senador estatal cada 4 años."
+        }
+      ],
+      "deciders_en": "Cameron County is in House Districts 35, 37 and 38 and Senate District 27 (89th Legislature). New House members take office on the day the regular session convenes.",
+      "deciders_es": "El condado de Cameron está en los distritos 35, 37 y 38 de la Cámara y en el distrito 27 del Senado (89.ª Legislatura). Los nuevos miembros de la Cámara asumen el cargo el día en que inicia la sesión ordinaria.",
+      "citations": [
+        {
+          "label": "Tex. Const. art. III, §§ 3–4",
+          "url": "https://statutes.capitol.texas.gov/Docs/CN/htm/CN.3.htm#3.3"
+        },
+        {
+          "label": "Legislative Reference Library, House members by county",
+          "url": "https://lrl.texas.gov/legeLeaders/ceo/ceoByCounty.cfm?chamber=h"
+        },
+        {
+          "label": "Legislative Reference Library, Senate members by county",
+          "url": "https://lrl.texas.gov/legeLeaders/ceo/ceoByCounty.cfm?chamber=s"
+        }
+      ],
+      "notes": "District numbers are for the 89th Legislature; confirm for the 90th before launch.",
+      "needs_review": true
+    }
+  },
+  "events": [
+    {
+      "body": "ferc",
+      "docket_or_item": "CP16-116-000",
+      "how_to_participate_en": "File through FERC Online (eComment or eFiling) and cite the docket number. Get email alerts for the docket with FERC eSubscription. Docket: CP16-116-000.",
+      "how_to_participate_es": "Presente su participación en FERC Online (eComment o eFiling) y cite el número de expediente. Reciba alertas por correo con eSubscription de FERC. Expediente: CP16-116-000.",
+      "source_url": "https://www.federalregister.gov/documents/2025/08/05/2025-14836/texas-lng-brownsville-llc-notice-of-availability-of-the-final-supplemental-environmental-impact",
+      "retrieved_at": "2026-11-30",
+      "needs_review": true,
+      "projects": [
+        "texas_lng"
+      ],
+      "actions": [
+        {
+          "kind": "alerts",
+          "label_en": "Get email alerts for this docket",
+          "label_es": "Recibir alertas por correo de este expediente",
+          "url": "https://www.ferc.gov/how-to-esubscribe"
+        }
+      ],
+      "id": "ferc-2025-14836",
+      "title_en": "FERC notice published: Texas LNG terminal",
+      "title_es": "FERC publicó un aviso: Terminal Texas LNG",
+      "event_type": "filing",
+      "start_date": "2025-08-05",
+      "deadline_date": null,
+      "notes": "FR 2025-14836, published 2025-08-05: \"Texas LNG Brownsville LLC; Notice of Availability of the Final Supplemental Environmental Impact Statement for the Proposed Texas LNG Project\"."
+    },
+    {
+      "body": "ferc",
+      "docket_or_item": "CP16-454-000, CP16-455-000, CP20-481-000",
+      "how_to_participate_en": "File through FERC Online (eComment or eFiling) and cite the docket number. Get email alerts for the docket with FERC eSubscription. Docket: CP16-454-000, CP16-455-000, CP20-481-000.",
+      "how_to_participate_es": "Presente su participación en FERC Online (eComment o eFiling) y cite el número de expediente. Reciba alertas por correo con eSubscription de FERC. Expediente: CP16-454-000, CP16-455-000, CP20-481-000.",
+      "source_url": "https://www.federalregister.gov/documents/2025/08/05/2025-14837/rio-grande-lng-llc-rio-bravo-pipeline-company-llc-notice-of-availability-of-the-final-supplemental",
+      "retrieved_at": "2026-11-30",
+      "needs_review": true,
+      "projects": [
+        "rio_grande_lng"
+      ],
+      "actions": [
+        {
+          "kind": "alerts",
+          "label_en": "Get email alerts for this docket",
+          "label_es": "Recibir alertas por correo de este expediente",
+          "url": "https://www.ferc.gov/how-to-esubscribe"
+        }
+      ],
+      "id": "ferc-2025-14837",
+      "title_en": "FERC notice published: Rio Bravo Pipeline / Rio Grande LNG terminal",
+      "title_es": "FERC publicó un aviso: Gasoducto Rio Bravo / Terminal Rio Grande LNG",
+      "event_type": "filing",
+      "start_date": "2025-08-05",
+      "deadline_date": null,
+      "notes": "FR 2025-14837, published 2025-08-05: \"Rio Grande LNG, LLC; Rio Bravo Pipeline Company, LLC; Notice of Availability of the Final Supplemental Environmental Impact Statement for the Proposed Rio Grande LNG Terminal and Rio Bravo Pipeline Project\"."
+    },
+    {
+      "body": "ferc",
+      "docket_or_item": "CP26-31-000",
+      "how_to_participate_en": "File through FERC Online (eComment or eFiling) and cite the docket number. Get email alerts for the docket with FERC eSubscription. Docket: CP26-31-000.",
+      "how_to_participate_es": "Presente su participación en FERC Online (eComment o eFiling) y cite el número de expediente. Reciba alertas por correo con eSubscription de FERC. Expediente: CP26-31-000.",
+      "source_url": "https://www.federalregister.gov/documents/2025/12/05/2025-22118/rio-grande-lng-llc-rio-grande-lng-train-4-llc-rio-grande-lng-train-5-llc-notice-of-application-and",
+      "retrieved_at": "2026-11-30",
+      "needs_review": true,
+      "projects": [
+        "rio_grande_lng"
+      ],
+      "actions": [
+        {
+          "kind": "alerts",
+          "label_en": "Get email alerts for this docket",
+          "label_es": "Recibir alertas por correo de este expediente",
+          "url": "https://www.ferc.gov/how-to-esubscribe"
+        }
+      ],
+      "id": "ferc-2025-22118",
+      "title_en": "FERC notice published: Rio Grande LNG capacity amendment (Trains 1–5)",
+      "title_es": "FERC publicó un aviso: Enmienda de capacidad de Rio Grande LNG (Trenes 1 a 5)",
+      "event_type": "filing",
+      "start_date": "2025-12-05",
+      "deadline_date": null,
+      "notes": "FR 2025-22118, published 2025-12-05: \"Rio Grande LNG, LLC, Rio Grande LNG Train 4, LLC, Rio Grande LNG Train 5, LLC; Notice of Application and Establishing Intervention Deadline\"."
+    },
+    {
+      "body": "ferc",
+      "docket_or_item": "CP26-31-000",
+      "how_to_participate_en": "File through FERC Online (eComment or eFiling) and cite the docket number. Get email alerts for the docket with FERC eSubscription. Docket: CP26-31-000.",
+      "how_to_participate_es": "Presente su participación en FERC Online (eComment o eFiling) y cite el número de expediente. Reciba alertas por correo con eSubscription de FERC. Expediente: CP26-31-000.",
+      "source_url": "https://www.federalregister.gov/documents/2025/12/05/2025-22118/rio-grande-lng-llc-rio-grande-lng-train-4-llc-rio-grande-lng-train-5-llc-notice-of-application-and",
+      "retrieved_at": "2026-11-30",
+      "needs_review": true,
+      "projects": [
+        "rio_grande_lng"
+      ],
+      "actions": [
+        {
+          "kind": "alerts",
+          "label_en": "Get email alerts for this docket",
+          "label_es": "Recibir alertas por correo de este expediente",
+          "url": "https://www.ferc.gov/how-to-esubscribe"
+        }
+      ],
+      "id": "ferc-2025-22118-deadline",
+      "title_en": "Deadline to intervene or protest (date needs checking): Rio Grande LNG capacity amendment (Trains 1–5)",
+      "title_es": "Fecha límite para intervenir o protestar (fecha por verificar): Enmienda de capacidad de Rio Grande LNG (Trenes 1 a 5)",
+      "event_type": "filing",
+      "start_date": "2025-12-05",
+      "deadline_date": null,
+      "notes": "FR 2025-22118, published 2025-12-05: \"Rio Grande LNG, LLC, Rio Grande LNG Train 4, LLC, Rio Grande LNG Train 5, LLC; Notice of Application and Establishing Intervention Deadline\". More than one possible deadline; none chosen. 2025-12-23: \"The deadline for filing a motion to intervene is 5:00 p.m. Eastern Time on December 23, 2025.\" | 2026-12-23: \"Intervention Deadline: 5:00 p.m. Eastern Time on December 23, 2026.\""
+    },
+    {
+      "body": "ferc",
+      "docket_or_item": "CP26-532-000",
+      "how_to_participate_en": "File through FERC Online (eComment or eFiling) and cite the docket number. Get email alerts for the docket with FERC eSubscription. Docket: CP26-532-000.",
+      "how_to_participate_es": "Presente su participación en FERC Online (eComment o eFiling) y cite el número de expediente. Reciba alertas por correo con eSubscription de FERC. Expediente: CP26-532-000.",
+      "source_url": "https://www.federalregister.gov/documents/2026/03/12/2026-04865/rio-grande-lng-train-6-llc-notice-of-scoping-period-requesting-comments-on-environmental-issues-for",
+      "retrieved_at": "2026-11-30",
+      "needs_review": true,
+      "projects": [
+        "rio_grande_lng"
+      ],
+      "actions": [
+        {
+          "kind": "alerts",
+          "label_en": "Get email alerts for this docket",
+          "label_es": "Recibir alertas por correo de este expediente",
+          "url": "https://www.ferc.gov/how-to-esubscribe"
+        }
+      ],
+      "id": "ferc-2026-04865",
+      "title_en": "FERC notice published: Rio Grande LNG Train 6 expansion",
+      "title_es": "FERC publicó un aviso: Ampliación Tren 6 de Rio Grande LNG",
+      "event_type": "filing",
+      "start_date": "2026-03-12",
+      "deadline_date": null,
+      "notes": "FR 2026-04865, published 2026-03-12: \"Rio Grande LNG Train 6, LLC; Notice of Scoping Period Requesting Comments on Environmental Issues for the Planned Rio Grande LNG Expansion Project, and Notice of Public Scoping Sessions\"."
+    },
+    {
+      "body": "ferc",
+      "docket_or_item": "CP16-454-000, CP16-455-000, CP20-481-000, CP24-70-000",
+      "how_to_participate_en": "File through FERC Online (eComment or eFiling) and cite the docket number. Get email alerts for the docket with FERC eSubscription. Docket: CP16-454-000, CP16-455-000, CP20-481-000, CP24-70-000.",
+      "how_to_participate_es": "Presente su participación en FERC Online (eComment o eFiling) y cite el número de expediente. Reciba alertas por correo con eSubscription de FERC. Expediente: CP16-454-000, CP16-455-000, CP20-481-000, CP24-70-000.",
+      "source_url": "https://www.federalregister.gov/documents/2026/03/17/2026-05171/sunshine-act-meeting-notice",
+      "retrieved_at": "2026-11-30",
+      "needs_review": true,
+      "projects": [
+        "rio_grande_lng"
+      ],
+      "actions": [
+        {
+          "kind": "alerts",
+          "label_en": "Get email alerts for this docket",
+          "label_es": "Recibir alertas por correo de este expediente",
+          "url": "https://www.ferc.gov/how-to-esubscribe"
+        }
+      ],
+      "id": "ferc-2026-05171-meeting",
+      "title_en": "FERC open meeting may act on Rio Bravo Pipeline / Rio Grande LNG Trains 4 and 5 / Rio Grande LNG terminal",
+      "title_es": "Reunión pública de FERC podría decidir sobre Gasoducto Rio Bravo / Terminal Rio Grande LNG / Trenes 4 y 5 de Rio Grande LNG",
+      "event_type": "vote",
+      "start_date": "2026-03-19",
+      "deadline_date": null,
+      "notes": "FR 2026-05171, published 2026-03-17: \"Sunshine Act Meeting Notice\". Date from: \"TIME AND DATE: March 19, 2026\""
+    },
+    {
+      "body": "ferc",
+      "docket_or_item": "CP26-532-000",
+      "how_to_participate_en": "File through FERC Online (eComment or eFiling) and cite the docket number. Get email alerts for the docket with FERC eSubscription. Docket: CP26-532-000.",
+      "how_to_participate_es": "Presente su participación en FERC Online (eComment o eFiling) y cite el número de expediente. Reciba alertas por correo con eSubscription de FERC. Expediente: CP26-532-000.",
+      "source_url": "https://www.federalregister.gov/documents/2026/03/12/2026-04865/rio-grande-lng-train-6-llc-notice-of-scoping-period-requesting-comments-on-environmental-issues-for",
+      "retrieved_at": "2026-11-30",
+      "needs_review": true,
+      "projects": [
+        "rio_grande_lng"
+      ],
+      "actions": [
+        {
+          "kind": "comment",
+          "label_en": "Comment online (eComment)",
+          "label_es": "Comentar en línea (eComment)",
+          "note_en": "No account needed; up to 10,000 characters. A comment does not make you an intervenor.",
+          "note_es": "No necesita cuenta; hasta 10,000 caracteres. Comentar no lo convierte en parte interviniente.",
+          "url": "https://ferconline.ferc.gov/QuickComment.aspx"
+        },
+        {
+          "kind": "alerts",
+          "label_en": "Get email alerts for this docket",
+          "label_es": "Recibir alertas por correo de este expediente",
+          "url": "https://www.ferc.gov/how-to-esubscribe"
+        }
+      ],
+      "id": "ferc-2026-04865-deadline",
+      "title_en": "Scoping comments due: Rio Grande LNG Train 6 expansion",
+      "title_es": "Fecha límite para comentarios sobre el alcance: Ampliación Tren 6 de Rio Grande LNG",
+      "event_type": "comment_deadline",
+      "start_date": "2026-03-12",
+      "deadline_date": "2026-04-08",
+      "notes": "FR 2026-04865, published 2026-03-12: \"Rio Grande LNG Train 6, LLC; Notice of Scoping Period Requesting Comments on Environmental Issues for the Planned Rio Grande LNG Expansion Project, and Notice of Public Scoping Sessions\". Deadline from: \"To ensure that your comments are timely and properly recorded, please submit your comments so that the Commission receives them in Washington, DC on or before 5:00 p.m. Eastern Time on April 8, 2026.\""
+    },
+    {
+      "body": "ferc",
+      "docket_or_item": "CP16-454-000, CP24-70-000",
+      "how_to_participate_en": "File through FERC Online (eComment or eFiling) and cite the docket number. Get email alerts for the docket with FERC eSubscription. Docket: CP16-454-000, CP24-70-000.",
+      "how_to_participate_es": "Presente su participación en FERC Online (eComment o eFiling) y cite el número de expediente. Reciba alertas por correo con eSubscription de FERC. Expediente: CP16-454-000, CP24-70-000.",
+      "source_url": "https://www.federalregister.gov/documents/2026/05/05/2026-08707/rio-grande-lng-llc-rio-grande-lng-train-4-llc-rio-grande-lng-train-5-llc-notice-of-request-for",
+      "retrieved_at": "2026-11-30",
+      "needs_review": true,
+      "projects": [
+        "rio_grande_lng"
+      ],
+      "actions": [
+        {
+          "kind": "alerts",
+          "label_en": "Get email alerts for this docket",
+          "label_es": "Recibir alertas por correo de este expediente",
+          "url": "https://www.ferc.gov/how-to-esubscribe"
+        }
+      ],
+      "id": "ferc-2026-08707",
+      "title_en": "FERC notice published: Rio Grande LNG Trains 4 and 5 / Rio Grande LNG terminal",
+      "title_es": "FERC publicó un aviso: Terminal Rio Grande LNG / Trenes 4 y 5 de Rio Grande LNG",
+      "event_type": "filing",
+      "start_date": "2026-05-05",
+      "deadline_date": null,
+      "notes": "FR 2026-08707, published 2026-05-05: \"Rio Grande LNG, LLC, Rio Grande LNG Train 4, LLC, Rio Grande LNG Train 5, LLC; Notice of Request for Extension of Time\"."
+    },
+    {
+      "body": "ferc",
+      "docket_or_item": "CP16-454-000, CP24-70-000",
+      "how_to_participate_en": "File through FERC Online (eComment or eFiling) and cite the docket number. Get email alerts for the docket with FERC eSubscription. Docket: CP16-454-000, CP24-70-000.",
+      "how_to_participate_es": "Presente su participación en FERC Online (eComment o eFiling) y cite el número de expediente. Reciba alertas por correo con eSubscription de FERC. Expediente: CP16-454-000, CP24-70-000.",
+      "source_url": "https://www.federalregister.gov/documents/2026/05/05/2026-08707/rio-grande-lng-llc-rio-grande-lng-train-4-llc-rio-grande-lng-train-5-llc-notice-of-request-for",
+      "retrieved_at": "2026-11-30",
+      "needs_review": true,
+      "projects": [
+        "rio_grande_lng"
+      ],
+      "actions": [
+        {
+          "kind": "comment",
+          "label_en": "Comment online (eComment)",
+          "label_es": "Comentar en línea (eComment)",
+          "note_en": "No account needed; up to 10,000 characters. A comment does not make you an intervenor.",
+          "note_es": "No necesita cuenta; hasta 10,000 caracteres. Comentar no lo convierte en parte interviniente.",
+          "url": "https://ferconline.ferc.gov/QuickComment.aspx"
+        },
+        {
+          "kind": "alerts",
+          "label_en": "Get email alerts for this docket",
+          "label_es": "Recibir alertas por correo de este expediente",
+          "url": "https://www.ferc.gov/how-to-esubscribe"
+        }
+      ],
+      "id": "ferc-2026-08707-deadline",
+      "title_en": "Comments due on extension request: Rio Grande LNG Trains 4 and 5 / Rio Grande LNG terminal",
+      "title_es": "Fecha límite para comentar la solicitud de prórroga: Terminal Rio Grande LNG / Trenes 4 y 5 de Rio Grande LNG",
+      "event_type": "comment_deadline",
+      "start_date": "2026-05-05",
+      "deadline_date": "2026-05-15",
+      "notes": "FR 2026-08707, published 2026-05-05: \"Rio Grande LNG, LLC, Rio Grande LNG Train 4, LLC, Rio Grande LNG Train 5, LLC; Notice of Request for Extension of Time\". Deadline from: \"Comment Date: 5:00 p.m. Eastern Time on May 15, 2026.\""
+    },
+    {
+      "body": "ferc",
+      "docket_or_item": "CP26-532-000",
+      "how_to_participate_en": "File through FERC Online (eComment or eFiling) and cite the docket number. Get email alerts for the docket with FERC eSubscription. Docket: CP26-532-000.",
+      "how_to_participate_es": "Presente su participación en FERC Online (eComment o eFiling) y cite el número de expediente. Reciba alertas por correo con eSubscription de FERC. Expediente: CP26-532-000.",
+      "source_url": "https://www.federalregister.gov/documents/2026/06/12/2026-11880/rio-grande-lng-train-6-llc-notice-of-application-and-establishing-intervention-deadline",
+      "retrieved_at": "2026-11-30",
+      "needs_review": true,
+      "projects": [
+        "rio_grande_lng"
+      ],
+      "actions": [
+        {
+          "kind": "alerts",
+          "label_en": "Get email alerts for this docket",
+          "label_es": "Recibir alertas por correo de este expediente",
+          "url": "https://www.ferc.gov/how-to-esubscribe"
+        }
+      ],
+      "id": "ferc-2026-11880",
+      "title_en": "FERC notice published: Rio Grande LNG Train 6 expansion",
+      "title_es": "FERC publicó un aviso: Ampliación Tren 6 de Rio Grande LNG",
+      "event_type": "filing",
+      "start_date": "2026-06-12",
+      "deadline_date": null,
+      "notes": "FR 2026-11880, published 2026-06-12: \"Rio Grande LNG Train 6, LLC; Notice of Application and Establishing Intervention Deadline\"."
+    },
+    {
+      "body": "ferc",
+      "docket_or_item": "CP26-532-000",
+      "how_to_participate_en": "File through FERC Online (eComment or eFiling) and cite the docket number. Get email alerts for the docket with FERC eSubscription. Docket: CP26-532-000.",
+      "how_to_participate_es": "Presente su participación en FERC Online (eComment o eFiling) y cite el número de expediente. Reciba alertas por correo con eSubscription de FERC. Expediente: CP26-532-000.",
+      "source_url": "https://www.federalregister.gov/documents/2026/06/12/2026-11880/rio-grande-lng-train-6-llc-notice-of-application-and-establishing-intervention-deadline",
+      "retrieved_at": "2026-11-30",
+      "needs_review": true,
+      "projects": [
+        "rio_grande_lng"
+      ],
+      "actions": [
+        {
+          "kind": "comment",
+          "label_en": "Comment online (eComment)",
+          "label_es": "Comentar en línea (eComment)",
+          "note_en": "No account needed; up to 10,000 characters. A comment does not make you an intervenor.",
+          "note_es": "No necesita cuenta; hasta 10,000 caracteres. Comentar no lo convierte en parte interviniente.",
+          "url": "https://ferconline.ferc.gov/QuickComment.aspx"
+        },
+        {
+          "kind": "intervene",
+          "label_en": "How to intervene",
+          "label_es": "Cómo intervenir",
+          "note_en": "Intervenors can ask FERC for rehearing and appeal in court. Requires a FERC Online account and eFiling.",
+          "note_es": "Las partes intervinientes pueden pedir a FERC una nueva audiencia y apelar en la corte. Requiere una cuenta de FERC Online y eFiling.",
+          "url": "https://www.ferc.gov/how-intervene"
+        },
+        {
+          "kind": "alerts",
+          "label_en": "Get email alerts for this docket",
+          "label_es": "Recibir alertas por correo de este expediente",
+          "url": "https://www.ferc.gov/how-to-esubscribe"
+        }
+      ],
+      "id": "ferc-2026-11880-deadline",
+      "title_en": "Deadline to intervene or protest: Rio Grande LNG Train 6 expansion",
+      "title_es": "Fecha límite para intervenir o protestar: Ampliación Tren 6 de Rio Grande LNG",
+      "event_type": "comment_deadline",
+      "start_date": "2026-06-12",
+      "deadline_date": "2026-06-30",
+      "notes": "FR 2026-11880, published 2026-06-12: \"Rio Grande LNG Train 6, LLC; Notice of Application and Establishing Intervention Deadline\". Deadline from: \"The deadline for filing a motion to intervene is 5:00 p.m. Eastern Time on June 30, 2026.\""
+    },
+    {
+      "body": "ferc",
+      "docket_or_item": "CP26-532-000",
+      "how_to_participate_en": "File through FERC Online (eComment or eFiling) and cite the docket number. Get email alerts for the docket with FERC eSubscription. Docket: CP26-532-000.",
+      "how_to_participate_es": "Presente su participación en FERC Online (eComment o eFiling) y cite el número de expediente. Reciba alertas por correo con eSubscription de FERC. Expediente: CP26-532-000.",
+      "source_url": "https://www.federalregister.gov/documents/2026/08/03/2026-15695/rio-grande-lng-train-6-llc-notice-of-intent-to-prepare-an-environmental-impact-statement-for-the",
+      "retrieved_at": "2026-11-30",
+      "needs_review": true,
+      "projects": [
+        "rio_grande_lng"
+      ],
+      "actions": [
+        {
+          "kind": "alerts",
+          "label_en": "Get email alerts for this docket",
+          "label_es": "Recibir alertas por correo de este expediente",
+          "url": "https://www.ferc.gov/how-to-esubscribe"
+        }
+      ],
+      "id": "ferc-2026-15695",
+      "title_en": "FERC notice published: Rio Grande LNG Train 6 expansion",
+      "title_es": "FERC publicó un aviso: Ampliación Tren 6 de Rio Grande LNG",
+      "event_type": "filing",
+      "start_date": "2026-08-03",
+      "deadline_date": null,
+      "notes": "FR 2026-15695, published 2026-08-03: \"Rio Grande LNG Train 6, LLC; Notice of Intent To Prepare an Environmental Impact Statement for the Proposed Rio Grande LNG Expansion Project, Request for Comments on Environmental Issues, Notice of Public Scoping Session, and Schedule for Environmental Review\"."
+    },
+    {
+      "body": "ferc",
+      "docket_or_item": "CP26-31-000",
+      "how_to_participate_en": "File through FERC Online (eComment or eFiling) and cite the docket number. Get email alerts for the docket with FERC eSubscription. Docket: CP26-31-000.",
+      "how_to_participate_es": "Presente su participación en FERC Online (eComment o eFiling) y cite el número de expediente. Reciba alertas por correo con eSubscription de FERC. Expediente: CP26-31-000.",
+      "source_url": "https://www.federalregister.gov/documents/2026/08/19/2026-16922/rio-grande-lng-llc-rio-grande-lng-train-4-llc-rio-grande-lng-train-5-llc-notice-of-schedule-for-the",
+      "retrieved_at": "2026-11-30",
+      "needs_review": true,
+      "projects": [
+        "rio_grande_lng"
+      ],
+      "actions": [
+        {
+          "kind": "alerts",
+          "label_en": "Get email alerts for this docket",
+          "label_es": "Recibir alertas por correo de este expediente",
+          "url": "https://www.ferc.gov/how-to-esubscribe"
+        }
+      ],
+      "id": "ferc-2026-16922",
+      "title_en": "FERC notice published: Rio Grande LNG capacity amendment (Trains 1–5)",
+      "title_es": "FERC publicó un aviso: Enmienda de capacidad de Rio Grande LNG (Trenes 1 a 5)",
+      "event_type": "filing",
+      "start_date": "2026-08-19",
+      "deadline_date": null,
+      "notes": "FR 2026-16922, published 2026-08-19: \"Rio Grande LNG, LLC, Rio Grande LNG Train 4, LLC, Rio Grande LNG Train 5, LLC; Notice of Schedule for the Preparation of an Environmental Assessment for the Rio Grande LNG Capacity Amendment\"."
+    },
+    {
+      "body": "ferc",
+      "docket_or_item": "CP26-31-000",
+      "how_to_participate_en": "File through FERC Online (eComment or eFiling) and cite the docket number. Get email alerts for the docket with FERC eSubscription. Docket: CP26-31-000.",
+      "how_to_participate_es": "Presente su participación en FERC Online (eComment o eFiling) y cite el número de expediente. Reciba alertas por correo con eSubscription de FERC. Expediente: CP26-31-000.",
+      "source_url": "https://www.federalregister.gov/documents/2026/08/19/2026-16922/rio-grande-lng-llc-rio-grande-lng-train-4-llc-rio-grande-lng-train-5-llc-notice-of-schedule-for-the",
+      "retrieved_at": "2026-11-30",
+      "needs_review": true,
+      "projects": [
+        "rio_grande_lng"
+      ],
+      "actions": [
+        {
+          "kind": "alerts",
+          "label_en": "Get email alerts for this docket",
+          "label_es": "Recibir alertas por correo de este expediente",
+          "url": "https://www.ferc.gov/how-to-esubscribe"
+        }
+      ],
+      "id": "ferc-2026-16922-environmental-assessment-due",
+      "title_en": "Environmental assessment due: Rio Grande LNG capacity amendment (Trains 1–5)",
+      "title_es": "Se publica la evaluación ambiental: Enmienda de capacidad de Rio Grande LNG (Trenes 1 a 5)",
+      "event_type": "filing",
+      "start_date": "2026-08-25",
+      "deadline_date": null,
+      "notes": "FR 2026-16922, published 2026-08-19: \"Rio Grande LNG, LLC, Rio Grande LNG Train 4, LLC, Rio Grande LNG Train 5, LLC; Notice of Schedule for the Preparation of an Environmental Assessment for the Rio Grande LNG Capacity Amendment\". From the schedule: \"Issuance of EA August 25, 2026\""
+    },
+    {
+      "body": "ferc",
+      "docket_or_item": "CP26-532-000",
+      "how_to_participate_en": "File through FERC Online (eComment or eFiling) and cite the docket number. Get email alerts for the docket with FERC eSubscription. Docket: CP26-532-000.",
+      "how_to_participate_es": "Presente su participación en FERC Online (eComment o eFiling) y cite el número de expediente. Reciba alertas por correo con eSubscription de FERC. Expediente: CP26-532-000.",
+      "source_url": "https://www.federalregister.gov/documents/2026/08/03/2026-15695/rio-grande-lng-train-6-llc-notice-of-intent-to-prepare-an-environmental-impact-statement-for-the",
+      "retrieved_at": "2026-11-30",
+      "needs_review": true,
+      "projects": [
+        "rio_grande_lng"
+      ],
+      "actions": [
+        {
+          "kind": "comment",
+          "label_en": "Comment online (eComment)",
+          "label_es": "Comentar en línea (eComment)",
+          "note_en": "No account needed; up to 10,000 characters. A comment does not make you an intervenor.",
+          "note_es": "No necesita cuenta; hasta 10,000 caracteres. Comentar no lo convierte en parte interviniente.",
+          "url": "https://ferconline.ferc.gov/QuickComment.aspx"
+        },
+        {
+          "kind": "alerts",
+          "label_en": "Get email alerts for this docket",
+          "label_es": "Recibir alertas por correo de este expediente",
+          "url": "https://www.ferc.gov/how-to-esubscribe"
+        }
+      ],
+      "id": "ferc-2026-15695-deadline",
+      "title_en": "Scoping comments due: Rio Grande LNG Train 6 expansion",
+      "title_es": "Fecha límite para comentarios sobre el alcance: Ampliación Tren 6 de Rio Grande LNG",
+      "event_type": "comment_deadline",
+      "start_date": "2026-08-03",
+      "deadline_date": "2026-08-31",
+      "notes": "FR 2026-15695, published 2026-08-03: \"Rio Grande LNG Train 6, LLC; Notice of Intent To Prepare an Environmental Impact Statement for the Proposed Rio Grande LNG Expansion Project, Request for Comments on Environmental Issues, Notice of Public Scoping Session, and Schedule for Environmental Review\". Deadline from: \"To ensure that your comments are timely and properly recorded, please submit your comments so that the Commission receives them in Washington, DC on or before 5:00 p.m. Eastern Time on August 31, 2026.\""
+    },
+    {
+      "body": "ferc",
+      "docket_or_item": "CP26-532-000",
+      "how_to_participate_en": "File through FERC Online (eComment or eFiling) and cite the docket number. Get email alerts for the docket with FERC eSubscription. Docket: CP26-532-000.",
+      "how_to_participate_es": "Presente su participación en FERC Online (eComment o eFiling) y cite el número de expediente. Reciba alertas por correo con eSubscription de FERC. Expediente: CP26-532-000.",
+      "source_url": "https://www.federalregister.gov/documents/2026/09/01/2026-17848/rio-grande-lng-train-6-llc-notice-of-rescheduled-virtual-scoping-session-for-the-proposed-rio-grande",
+      "retrieved_at": "2026-11-30",
+      "needs_review": true,
+      "projects": [
+        "rio_grande_lng"
+      ],
+      "actions": [
+        {
+          "kind": "alerts",
+          "label_en": "Get email alerts for this docket",
+          "label_es": "Recibir alertas por correo de este expediente",
+          "url": "https://www.ferc.gov/how-to-esubscribe"
+        }
+      ],
+      "id": "ferc-2026-17848",
+      "title_en": "FERC notice published: Rio Grande LNG Train 6 expansion",
+      "title_es": "FERC publicó un aviso: Ampliación Tren 6 de Rio Grande LNG",
+      "event_type": "filing",
+      "start_date": "2026-09-01",
+      "deadline_date": null,
+      "notes": "FR 2026-17848, published 2026-09-01: \"Rio Grande LNG Train 6, LLC; Notice of Rescheduled Virtual Scoping Session for the Proposed Rio Grande LNG Expansion Project\"."
+    },
+    {
+      "body": "ferc",
+      "docket_or_item": "CP26-532-000",
+      "how_to_participate_en": "File through FERC Online (eComment or eFiling) and cite the docket number. Get email alerts for the docket with FERC eSubscription. Docket: CP26-532-000.",
+      "how_to_participate_es": "Presente su participación en FERC Online (eComment o eFiling) y cite el número de expediente. Reciba alertas por correo con eSubscription de FERC. Expediente: CP26-532-000.",
+      "source_url": "https://www.federalregister.gov/documents/2026/09/01/2026-17848/rio-grande-lng-train-6-llc-notice-of-rescheduled-virtual-scoping-session-for-the-proposed-rio-grande",
+      "retrieved_at": "2026-11-30",
+      "needs_review": true,
+      "projects": [
+        "rio_grande_lng"
+      ],
+      "actions": [
+        {
+          "kind": "comment",
+          "label_en": "Comment online (eComment)",
+          "label_es": "Comentar en línea (eComment)",
+          "note_en": "No account needed; up to 10,000 characters. A comment does not make you an intervenor.",
+          "note_es": "No necesita cuenta; hasta 10,000 caracteres. Comentar no lo convierte en parte interviniente.",
+          "url": "https://ferconline.ferc.gov/QuickComment.aspx"
+        },
+        {
+          "kind": "alerts",
+          "label_en": "Get email alerts for this docket",
+          "label_es": "Recibir alertas por correo de este expediente",
+          "url": "https://www.ferc.gov/how-to-esubscribe"
+        }
+      ],
+      "id": "ferc-2026-17848-deadline",
+      "title_en": "Scoping comments due: Rio Grande LNG Train 6 expansion",
+      "title_es": "Fecha límite para comentarios sobre el alcance: Ampliación Tren 6 de Rio Grande LNG",
+      "event_type": "comment_deadline",
+      "start_date": "2026-09-01",
+      "deadline_date": "2026-09-11",
+      "notes": "FR 2026-17848, published 2026-09-01: \"Rio Grande LNG Train 6, LLC; Notice of Rescheduled Virtual Scoping Session for the Proposed Rio Grande LNG Expansion Project\". Deadline from: \"With this notice the Commission is also extending the scoping period for the project, which will now close on September 11, 2026.\""
+    },
+    {
+      "id": "port-board-2026-10-07",
+      "body": "port_brownsville",
+      "docket_or_item": "Regular Board Meeting",
+      "title_en": "Port of Brownsville board meeting",
+      "title_es": "Reunión de la junta del Puerto de Brownsville",
+      "event_type": "meeting",
+      "start_date": "2026-10-07",
+      "deadline_date": null,
+      "how_to_participate_en": "Public comment (\"Public Audience\") comes near the start of the meeting. The agenda explains how to sign up to speak.",
+      "how_to_participate_es": "El comentario público (\"Public Audience\") es al inicio de la reunión. La agenda explica cómo inscribirse para hablar.",
+      "source_url": "https://www.portofbrownsville.com/wp-content/uploads/2026/10/2026-10-07-Amended-Regular-Board-Agenda.pdf",
+      "retrieved_at": "2026-11-30",
+      "needs_review": true,
+      "links": {
+        "agenda": "https://www.portofbrownsville.com/wp-content/uploads/2026/10/2026-10-07-Amended-Regular-Board-Agenda.pdf",
+        "minutes": "https://www.portofbrownsville.com/wp-content/uploads/2026/10/2026-10-07-Minutes.pdf",
+        "video": "https://www.youtube.com/watch?v=41SMq28z1UA",
+        "agenda_original": "https://www.portofbrownsville.com/wp-content/uploads/2026/10/10.7.26-Regular-Board-Agenda.pdf"
+      },
+      "actions": [
+        {
+          "kind": "speak",
+          "label_en": "How to speak at this meeting (agenda)",
+          "label_es": "Cómo hablar en esta reunión (agenda)",
+          "note_en": "The agenda explains how to sign up for Public Audience.",
+          "note_es": "La agenda explica cómo inscribirse para el comentario público.",
+          "url": "https://www.portofbrownsville.com/wp-content/uploads/2026/10/2026-10-07-Amended-Regular-Board-Agenda.pdf"
+        }
+      ],
+      "notes": "Commission page label: \"Amended Agenda 10-07-26\". Commission page label: \"10-7-26\"."
+    },
+    {
+      "id": "port-board-2026-10-20",
+      "body": "port_brownsville",
+      "docket_or_item": "Regular Board Meeting",
+      "title_en": "Port of Brownsville board meeting",
+      "title_es": "Reunión de la junta del Puerto de Brownsville",
+      "event_type": "meeting",
+      "start_date": "2026-10-20",
+      "deadline_date": null,
+      "how_to_participate_en": "Public comment (\"Public Audience\") comes near the start of the meeting. The agenda explains how to sign up to speak.",
+      "how_to_participate_es": "El comentario público (\"Public Audience\") es al inicio de la reunión. La agenda explica cómo inscribirse para hablar.",
+      "source_url": "https://www.portofbrownsville.com/wp-content/uploads/2026/10/2026-10-20-Regular-Board-Agenda.pdf",
+      "retrieved_at": "2026-11-30",
+      "needs_review": true,
+      "links": {
+        "agenda": "https://www.portofbrownsville.com/wp-content/uploads/2026/10/2026-10-20-Regular-Board-Agenda.pdf",
+        "minutes": "https://www.portofbrownsville.com/wp-content/uploads/2026/11/2026-10-20-Minutes.pdf",
+        "video": "https://www.youtube.com/watch?v=2XZStHr5x5g"
+      },
+      "actions": [
+        {
+          "kind": "speak",
+          "label_en": "How to speak at this meeting (agenda)",
+          "label_es": "Cómo hablar en esta reunión (agenda)",
+          "note_en": "The agenda explains how to sign up for Public Audience.",
+          "note_es": "La agenda explica cómo inscribirse para el comentario público.",
+          "url": "https://www.portofbrownsville.com/wp-content/uploads/2026/10/2026-10-20-Regular-Board-Agenda.pdf"
+        }
+      ],
+      "notes": "Drafted 2026-11-30 from the scanned minutes (2026-10-20-Minutes.pdf on the Port site), then checked claim by claim by a separate AI agent reading the page images; figures that OCR garbled were read from the images (second pipeline 4,319 ft; $1,000,000 crossing fee per line, then $100,000/yr; $2,946.65/yr easement fee for the second line; throughput about $8,244.23 and $164,884.57 per month). Not yet checked by a person. Scope is the SpaceX items and the lease item; the consent agenda, the Scouting MOU (tabled), the B2Z Engineering proposal, the SmartCom purchase and the executive-session action are left out on purpose. Agenda posted October 14, 2026 per its certification. Speakers' and attendees' names are in the minutes but are not recorded here.",
+      "projects": [
+        "spacex_starbase"
+      ],
+      "decisions": [
+        {
+          "item": "2 (Public Audience)",
+          "summary_en": "Two members of the public spoke about the SpaceX items (7(2)–7(3), 8 and 9).",
+          "summary_es": "Dos personas del público hablaron sobre los asuntos de SpaceX (7(2)–7(3), 8 y 9).",
+          "outcome": "other"
+        },
+        {
+          "item": "7(1)",
+          "summary_en": "Authorized staff to negotiate a new lease with B&L Freight Services, a current tenant, for an additional site of about 3.15 acres at 400 Yard Road. B&L is seeking a 5–10 year term to store and handle freight and non-hazardous dry bulk material.",
+          "summary_es": "Autorizó al personal a negociar un nuevo arrendamiento con B&L Freight Services, inquilino actual, para un terreno adicional de unos 3.15 acres en 400 Yard Road. B&L busca un plazo de 5 a 10 años para almacenar y manejar carga y material a granel seco no peligroso.",
+          "outcome": "approved",
+          "vote_en": "Unanimous.",
+          "vote_es": "Unánime."
+        },
+        {
+          "item": "7(2), 7(3)",
+          "summary_en": "Approved two 30-foot-wide easement and right-of-way agreements for SpaceX to run 16-inch underground natural gas pipelines through Port easements to its facilities outside Port property. The first is about 29,536 feet long, includes a fiber optic cable, and comes with a temporary work area of about 49 acres. The second is about 4,319 feet long, from the SH 48 right of way to SpaceX property south of R.L. Ostos Road. For each line SpaceX pays a $1,000,000 channel crossing fee and then $100,000 a year, plus easement fees and throughput fees on the gas it moves (estimated at about $8,244 and $164,885 a month).",
+          "summary_es": "Aprobó dos acuerdos de servidumbre y derecho de paso de 30 pies de ancho para que SpaceX tienda ductos subterráneos de gas natural de 16 pulgadas por servidumbres del Puerto hacia sus instalaciones fuera de terrenos del Puerto. El primero mide unos 29,536 pies, incluye un cable de fibra óptica y un área de trabajo temporal de unos 49 acres. El segundo mide unos 4,319 pies, desde el derecho de vía de la SH 48 hasta terrenos de SpaceX al sur de R.L. Ostos Road. Por cada ducto SpaceX paga una cuota de cruce del canal de $1,000,000 y luego $100,000 al año, más cuotas de servidumbre y cuotas por el volumen de gas transportado (unos $8,244 y $164,885 al mes, según las estimaciones).",
+          "outcome": "approved",
+          "vote_en": "Unanimous; all five commissioners present. One motion covered items 7(2)–7(3), 8 and 9.",
+          "vote_es": "Unánime; presentes los cinco comisionados. Una sola moción cubrió los puntos 7(2)–7(3), 8 y 9."
+        },
+        {
+          "item": "8",
+          "summary_en": "Authorized the Port Director and CEO to sign a memorandum of understanding with SpaceX, described as a binding framework. It covers the two pipeline easements; an option for the Port to buy about 14 acres adjacent to Ostos Road with a leaseback to SpaceX; short-term leases of about 81 acres in the Port business park at $7,000 per acre per month; good-faith talks on a public-private partnership to build a public dock at the Port; fill dirt sales at $5 per cubic yard; SpaceX paying the Port's consultant fees on SpaceX projects; vehicle access; and work with the U.S. Army Corps of Engineers on wetland delineations on unleased Port land. Some of the documents still need their own board approval.",
+          "summary_es": "Autorizó al director y CEO del Puerto a firmar un memorando de entendimiento con SpaceX, descrito como un marco vinculante. Cubre las dos servidumbres de los ductos; una opción para que el Puerto compre unos 14 acres junto a Ostos Road con arrendamiento posterior a favor de SpaceX; arrendamientos de corto plazo de unos 81 acres en el parque empresarial del Puerto a $7,000 por acre al mes; pláticas de buena fe sobre una asociación público-privada para construir un muelle público en el Puerto; venta de tierra de relleno a $5 por yarda cúbica; que SpaceX pague los honorarios de consultores del Puerto en proyectos de SpaceX; acceso vehicular; y trabajo con el Cuerpo de Ingenieros del Ejército de EE. UU. para delimitar humedales en terrenos del Puerto no arrendados. Algunos documentos aún requieren la aprobación de la junta.",
+          "outcome": "approved",
+          "vote_en": "Unanimous; same motion as items 7(2)–7(3) and 9.",
+          "vote_es": "Unánime; misma moción que los puntos 7(2)–7(3) y 9."
+        },
+        {
+          "item": "8 (purchase option)",
+          "summary_en": "The Port Director also asked the Board for authority to exercise the 14-acre purchase option. The motion approved item 8 \"as presented\" and does not say whether that authority was included.",
+          "summary_es": "El director del Puerto también pidió a la junta autorización para ejercer la opción de compra de los 14 acres. La moción aprobó el punto 8 \"tal como se presentó\" y no dice si esa autorización quedó incluida.",
+          "outcome": "other"
+        },
+        {
+          "item": "9",
+          "summary_en": "Authorized the Port Director and CEO to sign a route-use agreement letting SpaceX-related vehicles, including contractors and suppliers, use Port roads, the South Port Connector Road and the North Gate to reach sites along State Highway 4, to ease heavy construction traffic on the highway. The fee is $15 per vehicle plus the standard $4 daily entry fee.",
+          "summary_es": "Autorizó al director y CEO del Puerto a firmar un acuerdo de uso de ruta que permite a vehículos relacionados con SpaceX, incluidos contratistas y proveedores, usar caminos del Puerto, el South Port Connector Road y la Puerta Norte para llegar a obras a lo largo de la carretera estatal 4, y así aliviar el tráfico pesado de construcción en la carretera. La cuota es de $15 por vehículo más la cuota diaria normal de entrada de $4.",
+          "outcome": "approved",
+          "vote_en": "Unanimous; same motion as items 7(2)–7(3) and 8.",
+          "vote_es": "Unánime; misma moción que los puntos 7(2)–7(3) y 8."
+        }
+      ]
+    },
+    {
+      "id": "cameron-county-general-election-2026-11-03",
+      "body": "cameron_county",
+      "docket_or_item": "November 3, 2026 General and Special Elections",
+      "title_en": "Cameron County general election",
+      "title_es": "Elección general en el condado de Cameron",
+      "event_type": "election",
+      "start_date": "2026-11-03",
+      "deadline_date": null,
+      "how_to_participate_en": "Vote on Election Day at your assigned location. Look up your sample ballot and polling places on the Cameron County Elections page. Early voting runs Oct 19–30, 2026 (Texas Secretary of State).",
+      "how_to_participate_es": "Vote el día de la elección en su casilla asignada. Consulte su boleta de muestra y los lugares de votación en la página de Elecciones del condado de Cameron. La votación anticipada es del 19 al 30 de octubre de 2026 (Secretaría de Estado de Texas).",
+      "source_url": "https://www.cameroncountytx.gov/elections/",
+      "retrieved_at": "2026-10-27",
+      "needs_review": true,
+      "notes": "County page: \"Look up your sample ballot for the November 3, 2026 General and Special Elections.\" Early voting dates from https://www.sos.texas.gov/elections/voter/important-election-dates.shtml (\"Monday, October 19, 2026 – Friday, October 30, 2026\")."
+    },
+    {
+      "id": "port-board-2026-11-04",
+      "body": "port_brownsville",
+      "docket_or_item": "Regular Board Meeting",
+      "title_en": "Port of Brownsville board meeting",
+      "title_es": "Reunión de la junta del Puerto de Brownsville",
+      "event_type": "meeting",
+      "start_date": "2026-11-04",
+      "deadline_date": null,
+      "how_to_participate_en": "Public comment (\"Public Audience\") comes near the start of the meeting. The agenda explains how to sign up to speak.",
+      "how_to_participate_es": "El comentario público (\"Public Audience\") es al inicio de la reunión. La agenda explica cómo inscribirse para hablar.",
+      "source_url": "https://www.portofbrownsville.com/wp-content/uploads/2026/10/2026-11-04-Regular-Board-Agenda.pdf",
+      "retrieved_at": "2026-11-30",
+      "needs_review": true,
+      "links": {
+        "agenda": "https://www.portofbrownsville.com/wp-content/uploads/2026/10/2026-11-04-Regular-Board-Agenda.pdf",
+        "video": "https://www.youtube.com/watch?v=x3NGziakx2E"
+      },
+      "actions": [
+        {
+          "kind": "speak",
+          "label_en": "How to speak at this meeting (agenda)",
+          "label_es": "Cómo hablar en esta reunión (agenda)",
+          "note_en": "The agenda explains how to sign up for Public Audience.",
+          "note_es": "La agenda explica cómo inscribirse para el comentario público.",
+          "url": "https://www.portofbrownsville.com/wp-content/uploads/2026/10/2026-11-04-Regular-Board-Agenda.pdf"
+        }
+      ],
+      "notes": "Commission page label: \"11-04-2026\"."
+    },
+    {
+      "id": "port-board-2026-11-18",
+      "body": "port_brownsville",
+      "docket_or_item": "Regular Board Meeting",
+      "title_en": "Port of Brownsville board meeting",
+      "title_es": "Reunión de la junta del Puerto de Brownsville",
+      "event_type": "meeting",
+      "start_date": "2026-11-18",
+      "deadline_date": null,
+      "how_to_participate_en": "Public comment (\"Public Audience\") comes near the start of the meeting. The agenda explains how to sign up to speak.",
+      "how_to_participate_es": "El comentario público (\"Public Audience\") es al inicio de la reunión. La agenda explica cómo inscribirse para hablar.",
+      "source_url": "https://www.portofbrownsville.com/wp-content/uploads/2026/11/2026-11-18-Regular-Board-Agenda.pdf",
+      "retrieved_at": "2026-11-30",
+      "needs_review": true,
+      "links": {
+        "agenda": "https://www.portofbrownsville.com/wp-content/uploads/2026/11/2026-11-18-Regular-Board-Agenda.pdf",
+        "video": "https://www.youtube.com/watch?v=2mb5HX-O508"
+      },
+      "actions": [
+        {
+          "kind": "speak",
+          "label_en": "How to speak at this meeting (agenda)",
+          "label_es": "Cómo hablar en esta reunión (agenda)",
+          "note_en": "The agenda explains how to sign up for Public Audience.",
+          "note_es": "La agenda explica cómo inscribirse para el comentario público.",
+          "url": "https://www.portofbrownsville.com/wp-content/uploads/2026/11/2026-11-18-Regular-Board-Agenda.pdf"
+        }
+      ],
+      "notes": "Commission page label: \"11-18-2026\"."
+    },
+    {
+      "body": "ferc",
+      "docket_or_item": "CP26-31-000",
+      "how_to_participate_en": "File through FERC Online (eComment or eFiling) and cite the docket number. Get email alerts for the docket with FERC eSubscription. Docket: CP26-31-000.",
+      "how_to_participate_es": "Presente su participación en FERC Online (eComment o eFiling) y cite el número de expediente. Reciba alertas por correo con eSubscription de FERC. Expediente: CP26-31-000.",
+      "source_url": "https://www.federalregister.gov/documents/2026/08/19/2026-16922/rio-grande-lng-llc-rio-grande-lng-train-4-llc-rio-grande-lng-train-5-llc-notice-of-schedule-for-the",
+      "retrieved_at": "2026-11-30",
+      "needs_review": true,
+      "projects": [
+        "rio_grande_lng"
+      ],
+      "actions": [
+        {
+          "kind": "alerts",
+          "label_en": "Get email alerts for this docket",
+          "label_es": "Recibir alertas por correo de este expediente",
+          "url": "https://www.ferc.gov/how-to-esubscribe"
+        }
+      ],
+      "id": "ferc-2026-16922-deadline-for-other-federal-agencies-deci",
+      "title_en": "Deadline for other federal agencies' decisions: Rio Grande LNG capacity amendment (Trains 1–5)",
+      "title_es": "Fecha límite para las decisiones de otras agencias federales: Enmienda de capacidad de Rio Grande LNG (Trenes 1 a 5)",
+      "event_type": "filing",
+      "start_date": "2026-11-23",
+      "deadline_date": null,
+      "notes": "FR 2026-16922, published 2026-08-19: \"Rio Grande LNG, LLC, Rio Grande LNG Train 4, LLC, Rio Grande LNG Train 5, LLC; Notice of Schedule for the Preparation of an Environmental Assessment for the Rio Grande LNG Capacity Amendment\". From the schedule: \"90-day Federal Authorization Decision Deadline November 23, 2026\""
+    },
+    {
+      "id": "tx-legislature-90th-rs-convenes-2027-01-12",
+      "body": "tx_legislature",
+      "docket_or_item": "90th Legislature, Regular Session",
+      "title_en": "90th Texas Legislature convenes (regular session)",
+      "title_es": "Se instala la 90.ª Legislatura de Texas (sesión ordinaria)",
+      "event_type": "session",
+      "start_date": "2027-01-12T12:00:00-06:00",
+      "deadline_date": null,
+      "how_to_participate_en": "Committee hearings take public testimony once bills are referred. Watch upcoming House and Senate committee meetings on Texas Legislature Online.",
+      "how_to_participate_es": "Las comisiones reciben testimonio público cuando se les turnan los proyectos de ley. Siga las próximas reuniones de comisiones de la Cámara y del Senado en Texas Legislature Online.",
+      "source_url": "https://tlc.texas.gov/docs/legref/Dates-of-Interest.pdf",
+      "retrieved_at": "2026-10-27",
+      "needs_review": true,
+      "notes": "Source text: \"Tuesday, January 12, 2027 — First day of 90th Regular Session; Legislature convenes at noon.\" Bill prefiling opens Monday, November 9, 2026 (same source)."
+    },
+    {
+      "body": "ferc",
+      "docket_or_item": "CP26-532-000",
+      "how_to_participate_en": "File through FERC Online (eComment or eFiling) and cite the docket number. Get email alerts for the docket with FERC eSubscription. Docket: CP26-532-000.",
+      "how_to_participate_es": "Presente su participación en FERC Online (eComment o eFiling) y cite el número de expediente. Reciba alertas por correo con eSubscription de FERC. Expediente: CP26-532-000.",
+      "source_url": "https://www.federalregister.gov/documents/2026/08/03/2026-15695/rio-grande-lng-train-6-llc-notice-of-intent-to-prepare-an-environmental-impact-statement-for-the",
+      "retrieved_at": "2026-11-30",
+      "needs_review": true,
+      "projects": [
+        "rio_grande_lng"
+      ],
+      "actions": [
+        {
+          "kind": "alerts",
+          "label_en": "Get email alerts for this docket",
+          "label_es": "Recibir alertas por correo de este expediente",
+          "url": "https://www.ferc.gov/how-to-esubscribe"
+        }
+      ],
+      "id": "ferc-2026-15695-final-environmental-impact-statement-due",
+      "title_en": "Final environmental impact statement due: Rio Grande LNG Train 6 expansion",
+      "title_es": "Se publica la declaración final de impacto ambiental: Ampliación Tren 6 de Rio Grande LNG",
+      "event_type": "filing",
+      "start_date": "2027-06-25",
+      "deadline_date": null,
+      "notes": "FR 2026-15695, published 2026-08-03: \"Rio Grande LNG Train 6, LLC; Notice of Intent To Prepare an Environmental Impact Statement for the Proposed Rio Grande LNG Expansion Project, Request for Comments on Environmental Issues, Notice of Public Scoping Session, and Schedule for Environmental Review\". From the schedule: \"Issuance of Notice of Availability of the final EIS June 25, 2027\""
+    },
+    {
+      "body": "ferc",
+      "docket_or_item": "CP26-532-000",
+      "how_to_participate_en": "File through FERC Online (eComment or eFiling) and cite the docket number. Get email alerts for the docket with FERC eSubscription. Docket: CP26-532-000.",
+      "how_to_participate_es": "Presente su participación en FERC Online (eComment o eFiling) y cite el número de expediente. Reciba alertas por correo con eSubscription de FERC. Expediente: CP26-532-000.",
+      "source_url": "https://www.federalregister.gov/documents/2026/08/03/2026-15695/rio-grande-lng-train-6-llc-notice-of-intent-to-prepare-an-environmental-impact-statement-for-the",
+      "retrieved_at": "2026-11-30",
+      "needs_review": true,
+      "projects": [
+        "rio_grande_lng"
+      ],
+      "actions": [
+        {
+          "kind": "alerts",
+          "label_en": "Get email alerts for this docket",
+          "label_es": "Recibir alertas por correo de este expediente",
+          "url": "https://www.ferc.gov/how-to-esubscribe"
+        }
+      ],
+      "id": "ferc-2026-15695-deadline-for-other-federal-agencies-deci",
+      "title_en": "Deadline for other federal agencies' decisions: Rio Grande LNG Train 6 expansion",
+      "title_es": "Fecha límite para las decisiones de otras agencias federales: Ampliación Tren 6 de Rio Grande LNG",
+      "event_type": "filing",
+      "start_date": "2027-09-23",
+      "deadline_date": null,
+      "notes": "FR 2026-15695, published 2026-08-03: \"Rio Grande LNG Train 6, LLC; Notice of Intent To Prepare an Environmental Impact Statement for the Proposed Rio Grande LNG Expansion Project, Request for Comments on Environmental Issues, Notice of Public Scoping Session, and Schedule for Environmental Review\". From the schedule: \"90-day Federal Authorization Decision Deadline September 23, 2027\""
+    },
+    {
+      "id": "watch-ferc-cp16-116",
+      "body": "ferc",
+      "docket_or_item": "CP16-116-000",
+      "projects": [
+        "texas_lng"
+      ],
+      "title_en": "Texas LNG terminal — pre-construction",
+      "title_es": "Terminal Texas LNG — preconstrucción",
+      "event_type": "watch",
+      "start_date": null,
+      "deadline_date": null,
+      "how_to_participate_en": "Get email alerts for this docket with FERC eSubscription. Comments, protests, and motions to intervene are filed through FERC Online and must cite the docket number.",
+      "how_to_participate_es": "Reciba alertas por correo sobre este expediente con eSubscription de FERC. Los comentarios, protestas y solicitudes de intervención se presentan en FERC Online y deben citar el número de expediente.",
+      "actions": [
+        {
+          "kind": "alerts",
+          "label_en": "Get email alerts for this docket",
+          "label_es": "Recibir alertas por correo de este expediente",
+          "url": "https://www.ferc.gov/how-to-esubscribe"
+        }
+      ],
+      "source_url": "https://www.ferc.gov/brownsville-projects",
+      "retrieved_at": "2026-10-27",
+      "needs_review": true
+    },
+    {
+      "id": "watch-ferc-cp16-454",
+      "body": "ferc",
+      "docket_or_item": "CP16-454-000",
+      "projects": [
+        "rio_grande_lng"
+      ],
+      "title_en": "Rio Grande LNG terminal — under construction",
+      "title_es": "Terminal Rio Grande LNG — en construcción",
+      "event_type": "watch",
+      "start_date": null,
+      "deadline_date": null,
+      "how_to_participate_en": "Get email alerts for this docket with FERC eSubscription. Comments, protests, and motions to intervene are filed through FERC Online and must cite the docket number.",
+      "how_to_participate_es": "Reciba alertas por correo sobre este expediente con eSubscription de FERC. Los comentarios, protestas y solicitudes de intervención se presentan en FERC Online y deben citar el número de expediente.",
+      "actions": [
+        {
+          "kind": "alerts",
+          "label_en": "Get email alerts for this docket",
+          "label_es": "Recibir alertas por correo de este expediente",
+          "url": "https://www.ferc.gov/how-to-esubscribe"
+        }
+      ],
+      "source_url": "https://www.ferc.gov/brownsville-projects",
+      "retrieved_at": "2026-10-27",
+      "needs_review": true
+    },
+    {
+      "id": "watch-ferc-cp16-455",
+      "body": "ferc",
+      "docket_or_item": "CP16-455-000",
+      "projects": [
+        "rio_grande_lng"
+      ],
+      "title_en": "Rio Bravo Pipeline — original certificate",
+      "title_es": "Gasoducto Rio Bravo — certificado original",
+      "event_type": "watch",
+      "start_date": null,
+      "deadline_date": null,
+      "how_to_participate_en": "Get email alerts for this docket with FERC eSubscription. Comments, protests, and motions to intervene are filed through FERC Online and must cite the docket number.",
+      "how_to_participate_es": "Reciba alertas por correo sobre este expediente con eSubscription de FERC. Los comentarios, protestas y solicitudes de intervención se presentan en FERC Online y deben citar el número de expediente.",
+      "actions": [
+        {
+          "kind": "alerts",
+          "label_en": "Get email alerts for this docket",
+          "label_es": "Recibir alertas por correo de este expediente",
+          "url": "https://www.ferc.gov/how-to-esubscribe"
+        }
+      ],
+      "source_url": "https://www.ferc.gov/brownsville-projects",
+      "retrieved_at": "2026-10-27",
+      "needs_review": true
+    },
+    {
+      "id": "watch-ferc-cp20-481",
+      "body": "ferc",
+      "docket_or_item": "CP20-481-000",
+      "projects": [
+        "rio_grande_lng"
+      ],
+      "title_en": "Rio Bravo Pipeline — under construction",
+      "title_es": "Gasoducto Rio Bravo — en construcción",
+      "event_type": "watch",
+      "start_date": null,
+      "deadline_date": null,
+      "how_to_participate_en": "Get email alerts for this docket with FERC eSubscription. Comments, protests, and motions to intervene are filed through FERC Online and must cite the docket number.",
+      "how_to_participate_es": "Reciba alertas por correo sobre este expediente con eSubscription de FERC. Los comentarios, protestas y solicitudes de intervención se presentan en FERC Online y deben citar el número de expediente.",
+      "actions": [
+        {
+          "kind": "alerts",
+          "label_en": "Get email alerts for this docket",
+          "label_es": "Recibir alertas por correo de este expediente",
+          "url": "https://www.ferc.gov/how-to-esubscribe"
+        }
+      ],
+      "source_url": "https://www.ferc.gov/brownsville-projects",
+      "retrieved_at": "2026-10-27",
+      "needs_review": true
+    },
+    {
+      "id": "watch-ferc-cp24-70",
+      "body": "ferc",
+      "docket_or_item": "CP24-70-000",
+      "projects": [
+        "rio_grande_lng"
+      ],
+      "title_en": "Rio Grande LNG Trains 4 and 5",
+      "title_es": "Trenes 4 y 5 de Rio Grande LNG",
+      "event_type": "watch",
+      "start_date": null,
+      "deadline_date": null,
+      "how_to_participate_en": "Get email alerts for this docket with FERC eSubscription. Comments, protests, and motions to intervene are filed through FERC Online and must cite the docket number.",
+      "how_to_participate_es": "Reciba alertas por correo sobre este expediente con eSubscription de FERC. Los comentarios, protestas y solicitudes de intervención se presentan en FERC Online y deben citar el número de expediente.",
+      "actions": [
+        {
+          "kind": "alerts",
+          "label_en": "Get email alerts for this docket",
+          "label_es": "Recibir alertas por correo de este expediente",
+          "url": "https://www.ferc.gov/how-to-esubscribe"
+        }
+      ],
+      "source_url": "https://www.federalregister.gov/d/2026-08707",
+      "retrieved_at": "2026-10-27",
+      "needs_review": true
+    },
+    {
+      "id": "watch-ferc-cp26-31",
+      "body": "ferc",
+      "docket_or_item": "CP26-31-000",
+      "projects": [
+        "rio_grande_lng"
+      ],
+      "title_en": "Rio Grande LNG capacity amendment (Trains 1–5)",
+      "title_es": "Enmienda de capacidad de Rio Grande LNG (Trenes 1 a 5)",
+      "event_type": "watch",
+      "start_date": null,
+      "deadline_date": null,
+      "how_to_participate_en": "Get email alerts for this docket with FERC eSubscription. Comments, protests, and motions to intervene are filed through FERC Online and must cite the docket number.",
+      "how_to_participate_es": "Reciba alertas por correo sobre este expediente con eSubscription de FERC. Los comentarios, protestas y solicitudes de intervención se presentan en FERC Online y deben citar el número de expediente.",
+      "actions": [
+        {
+          "kind": "alerts",
+          "label_en": "Get email alerts for this docket",
+          "label_es": "Recibir alertas por correo de este expediente",
+          "url": "https://www.ferc.gov/how-to-esubscribe"
+        }
+      ],
+      "source_url": "https://www.federalregister.gov/d/2026-16922",
+      "retrieved_at": "2026-10-27",
+      "needs_review": true
+    },
+    {
+      "id": "watch-ferc-cp26-532",
+      "body": "ferc",
+      "docket_or_item": "CP26-532-000",
+      "projects": [
+        "rio_grande_lng"
+      ],
+      "title_en": "Rio Grande LNG Train 6 expansion — environmental review under way",
+      "title_es": "Ampliación Tren 6 de Rio Grande LNG — revisión ambiental en curso",
+      "event_type": "watch",
+      "start_date": null,
+      "deadline_date": null,
+      "how_to_participate_en": "Get email alerts for this docket with FERC eSubscription. Comments, protests, and motions to intervene are filed through FERC Online and must cite the docket number.",
+      "how_to_participate_es": "Reciba alertas por correo sobre este expediente con eSubscription de FERC. Los comentarios, protestas y solicitudes de intervención se presentan en FERC Online y deben citar el número de expediente.",
+      "actions": [
+        {
+          "kind": "alerts",
+          "label_en": "Get email alerts for this docket",
+          "label_es": "Recibir alertas por correo de este expediente",
+          "url": "https://www.ferc.gov/how-to-esubscribe"
+        }
+      ],
+      "source_url": "https://www.federalregister.gov/documents/2026/08/03/2026-15695/rio-grande-lng-train-6-llc-notice-of-intent-to-prepare-an-environmental-impact-statement-for-the",
+      "retrieved_at": "2026-10-27",
+      "needs_review": true,
+      "aliases": [
+        "PF26-3-000"
+      ],
+      "notes": "Pre-filing docket PF26-3-000 closed when the application was filed May 26, 2026 (FR 2026-11880). Notice FR 2026-17848 mentions \"CP26-25-000\" in its mailing instructions; treated as a typo, unconfirmed."
+    }
+  ]
+}

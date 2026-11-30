@@ -1,0 +1,316 @@
+# Hand-edited entries and overrides for Who Decides / ¿Quién decide?
+#
+# Rules:
+# - Every entry needs an official source_url. Never enter a date you can't point to.
+# - If a date isn't certain, set needs_review: true and paste the raw text in notes.
+# - Institutions and decisions only. No names or personal data of residents,
+#   commenters, landowners, or staff.
+# - An entry here with the same id as a fetched event replaces the fetched one.
+# - event_type "watch" = an open docket with no date of its own (start_date and
+#   deadline_date must be null). It appears in the "Watching" section, not the list.
+#
+# Seeded 2026-10-27. Every seed is needs_review: true until a person checks it.
+
+events:
+
+  # --- Elections ------------------------------------------------------------
+
+  - id: cameron-county-general-election-2026-11-03
+    body: cameron_county
+    docket_or_item: November 3, 2026 General and Special Elections
+    title_en: Cameron County general election
+    title_es: Elección general en el condado de Cameron
+    event_type: election
+    start_date: "2026-11-03"
+    deadline_date: null
+    how_to_participate_en: >-
+      Vote on Election Day at your assigned location. Look up your sample ballot
+      and polling places on the Cameron County Elections page. Early voting runs
+      Oct 19–30, 2026 (Texas Secretary of State).
+    how_to_participate_es: >-
+      Vote el día de la elección en su casilla asignada. Consulte su boleta de
+      muestra y los lugares de votación en la página de Elecciones del condado de
+      Cameron. La votación anticipada es del 19 al 30 de octubre de 2026
+      (Secretaría de Estado de Texas).
+    source_url: https://www.cameroncountytx.gov/elections/
+    retrieved_at: "2026-10-27"
+    needs_review: true
+    notes: >-
+      County page: "Look up your sample ballot for the November 3, 2026 General
+      and Special Elections." Early voting dates from
+      https://www.sos.texas.gov/elections/voter/important-election-dates.shtml
+      ("Monday, October 19, 2026 – Friday, October 30, 2026").
+
+  # --- Texas Legislature ----------------------------------------------------
+
+  - id: tx-legislature-90th-rs-convenes-2027-01-12
+    body: tx_legislature
+    docket_or_item: 90th Legislature, Regular Session
+    title_en: 90th Texas Legislature convenes (regular session)
+    title_es: Se instala la 90.ª Legislatura de Texas (sesión ordinaria)
+    event_type: session
+    start_date: "2027-01-12T12:00:00-06:00"
+    deadline_date: null
+    how_to_participate_en: >-
+      Committee hearings take public testimony once bills are referred. Watch
+      upcoming House and Senate committee meetings on Texas Legislature Online.
+    how_to_participate_es: >-
+      Las comisiones reciben testimonio público cuando se les turnan los
+      proyectos de ley. Siga las próximas reuniones de comisiones de la Cámara y
+      del Senado en Texas Legislature Online.
+    source_url: https://tlc.texas.gov/docs/legref/Dates-of-Interest.pdf
+    retrieved_at: "2026-10-27"
+    needs_review: true
+    notes: >-
+      Source text: "Tuesday, January 12, 2027 — First day of 90th Regular
+      Session; Legislature convenes at noon." Bill prefiling opens Monday,
+      November 9, 2026 (same source).
+
+  # --- FERC watched dockets -------------------------------------------------
+
+  - id: watch-ferc-cp16-454
+    body: ferc
+    docket_or_item: CP16-454-000
+    projects: [rio_grande_lng]
+    title_en: Rio Grande LNG terminal — under construction
+    title_es: Terminal Rio Grande LNG — en construcción
+    event_type: watch
+    start_date: null
+    deadline_date: null
+    how_to_participate_en: &ferc_how_en >-
+      Get email alerts for this docket with FERC eSubscription. Comments,
+      protests, and motions to intervene are filed through FERC Online and must
+      cite the docket number.
+    how_to_participate_es: &ferc_how_es >-
+      Reciba alertas por correo sobre este expediente con eSubscription de FERC.
+      Los comentarios, protestas y solicitudes de intervención se presentan en
+      FERC Online y deben citar el número de expediente.
+    actions: &ferc_watch_actions
+      - kind: alerts
+        label_en: Get email alerts for this docket
+        label_es: Recibir alertas por correo de este expediente
+        url: https://www.ferc.gov/how-to-esubscribe
+    source_url: https://www.ferc.gov/brownsville-projects
+    retrieved_at: "2026-10-27"
+    needs_review: true
+
+  - id: watch-ferc-cp16-455
+    body: ferc
+    docket_or_item: CP16-455-000
+    projects: [rio_grande_lng]
+    title_en: Rio Bravo Pipeline — original certificate
+    title_es: Gasoducto Rio Bravo — certificado original
+    event_type: watch
+    start_date: null
+    deadline_date: null
+    how_to_participate_en: *ferc_how_en
+    how_to_participate_es: *ferc_how_es
+    actions: *ferc_watch_actions
+    source_url: https://www.ferc.gov/brownsville-projects
+    retrieved_at: "2026-10-27"
+    needs_review: true
+
+  - id: watch-ferc-cp20-481
+    body: ferc
+    docket_or_item: CP20-481-000
+    projects: [rio_grande_lng]
+    title_en: Rio Bravo Pipeline — under construction
+    title_es: Gasoducto Rio Bravo — en construcción
+    event_type: watch
+    start_date: null
+    deadline_date: null
+    how_to_participate_en: *ferc_how_en
+    how_to_participate_es: *ferc_how_es
+    actions: *ferc_watch_actions
+    source_url: https://www.ferc.gov/brownsville-projects
+    retrieved_at: "2026-10-27"
+    needs_review: true
+
+  - id: watch-ferc-cp16-116
+    body: ferc
+    docket_or_item: CP16-116-000
+    projects: [texas_lng]
+    title_en: Texas LNG terminal — pre-construction
+    title_es: Terminal Texas LNG — preconstrucción
+    event_type: watch
+    start_date: null
+    deadline_date: null
+    how_to_participate_en: *ferc_how_en
+    how_to_participate_es: *ferc_how_es
+    actions: *ferc_watch_actions
+    source_url: https://www.ferc.gov/brownsville-projects
+    retrieved_at: "2026-10-27"
+    needs_review: true
+
+  - id: watch-ferc-cp26-532
+    body: ferc
+    docket_or_item: CP26-532-000
+    projects: [rio_grande_lng]
+    title_en: Rio Grande LNG Train 6 expansion — environmental review under way
+    title_es: Ampliación Tren 6 de Rio Grande LNG — revisión ambiental en curso
+    event_type: watch
+    start_date: null
+    deadline_date: null
+    how_to_participate_en: *ferc_how_en
+    how_to_participate_es: *ferc_how_es
+    actions: *ferc_watch_actions
+    source_url: https://www.federalregister.gov/documents/2026/08/03/2026-15695/rio-grande-lng-train-6-llc-notice-of-intent-to-prepare-an-environmental-impact-statement-for-the
+    retrieved_at: "2026-10-27"
+    needs_review: true
+    aliases: [PF26-3-000]
+    notes: >-
+      Pre-filing docket PF26-3-000 closed when the application was filed May 26,
+      2026 (FR 2026-11880). Notice FR 2026-17848 mentions "CP26-25-000" in its
+      mailing instructions; treated as a typo, unconfirmed.
+
+  - id: watch-ferc-cp24-70
+    body: ferc
+    docket_or_item: CP24-70-000
+    projects: [rio_grande_lng]
+    title_en: Rio Grande LNG Trains 4 and 5
+    title_es: Trenes 4 y 5 de Rio Grande LNG
+    event_type: watch
+    start_date: null
+    deadline_date: null
+    how_to_participate_en: *ferc_how_en
+    how_to_participate_es: *ferc_how_es
+    actions: *ferc_watch_actions
+    source_url: https://www.federalregister.gov/d/2026-08707
+    retrieved_at: "2026-10-27"
+    needs_review: true
+
+  - id: watch-ferc-cp26-31
+    body: ferc
+    docket_or_item: CP26-31-000
+    projects: [rio_grande_lng]
+    title_en: Rio Grande LNG capacity amendment (Trains 1–5)
+    title_es: Enmienda de capacidad de Rio Grande LNG (Trenes 1 a 5)
+    event_type: watch
+    start_date: null
+    deadline_date: null
+    how_to_participate_en: *ferc_how_en
+    how_to_participate_es: *ferc_how_es
+    actions: *ferc_watch_actions
+    source_url: https://www.federalregister.gov/d/2026-16922
+    retrieved_at: "2026-10-27"
+    needs_review: true
+
+  # --- Meeting decisions (from official minutes) ------------------------------
+  # patch: true adds these fields to the meeting the Port bot found, so its
+  # links (agenda, minutes, video) keep updating.
+
+  - id: port-board-2026-10-20
+    patch: true
+    projects: [spacex_starbase]
+    needs_review: true
+    decisions:
+      - item: "2 (Public Audience)"
+        summary_en: "Two members of the public spoke about the SpaceX items (7(2)–7(3), 8 and 9)."
+        summary_es: "Dos personas del público hablaron sobre los asuntos de SpaceX (7(2)–7(3), 8 y 9)."
+        outcome: other
+      - item: "7(1)"
+        summary_en: >-
+          Authorized staff to negotiate a new lease with B&L Freight Services, a
+          current tenant, for an additional site of about 3.15 acres at 400 Yard
+          Road. B&L is seeking a 5–10 year term to store and handle freight and
+          non-hazardous dry bulk material.
+        summary_es: >-
+          Autorizó al personal a negociar un nuevo arrendamiento con B&L Freight
+          Services, inquilino actual, para un terreno adicional de unos 3.15 acres
+          en 400 Yard Road. B&L busca un plazo de 5 a 10 años para almacenar y
+          manejar carga y material a granel seco no peligroso.
+        outcome: approved
+        vote_en: "Unanimous."
+        vote_es: "Unánime."
+      - item: "7(2), 7(3)"
+        summary_en: >-
+          Approved two 30-foot-wide easement and right-of-way agreements for SpaceX
+          to run 16-inch underground natural gas pipelines through Port easements
+          to its facilities outside Port property. The first is about 29,536 feet
+          long, includes a fiber optic cable, and comes with a temporary work area
+          of about 49 acres. The second is about 4,319 feet long, from the SH 48
+          right of way to SpaceX property south of R.L. Ostos Road. For each line
+          SpaceX pays a $1,000,000 channel crossing fee and then $100,000 a year,
+          plus easement fees and throughput fees on the gas it moves (estimated at
+          about $8,244 and $164,885 a month).
+        summary_es: >-
+          Aprobó dos acuerdos de servidumbre y derecho de paso de 30 pies de ancho
+          para que SpaceX tienda ductos subterráneos de gas natural de 16 pulgadas
+          por servidumbres del Puerto hacia sus instalaciones fuera de terrenos del
+          Puerto. El primero mide unos 29,536 pies, incluye un cable de fibra óptica
+          y un área de trabajo temporal de unos 49 acres. El segundo mide unos 4,319
+          pies, desde el derecho de vía de la SH 48 hasta terrenos de SpaceX al sur
+          de R.L. Ostos Road. Por cada ducto SpaceX paga una cuota de cruce del canal
+          de $1,000,000 y luego $100,000 al año, más cuotas de servidumbre y cuotas
+          por el volumen de gas transportado (unos $8,244 y $164,885 al mes, según
+          las estimaciones).
+        outcome: approved
+        vote_en: "Unanimous; all five commissioners present. One motion covered items 7(2)–7(3), 8 and 9."
+        vote_es: "Unánime; presentes los cinco comisionados. Una sola moción cubrió los puntos 7(2)–7(3), 8 y 9."
+      - item: "8"
+        summary_en: >-
+          Authorized the Port Director and CEO to sign a memorandum of
+          understanding with SpaceX, described as a binding framework. It covers
+          the two pipeline easements; an option for the Port to buy about 14 acres
+          adjacent to Ostos Road with a leaseback to SpaceX; short-term leases of
+          about 81 acres in the Port business park at $7,000 per acre per month;
+          good-faith talks on a public-private partnership to build a public dock
+          at the Port; fill dirt sales at $5 per cubic yard; SpaceX paying the
+          Port's consultant fees on SpaceX projects; vehicle access; and work with
+          the U.S. Army Corps of Engineers on wetland delineations on unleased Port
+          land. Some of the documents still need their own board approval.
+        summary_es: >-
+          Autorizó al director y CEO del Puerto a firmar un memorando de
+          entendimiento con SpaceX, descrito como un marco vinculante. Cubre las dos
+          servidumbres de los ductos; una opción para que el Puerto compre unos 14
+          acres junto a Ostos Road con arrendamiento posterior a favor de SpaceX;
+          arrendamientos de corto plazo de unos 81 acres en el parque empresarial
+          del Puerto a $7,000 por acre al mes; pláticas de buena fe sobre una
+          asociación público-privada para construir un muelle público en el Puerto;
+          venta de tierra de relleno a $5 por yarda cúbica; que SpaceX pague los
+          honorarios de consultores del Puerto en proyectos de SpaceX; acceso
+          vehicular; y trabajo con el Cuerpo de Ingenieros del Ejército de EE. UU.
+          para delimitar humedales en terrenos del Puerto no arrendados. Algunos
+          documentos aún requieren la aprobación de la junta.
+        outcome: approved
+        vote_en: "Unanimous; same motion as items 7(2)–7(3) and 9."
+        vote_es: "Unánime; misma moción que los puntos 7(2)–7(3) y 9."
+      - item: "8 (purchase option)"
+        summary_en: >-
+          The Port Director also asked the Board for authority to exercise the
+          14-acre purchase option. The motion approved item 8 "as presented" and
+          does not say whether that authority was included.
+        summary_es: >-
+          El director del Puerto también pidió a la junta autorización para ejercer
+          la opción de compra de los 14 acres. La moción aprobó el punto 8 "tal como
+          se presentó" y no dice si esa autorización quedó incluida.
+        outcome: other
+      - item: "9"
+        summary_en: >-
+          Authorized the Port Director and CEO to sign a route-use agreement
+          letting SpaceX-related vehicles, including contractors and suppliers, use
+          Port roads, the South Port Connector Road and the North Gate to reach
+          sites along State Highway 4, to ease heavy construction traffic on the
+          highway. The fee is $15 per vehicle plus the standard $4 daily entry fee.
+        summary_es: >-
+          Autorizó al director y CEO del Puerto a firmar un acuerdo de uso de ruta
+          que permite a vehículos relacionados con SpaceX, incluidos contratistas y
+          proveedores, usar caminos del Puerto, el South Port Connector Road y la
+          Puerta Norte para llegar a obras a lo largo de la carretera estatal 4, y
+          así aliviar el tráfico pesado de construcción en la carretera. La cuota
+          es de $15 por vehículo más la cuota diaria normal de entrada de $4.
+        outcome: approved
+        vote_en: "Unanimous; same motion as items 7(2)–7(3) and 8."
+        vote_es: "Unánime; misma moción que los puntos 7(2)–7(3) y 8."
+    notes: >-
+      Drafted 2026-11-30 from the scanned minutes (2026-10-20-Minutes.pdf on the
+      Port site), then checked claim by claim by a separate AI agent reading the
+      page images; figures that OCR garbled were read from the images (second
+      pipeline 4,319 ft; $1,000,000 crossing fee per line, then $100,000/yr;
+      $2,946.65/yr easement fee for the second line; throughput about $8,244.23
+      and $164,884.57 per month). Not yet checked by a person. Scope is the
+      SpaceX items and the lease item; the consent agenda, the Scouting MOU
+      (tabled), the B2Z Engineering proposal, the SmartCom purchase and the
+      executive-session action are left out on purpose. Agenda posted October
+      14, 2026 per its certification. Speakers' and attendees' names are in the
+      minutes but are not recorded here.

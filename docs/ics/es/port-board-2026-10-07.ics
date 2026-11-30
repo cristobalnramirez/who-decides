@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Who Decides//RGV decision windows//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:¿Quién decide? — RGV
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VEVENT
+UID:port-board-2026-10-07@who-decides
+DTSTAMP:20261130T224034Z
+DTSTART;VALUE=DATE:20261007
+DTEND;VALUE=DATE:20261008
+SUMMARY:[Sin verificar] Reunión de la junta del Puerto de Brownsville
+DESCRIPTION:Puerto de Brownsville · Regular Board Meeting\n\nEl comentario
+  público ("Public Audience") es al inicio de la reunión. La agenda expli
+ ca cómo inscribirse para hablar.\n\nFuente oficial: https://www.portofbro
+ wnsville.com/wp-content/uploads/2026/10/2026-10-07-Amended-Regular-Board-A
+ genda.pdf
+URL:https://www.portofbrownsville.com/wp-content/uploads/2026/10/2026-10-07
+ -Amended-Regular-Board-Agenda.pdf
+END:VEVENT
+END:VCALENDAR

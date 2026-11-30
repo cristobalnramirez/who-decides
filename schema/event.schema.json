@@ -1,0 +1,262 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/who-decides/event.schema.json",
+  "title": "Who Decides / ¿Quién decide? — decision window",
+  "description": "One decision window (or one watched docket) at an institution in scope. Institutions and decisions only: never names or personal data of residents, commenters, or landowners.",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "body",
+    "docket_or_item",
+    "title_en",
+    "title_es",
+    "event_type",
+    "start_date",
+    "deadline_date",
+    "how_to_participate_en",
+    "how_to_participate_es",
+    "source_url",
+    "retrieved_at",
+    "needs_review"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*$",
+      "description": "Stable slug. A manual.yaml entry with the same id as a fetched event overrides it."
+    },
+    "body": {
+      "enum": [
+        "ferc",
+        "tceq",
+        "cameron_county",
+        "port_brownsville",
+        "starbase",
+        "tx_legislature"
+      ]
+    },
+    "docket_or_item": {
+      "type": "string",
+      "minLength": 1,
+      "description": "Docket number, permit number, or agenda item as the institution writes it."
+    },
+    "title_en": {
+      "type": "string",
+      "minLength": 1
+    },
+    "title_es": {
+      "type": "string",
+      "minLength": 1
+    },
+    "event_type": {
+      "enum": [
+        "comment_deadline",
+        "hearing",
+        "meeting",
+        "vote",
+        "filing",
+        "session",
+        "election",
+        "notice",
+        "watch"
+      ],
+      "description": "notice = small informational item with no participation window (e.g. a beach closure). watch = an open docket being tracked, with no date of its own."
+    },
+    "start_date": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}(T\\d{2}:\\d{2}(:\\d{2})?([+-]\\d{2}:\\d{2}|Z)?)?$",
+      "description": "YYYY-MM-DD, or a local date-time with UTC offset. Null only for event_type watch."
+    },
+    "deadline_date": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}(T\\d{2}:\\d{2}(:\\d{2})?([+-]\\d{2}:\\d{2}|Z)?)?$",
+      "description": "Last moment to act (comment close, intervention deadline). Null when there is none."
+    },
+    "how_to_participate_en": {
+      "type": "string"
+    },
+    "how_to_participate_es": {
+      "type": "string"
+    },
+    "source_url": {
+      "type": "string",
+      "pattern": "^https://",
+      "description": "Official page for this window. Required."
+    },
+    "retrieved_at": {
+      "type": "string",
+      "pattern": "^\\d{4}-\\d{2}-\\d{2}(T\\d{2}:\\d{2}(:\\d{2})?([+-]\\d{2}:\\d{2}|Z)?)?$"
+    },
+    "needs_review": {
+      "type": "boolean",
+      "description": "true = shown with a visible 'unverified' label."
+    },
+    "notes": {
+      "type": "string",
+      "description": "Raw source text for any date that could not be parsed with certainty, plus reviewer notes."
+    },
+    "links": {
+      "type": "object",
+      "description": "Official documents for a meeting.",
+      "additionalProperties": false,
+      "properties": {
+        "agenda": {
+          "type": "string",
+          "pattern": "^https://"
+        },
+        "agenda_original": {
+          "type": "string",
+          "pattern": "^https://"
+        },
+        "minutes": {
+          "type": "string",
+          "pattern": "^https://"
+        },
+        "video": {
+          "type": "string",
+          "pattern": "^https://"
+        }
+      }
+    },
+    "decisions": {
+      "type": "array",
+      "description": "What a body decided, taken from its official minutes. No names of residents or commenters.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "item",
+          "summary_en",
+          "summary_es",
+          "outcome"
+        ],
+        "properties": {
+          "item": {
+            "type": "string",
+            "description": "Agenda item number(s) as the minutes write them."
+          },
+          "summary_en": {
+            "type": "string",
+            "minLength": 1
+          },
+          "summary_es": {
+            "type": "string",
+            "minLength": 1
+          },
+          "outcome": {
+            "enum": [
+              "approved",
+              "denied",
+              "tabled",
+              "other"
+            ]
+          },
+          "vote_en": {
+            "type": "string"
+          },
+          "vote_es": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "aliases": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "description": "Other docket numbers that route to this item (e.g. a closed pre-filing docket)."
+    },
+    "actions": {
+      "type": "array",
+      "description": "Ways to take part, each linking to an official page or form.",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "kind",
+          "label_en",
+          "label_es",
+          "url"
+        ],
+        "properties": {
+          "kind": {
+            "enum": [
+              "comment",
+              "intervene",
+              "alerts",
+              "help",
+              "speak",
+              "watch"
+            ]
+          },
+          "label_en": {
+            "type": "string",
+            "minLength": 1
+          },
+          "label_es": {
+            "type": "string",
+            "minLength": 1
+          },
+          "note_en": {
+            "type": "string"
+          },
+          "note_es": {
+            "type": "string"
+          },
+          "url": {
+            "type": "string",
+            "pattern": "^https://"
+          }
+        }
+      }
+    },
+    "projects": {
+      "type": "array",
+      "description": "Outside projects this item concerns.",
+      "items": {
+        "enum": [
+          "rio_grande_lng",
+          "texas_lng",
+          "spacex_starbase"
+        ]
+      },
+      "uniqueItems": true
+    }
+  },
+  "allOf": [
+    {
+      "if": {
+        "properties": {
+          "event_type": {
+            "const": "watch"
+          }
+        }
+      },
+      "then": {
+        "properties": {
+          "start_date": {
+            "type": "null"
+          },
+          "deadline_date": {
+            "type": "null"
+          }
+        }
+      },
+      "else": {
+        "properties": {
+          "start_date": {
+            "type": "string"
+          }
+        }
+      }
+    }
+  ]
+}
