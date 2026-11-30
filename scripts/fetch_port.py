@@ -25,7 +25,7 @@ from datetime import date, datetime, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from polite import Polite  # noqa: E402
+from polite import Polite, report_failure  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT_PATH = ROOT / "data" / "sources" / "port.json"
@@ -178,7 +178,7 @@ def main() -> None:
         if not meetings:
             raise RuntimeError("no meetings found; the page layout may have changed")
     except Exception as exc:
-        print(f"Port fetch failed, previous data kept: {exc}", file=sys.stderr)
+        report_failure("Port", exc)
         sys.exit(1)
     result = {
         "source": "Port of Brownsville Commission page" + (f" (saved copy: {args.html.name})" if args.html else ""),

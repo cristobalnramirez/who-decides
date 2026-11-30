@@ -37,7 +37,7 @@ from pathlib import Path
 import yaml
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from polite import USER_AGENT, Polite  # noqa: E402
+from polite import USER_AGENT, Polite, report_failure  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 MANUAL_PATH = ROOT / "data" / "manual.yaml"
@@ -401,7 +401,7 @@ def main() -> None:
     try:
         result = run(Polite(HOST), args.since, today)
     except Exception as exc:  # leave the last good file in place
-        print(f"FERC fetch failed, previous data kept: {exc}", file=sys.stderr)
+        report_failure("FERC", exc)
         sys.exit(1)
     OUT_PATH.parent.mkdir(parents=True, exist_ok=True)
     OUT_PATH.write_text(json.dumps(result, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

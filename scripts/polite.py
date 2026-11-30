@@ -4,6 +4,7 @@ User-Agent, and at least 2 seconds between requests to the same host."""
 from __future__ import annotations
 
 import os
+import sys
 import time
 import urllib.parse
 import urllib.request
@@ -44,3 +45,13 @@ class Polite:
         if not self.robots.can_fetch(USER_AGENT, url):
             raise PermissionError(f"robots.txt disallows {url}; stopping")
         return self._get(url)
+
+
+def report_failure(source: str, exc: Exception) -> None:
+    """Print the error, and in GitHub Actions also as an annotation, which
+    shows on the public run page without signing in."""
+    msg = f"{source} fetch failed, previous data kept: {type(exc).__name__}: {exc}"
+    print(msg, file=sys.stderr)
+    if os.environ.get("GITHUB_ACTIONS") == "true":
+        safe = msg.replace("%", "%25").replace("\r", "%0D").replace("\n", "%0A")
+        print(f"::error title={source} fetch failed::{safe}")
