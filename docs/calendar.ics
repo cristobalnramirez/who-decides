@@ -6,288 +6,8 @@ METHOD:PUBLISH
 X-WR-CALNAME:Who Decides — RGV
 X-WR-TIMEZONE:America/Chicago
 BEGIN:VEVENT
-UID:ferc-2025-14836@who-decides
-DTSTAMP:20261202T085754Z
-DTSTART;VALUE=DATE:20250805
-DTEND;VALUE=DATE:20250806
-SUMMARY:[Unverified] FERC notice published: Texas LNG terminal
-DESCRIPTION:FERC · CP16-116-000\n\nFile through FERC Online (eComment or e
- Filing) and cite the docket number. Get email alerts for the docket with F
- ERC eSubscription. Docket: CP16-116-000.\n\nOfficial source: https://www.f
- ederalregister.gov/documents/2025/08/05/2025-14836/texas-lng-brownsville-l
- lc-notice-of-availability-of-the-final-supplemental-environmental-impact
-URL:https://www.federalregister.gov/documents/2025/08/05/2025-14836/texas-l
- ng-brownsville-llc-notice-of-availability-of-the-final-supplemental-enviro
- nmental-impact
-END:VEVENT
-BEGIN:VEVENT
-UID:ferc-2025-14837@who-decides
-DTSTAMP:20261202T085754Z
-DTSTART;VALUE=DATE:20250805
-DTEND;VALUE=DATE:20250806
-SUMMARY:[Unverified] FERC notice published: Rio Bravo Pipeline / Rio Grande
-  LNG terminal
-DESCRIPTION:FERC · CP16-454-000\, CP16-455-000\, CP20-481-000\n\nFile thro
- ugh FERC Online (eComment or eFiling) and cite the docket number. Get emai
- l alerts for the docket with FERC eSubscription. Docket: CP16-454-000\, CP
- 16-455-000\, CP20-481-000.\n\nOfficial source: https://www.federalregister
- .gov/documents/2025/08/05/2025-14837/rio-grande-lng-llc-rio-bravo-pipeline
- -company-llc-notice-of-availability-of-the-final-supplemental
-URL:https://www.federalregister.gov/documents/2025/08/05/2025-14837/rio-gra
- nde-lng-llc-rio-bravo-pipeline-company-llc-notice-of-availability-of-the-f
- inal-supplemental
-END:VEVENT
-BEGIN:VEVENT
-UID:ferc-2025-22118@who-decides
-DTSTAMP:20261202T085754Z
-DTSTART;VALUE=DATE:20251205
-DTEND;VALUE=DATE:20251206
-SUMMARY:[Unverified] FERC notice published: Rio Grande LNG capacity amendme
- nt (Trains 1–5)
-DESCRIPTION:FERC · CP26-31-000\n\nFile through FERC Online (eComment or eF
- iling) and cite the docket number. Get email alerts for the docket with FE
- RC eSubscription. Docket: CP26-31-000.\n\nOfficial source: https://www.fed
- eralregister.gov/documents/2025/12/05/2025-22118/rio-grande-lng-llc-rio-gr
- ande-lng-train-4-llc-rio-grande-lng-train-5-llc-notice-of-application-and
-URL:https://www.federalregister.gov/documents/2025/12/05/2025-22118/rio-gra
- nde-lng-llc-rio-grande-lng-train-4-llc-rio-grande-lng-train-5-llc-notice-o
- f-application-and
-END:VEVENT
-BEGIN:VEVENT
-UID:ferc-2025-22118-deadline@who-decides
-DTSTAMP:20261202T085754Z
-DTSTART;VALUE=DATE:20251205
-DTEND;VALUE=DATE:20251206
-SUMMARY:[Unverified] Deadline to intervene or protest (date needs checking)
- : Rio Grande LNG capacity amendment (Trains 1–5)
-DESCRIPTION:FERC · CP26-31-000\n\nFile through FERC Online (eComment or eF
- iling) and cite the docket number. Get email alerts for the docket with FE
- RC eSubscription. Docket: CP26-31-000.\n\nOfficial source: https://www.fed
- eralregister.gov/documents/2025/12/05/2025-22118/rio-grande-lng-llc-rio-gr
- ande-lng-train-4-llc-rio-grande-lng-train-5-llc-notice-of-application-and
-URL:https://www.federalregister.gov/documents/2025/12/05/2025-22118/rio-gra
- nde-lng-llc-rio-grande-lng-train-4-llc-rio-grande-lng-train-5-llc-notice-o
- f-application-and
-END:VEVENT
-BEGIN:VEVENT
-UID:ferc-2026-04865@who-decides
-DTSTAMP:20261202T085754Z
-DTSTART;VALUE=DATE:20260312
-DTEND;VALUE=DATE:20260313
-SUMMARY:[Unverified] FERC notice published: Rio Grande LNG Train 6 expansio
- n
-DESCRIPTION:FERC · CP26-532-000\n\nFile through FERC Online (eComment or e
- Filing) and cite the docket number. Get email alerts for the docket with F
- ERC eSubscription. Docket: CP26-532-000.\n\nOfficial source: https://www.f
- ederalregister.gov/documents/2026/03/12/2026-04865/rio-grande-lng-train-6-
- llc-notice-of-scoping-period-requesting-comments-on-environmental-issues-f
- or
-URL:https://www.federalregister.gov/documents/2026/03/12/2026-04865/rio-gra
- nde-lng-train-6-llc-notice-of-scoping-period-requesting-comments-on-enviro
- nmental-issues-for
-END:VEVENT
-BEGIN:VEVENT
-UID:ferc-2026-05171-meeting@who-decides
-DTSTAMP:20261202T085754Z
-DTSTART;VALUE=DATE:20260319
-DTEND;VALUE=DATE:20260320
-SUMMARY:[Unverified] FERC open meeting may act on Rio Bravo Pipeline / Rio 
- Grande LNG Trains 4 and 5 / Rio Grande LNG terminal
-DESCRIPTION:FERC · CP16-454-000\, CP16-455-000\, CP20-481-000\, CP24-70-00
- 0\n\nFile through FERC Online (eComment or eFiling) and cite the docket nu
- mber. Get email alerts for the docket with FERC eSubscription. Docket: CP1
- 6-454-000\, CP16-455-000\, CP20-481-000\, CP24-70-000.\n\nOfficial source:
-  https://www.federalregister.gov/documents/2026/03/17/2026-05171/sunshine-
- act-meeting-notice
-URL:https://www.federalregister.gov/documents/2026/03/17/2026-05171/sunshin
- e-act-meeting-notice
-END:VEVENT
-BEGIN:VEVENT
-UID:ferc-2026-04865-deadline@who-decides
-DTSTAMP:20261202T085754Z
-DTSTART;VALUE=DATE:20260408
-DTEND;VALUE=DATE:20260409
-SUMMARY:[Unverified] Deadline: Scoping comments due: Rio Grande LNG Train 6
-  expansion
-DESCRIPTION:FERC · CP26-532-000\n\nStarts: 2026-03-12\n\nFile through FERC
-  Online (eComment or eFiling) and cite the docket number. Get email alerts
-  for the docket with FERC eSubscription. Docket: CP26-532-000.\n\nOfficial
-  source: https://www.federalregister.gov/documents/2026/03/12/2026-04865/r
- io-grande-lng-train-6-llc-notice-of-scoping-period-requesting-comments-on-
- environmental-issues-for
-URL:https://www.federalregister.gov/documents/2026/03/12/2026-04865/rio-gra
- nde-lng-train-6-llc-notice-of-scoping-period-requesting-comments-on-enviro
- nmental-issues-for
-END:VEVENT
-BEGIN:VEVENT
-UID:ferc-2026-08707@who-decides
-DTSTAMP:20261202T085754Z
-DTSTART;VALUE=DATE:20260505
-DTEND;VALUE=DATE:20260506
-SUMMARY:[Unverified] FERC notice published: Rio Grande LNG Trains 4 and 5 /
-  Rio Grande LNG terminal
-DESCRIPTION:FERC · CP16-454-000\, CP24-70-000\n\nFile through FERC Online 
- (eComment or eFiling) and cite the docket number. Get email alerts for the
-  docket with FERC eSubscription. Docket: CP16-454-000\, CP24-70-000.\n\nOf
- ficial source: https://www.federalregister.gov/documents/2026/05/05/2026-0
- 8707/rio-grande-lng-llc-rio-grande-lng-train-4-llc-rio-grande-lng-train-5-
- llc-notice-of-request-for
-URL:https://www.federalregister.gov/documents/2026/05/05/2026-08707/rio-gra
- nde-lng-llc-rio-grande-lng-train-4-llc-rio-grande-lng-train-5-llc-notice-o
- f-request-for
-END:VEVENT
-BEGIN:VEVENT
-UID:ferc-2026-08707-deadline@who-decides
-DTSTAMP:20261202T085754Z
-DTSTART;VALUE=DATE:20260515
-DTEND;VALUE=DATE:20260516
-SUMMARY:[Unverified] Deadline: Comments due on extension request: Rio Grand
- e LNG Trains 4 and 5 / Rio Grande LNG terminal
-DESCRIPTION:FERC · CP16-454-000\, CP24-70-000\n\nStarts: 2026-05-05\n\nFil
- e through FERC Online (eComment or eFiling) and cite the docket number. Ge
- t email alerts for the docket with FERC eSubscription. Docket: CP16-454-00
- 0\, CP24-70-000.\n\nOfficial source: https://www.federalregister.gov/docum
- ents/2026/05/05/2026-08707/rio-grande-lng-llc-rio-grande-lng-train-4-llc-r
- io-grande-lng-train-5-llc-notice-of-request-for
-URL:https://www.federalregister.gov/documents/2026/05/05/2026-08707/rio-gra
- nde-lng-llc-rio-grande-lng-train-4-llc-rio-grande-lng-train-5-llc-notice-o
- f-request-for
-END:VEVENT
-BEGIN:VEVENT
-UID:ferc-2026-11880@who-decides
-DTSTAMP:20261202T085754Z
-DTSTART;VALUE=DATE:20260612
-DTEND;VALUE=DATE:20260613
-SUMMARY:[Unverified] FERC notice published: Rio Grande LNG Train 6 expansio
- n
-DESCRIPTION:FERC · CP26-532-000\n\nFile through FERC Online (eComment or e
- Filing) and cite the docket number. Get email alerts for the docket with F
- ERC eSubscription. Docket: CP26-532-000.\n\nOfficial source: https://www.f
- ederalregister.gov/documents/2026/06/12/2026-11880/rio-grande-lng-train-6-
- llc-notice-of-application-and-establishing-intervention-deadline
-URL:https://www.federalregister.gov/documents/2026/06/12/2026-11880/rio-gra
- nde-lng-train-6-llc-notice-of-application-and-establishing-intervention-de
- adline
-END:VEVENT
-BEGIN:VEVENT
-UID:ferc-2026-11880-deadline@who-decides
-DTSTAMP:20261202T085754Z
-DTSTART;VALUE=DATE:20260630
-DTEND;VALUE=DATE:20260701
-SUMMARY:[Unverified] Deadline: Deadline to intervene or protest: Rio Grande
-  LNG Train 6 expansion
-DESCRIPTION:FERC · CP26-532-000\n\nStarts: 2026-06-12\n\nFile through FERC
-  Online (eComment or eFiling) and cite the docket number. Get email alerts
-  for the docket with FERC eSubscription. Docket: CP26-532-000.\n\nOfficial
-  source: https://www.federalregister.gov/documents/2026/06/12/2026-11880/r
- io-grande-lng-train-6-llc-notice-of-application-and-establishing-intervent
- ion-deadline
-URL:https://www.federalregister.gov/documents/2026/06/12/2026-11880/rio-gra
- nde-lng-train-6-llc-notice-of-application-and-establishing-intervention-de
- adline
-END:VEVENT
-BEGIN:VEVENT
-UID:ferc-2026-15695@who-decides
-DTSTAMP:20261202T085754Z
-DTSTART;VALUE=DATE:20260803
-DTEND;VALUE=DATE:20260804
-SUMMARY:[Unverified] FERC notice published: Rio Grande LNG Train 6 expansio
- n
-DESCRIPTION:FERC · CP26-532-000\n\nFile through FERC Online (eComment or e
- Filing) and cite the docket number. Get email alerts for the docket with F
- ERC eSubscription. Docket: CP26-532-000.\n\nOfficial source: https://www.f
- ederalregister.gov/documents/2026/08/03/2026-15695/rio-grande-lng-train-6-
- llc-notice-of-intent-to-prepare-an-environmental-impact-statement-for-the
-URL:https://www.federalregister.gov/documents/2026/08/03/2026-15695/rio-gra
- nde-lng-train-6-llc-notice-of-intent-to-prepare-an-environmental-impact-st
- atement-for-the
-END:VEVENT
-BEGIN:VEVENT
-UID:ferc-2026-16922@who-decides
-DTSTAMP:20261202T085754Z
-DTSTART;VALUE=DATE:20260819
-DTEND;VALUE=DATE:20260820
-SUMMARY:[Unverified] FERC notice published: Rio Grande LNG capacity amendme
- nt (Trains 1–5)
-DESCRIPTION:FERC · CP26-31-000\n\nFile through FERC Online (eComment or eF
- iling) and cite the docket number. Get email alerts for the docket with FE
- RC eSubscription. Docket: CP26-31-000.\n\nOfficial source: https://www.fed
- eralregister.gov/documents/2026/08/19/2026-16922/rio-grande-lng-llc-rio-gr
- ande-lng-train-4-llc-rio-grande-lng-train-5-llc-notice-of-schedule-for-the
-URL:https://www.federalregister.gov/documents/2026/08/19/2026-16922/rio-gra
- nde-lng-llc-rio-grande-lng-train-4-llc-rio-grande-lng-train-5-llc-notice-o
- f-schedule-for-the
-END:VEVENT
-BEGIN:VEVENT
-UID:ferc-2026-16922-environmental-assessment-due@who-decides
-DTSTAMP:20261202T085754Z
-DTSTART;VALUE=DATE:20260825
-DTEND;VALUE=DATE:20260826
-SUMMARY:[Unverified] Environmental assessment due: Rio Grande LNG capacity 
- amendment (Trains 1–5)
-DESCRIPTION:FERC · CP26-31-000\n\nFile through FERC Online (eComment or eF
- iling) and cite the docket number. Get email alerts for the docket with FE
- RC eSubscription. Docket: CP26-31-000.\n\nOfficial source: https://www.fed
- eralregister.gov/documents/2026/08/19/2026-16922/rio-grande-lng-llc-rio-gr
- ande-lng-train-4-llc-rio-grande-lng-train-5-llc-notice-of-schedule-for-the
-URL:https://www.federalregister.gov/documents/2026/08/19/2026-16922/rio-gra
- nde-lng-llc-rio-grande-lng-train-4-llc-rio-grande-lng-train-5-llc-notice-o
- f-schedule-for-the
-END:VEVENT
-BEGIN:VEVENT
-UID:ferc-2026-15695-deadline@who-decides
-DTSTAMP:20261202T085754Z
-DTSTART;VALUE=DATE:20260831
-DTEND;VALUE=DATE:20260901
-SUMMARY:[Unverified] Deadline: Scoping comments due: Rio Grande LNG Train 6
-  expansion
-DESCRIPTION:FERC · CP26-532-000\n\nStarts: 2026-08-03\n\nFile through FERC
-  Online (eComment or eFiling) and cite the docket number. Get email alerts
-  for the docket with FERC eSubscription. Docket: CP26-532-000.\n\nOfficial
-  source: https://www.federalregister.gov/documents/2026/08/03/2026-15695/r
- io-grande-lng-train-6-llc-notice-of-intent-to-prepare-an-environmental-imp
- act-statement-for-the
-URL:https://www.federalregister.gov/documents/2026/08/03/2026-15695/rio-gra
- nde-lng-train-6-llc-notice-of-intent-to-prepare-an-environmental-impact-st
- atement-for-the
-END:VEVENT
-BEGIN:VEVENT
-UID:ferc-2026-17848@who-decides
-DTSTAMP:20261202T085754Z
-DTSTART;VALUE=DATE:20260901
-DTEND;VALUE=DATE:20260902
-SUMMARY:[Unverified] FERC notice published: Rio Grande LNG Train 6 expansio
- n
-DESCRIPTION:FERC · CP26-532-000\n\nFile through FERC Online (eComment or e
- Filing) and cite the docket number. Get email alerts for the docket with F
- ERC eSubscription. Docket: CP26-532-000.\n\nOfficial source: https://www.f
- ederalregister.gov/documents/2026/09/01/2026-17848/rio-grande-lng-train-6-
- llc-notice-of-rescheduled-virtual-scoping-session-for-the-proposed-rio-gra
- nde
-URL:https://www.federalregister.gov/documents/2026/09/01/2026-17848/rio-gra
- nde-lng-train-6-llc-notice-of-rescheduled-virtual-scoping-session-for-the-
- proposed-rio-grande
-END:VEVENT
-BEGIN:VEVENT
-UID:ferc-2026-17848-deadline@who-decides
-DTSTAMP:20261202T085754Z
-DTSTART;VALUE=DATE:20260911
-DTEND;VALUE=DATE:20260912
-SUMMARY:[Unverified] Deadline: Scoping comments due: Rio Grande LNG Train 6
-  expansion
-DESCRIPTION:FERC · CP26-532-000\n\nStarts: 2026-09-01\n\nFile through FERC
-  Online (eComment or eFiling) and cite the docket number. Get email alerts
-  for the docket with FERC eSubscription. Docket: CP26-532-000.\n\nOfficial
-  source: https://www.federalregister.gov/documents/2026/09/01/2026-17848/r
- io-grande-lng-train-6-llc-notice-of-rescheduled-virtual-scoping-session-fo
- r-the-proposed-rio-grande
-URL:https://www.federalregister.gov/documents/2026/09/01/2026-17848/rio-gra
- nde-lng-train-6-llc-notice-of-rescheduled-virtual-scoping-session-for-the-
- proposed-rio-grande
-END:VEVENT
-BEGIN:VEVENT
 UID:port-board-2026-10-07@who-decides
-DTSTAMP:20261202T085754Z
+DTSTAMP:20261203T132140Z
 DTSTART;VALUE=DATE:20261007
 DTEND;VALUE=DATE:20261008
 SUMMARY:[Unverified] Port of Brownsville board meeting
@@ -301,7 +21,7 @@ URL:https://www.portofbrownsville.com/wp-content/uploads/2026/10/2026-10-07
 END:VEVENT
 BEGIN:VEVENT
 UID:port-board-2026-10-20@who-decides
-DTSTAMP:20261202T085754Z
+DTSTAMP:20261203T132140Z
 DTSTART;VALUE=DATE:20261020
 DTEND;VALUE=DATE:20261021
 SUMMARY:[Unverified] Port of Brownsville board meeting
@@ -314,7 +34,7 @@ URL:https://www.portofbrownsville.com/wp-content/uploads/2026/10/2026-10-20
 END:VEVENT
 BEGIN:VEVENT
 UID:cameron-county-general-election-2026-11-03@who-decides
-DTSTAMP:20261202T085754Z
+DTSTAMP:20261203T132140Z
 DTSTART;VALUE=DATE:20261103
 DTEND;VALUE=DATE:20261104
 SUMMARY:[Unverified] Cameron County general election
@@ -327,7 +47,7 @@ URL:https://www.cameroncountytx.gov/elections/
 END:VEVENT
 BEGIN:VEVENT
 UID:port-board-2026-11-04@who-decides
-DTSTAMP:20261202T085754Z
+DTSTAMP:20261203T132140Z
 DTSTART;VALUE=DATE:20261104
 DTEND;VALUE=DATE:20261105
 SUMMARY:[Unverified] Port of Brownsville board meeting
@@ -340,7 +60,7 @@ URL:https://www.portofbrownsville.com/wp-content/uploads/2026/10/2026-11-04
 END:VEVENT
 BEGIN:VEVENT
 UID:port-board-2026-11-18@who-decides
-DTSTAMP:20261202T085754Z
+DTSTAMP:20261203T132140Z
 DTSTART;VALUE=DATE:20261118
 DTEND;VALUE=DATE:20261119
 SUMMARY:[Unverified] Port of Brownsville board meeting
@@ -352,24 +72,8 @@ URL:https://www.portofbrownsville.com/wp-content/uploads/2026/11/2026-11-18
  -Regular-Board-Agenda.pdf
 END:VEVENT
 BEGIN:VEVENT
-UID:ferc-2026-16922-deadline-for-other-federal-agencies-deci@who-decides
-DTSTAMP:20261202T085754Z
-DTSTART;VALUE=DATE:20261123
-DTEND;VALUE=DATE:20261124
-SUMMARY:[Unverified] Deadline for other federal agencies' decisions: Rio Gr
- ande LNG capacity amendment (Trains 1–5)
-DESCRIPTION:FERC · CP26-31-000\n\nFile through FERC Online (eComment or eF
- iling) and cite the docket number. Get email alerts for the docket with FE
- RC eSubscription. Docket: CP26-31-000.\n\nOfficial source: https://www.fed
- eralregister.gov/documents/2026/08/19/2026-16922/rio-grande-lng-llc-rio-gr
- ande-lng-train-4-llc-rio-grande-lng-train-5-llc-notice-of-schedule-for-the
-URL:https://www.federalregister.gov/documents/2026/08/19/2026-16922/rio-gra
- nde-lng-llc-rio-grande-lng-train-4-llc-rio-grande-lng-train-5-llc-notice-o
- f-schedule-for-the
-END:VEVENT
-BEGIN:VEVENT
 UID:tx-legislature-90th-rs-convenes-2027-01-12@who-decides
-DTSTAMP:20261202T085754Z
+DTSTAMP:20261203T132140Z
 DTSTART:20270112T180000Z
 DTEND:20270112T190000Z
 SUMMARY:[Unverified] 90th Texas Legislature convenes (regular session)
@@ -378,37 +82,5 @@ DESCRIPTION:Texas Legislature · 90th Legislature\, Regular Session\n\nComm
  ng House and Senate committee meetings on Texas Legislature Online.\n\nOff
  icial source: https://tlc.texas.gov/docs/legref/Dates-of-Interest.pdf
 URL:https://tlc.texas.gov/docs/legref/Dates-of-Interest.pdf
-END:VEVENT
-BEGIN:VEVENT
-UID:ferc-2026-15695-final-environmental-impact-statement-due@who-decides
-DTSTAMP:20261202T085754Z
-DTSTART;VALUE=DATE:20270625
-DTEND;VALUE=DATE:20270626
-SUMMARY:[Unverified] Final environmental impact statement due: Rio Grande L
- NG Train 6 expansion
-DESCRIPTION:FERC · CP26-532-000\n\nFile through FERC Online (eComment or e
- Filing) and cite the docket number. Get email alerts for the docket with F
- ERC eSubscription. Docket: CP26-532-000.\n\nOfficial source: https://www.f
- ederalregister.gov/documents/2026/08/03/2026-15695/rio-grande-lng-train-6-
- llc-notice-of-intent-to-prepare-an-environmental-impact-statement-for-the
-URL:https://www.federalregister.gov/documents/2026/08/03/2026-15695/rio-gra
- nde-lng-train-6-llc-notice-of-intent-to-prepare-an-environmental-impact-st
- atement-for-the
-END:VEVENT
-BEGIN:VEVENT
-UID:ferc-2026-15695-deadline-for-other-federal-agencies-deci@who-decides
-DTSTAMP:20261202T085754Z
-DTSTART;VALUE=DATE:20270923
-DTEND;VALUE=DATE:20270924
-SUMMARY:[Unverified] Deadline for other federal agencies' decisions: Rio Gr
- ande LNG Train 6 expansion
-DESCRIPTION:FERC · CP26-532-000\n\nFile through FERC Online (eComment or e
- Filing) and cite the docket number. Get email alerts for the docket with F
- ERC eSubscription. Docket: CP26-532-000.\n\nOfficial source: https://www.f
- ederalregister.gov/documents/2026/08/03/2026-15695/rio-grande-lng-train-6-
- llc-notice-of-intent-to-prepare-an-environmental-impact-statement-for-the
-URL:https://www.federalregister.gov/documents/2026/08/03/2026-15695/rio-gra
- nde-lng-train-6-llc-notice-of-intent-to-prepare-an-environmental-impact-st
- atement-for-the
 END:VEVENT
 END:VCALENDAR
