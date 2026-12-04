@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Who Decides//RGV decision windows//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:¿Quién decide? — RGV
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VEVENT
+UID:ferc-2026-15695-deadline-for-other-federal-agencies-deci@who-decides
+DTSTAMP:20261204T194338Z
+DTSTART;VALUE=DATE:20270923
+DTEND;VALUE=DATE:20270924
+SUMMARY:[Sin verificar] Fecha límite para las decisiones de otras agencias
+  federales: Ampliación Tren 6 de Rio Grande LNG
+DESCRIPTION:FERC · CP26-532-000\n\nPresente su participación en FERC Onli
+ ne (eComment o eFiling) y cite el número de expediente. Reciba alertas po
+ r correo con eSubscription de FERC. Expediente: CP26-532-000.\n\nFuente of
+ icial: https://www.federalregister.gov/documents/2026/08/03/2026-15695/rio
+ -grande-lng-train-6-llc-notice-of-intent-to-prepare-an-environmental-impac
+ t-statement-for-the
+URL:https://www.federalregister.gov/documents/2026/08/03/2026-15695/rio-gra
+ nde-lng-train-6-llc-notice-of-intent-to-prepare-an-environmental-impact-st
+ atement-for-the
+END:VEVENT
+END:VCALENDAR

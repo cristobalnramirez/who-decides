@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Who Decides//RGV decision windows//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Who Decides — RGV
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VEVENT
+UID:ferc-2026-11880-deadline@who-decides
+DTSTAMP:20261204T194338Z
+DTSTART;VALUE=DATE:20260630
+DTEND;VALUE=DATE:20260701
+SUMMARY:[Unverified] Deadline: Deadline to intervene or protest: Rio Grande
+  LNG Train 6 expansion
+DESCRIPTION:FERC · CP26-532-000\n\nStarts: 2026-06-12\n\nFile through FERC
+  Online (eComment or eFiling) and cite the docket number. Get email alerts
+  for the docket with FERC eSubscription. Docket: CP26-532-000.\n\nOfficial
+  source: https://www.federalregister.gov/documents/2026/06/12/2026-11880/r
+ io-grande-lng-train-6-llc-notice-of-application-and-establishing-intervent
+ ion-deadline
+URL:https://www.federalregister.gov/documents/2026/06/12/2026-11880/rio-gra
+ nde-lng-train-6-llc-notice-of-application-and-establishing-intervention-de
+ adline
+END:VEVENT
+END:VCALENDAR

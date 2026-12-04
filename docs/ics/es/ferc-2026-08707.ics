@@ -1,0 +1,25 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Who Decides//RGV decision windows//ES
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:¿Quién decide? — RGV
+X-WR-TIMEZONE:America/Chicago
+BEGIN:VEVENT
+UID:ferc-2026-08707@who-decides
+DTSTAMP:20261204T194338Z
+DTSTART;VALUE=DATE:20260505
+DTEND;VALUE=DATE:20260506
+SUMMARY:[Sin verificar] FERC publicó un aviso: Terminal Rio Grande LNG / T
+ renes 4 y 5 de Rio Grande LNG
+DESCRIPTION:FERC · CP16-454-000\, CP24-70-000\n\nPresente su participació
+ n en FERC Online (eComment o eFiling) y cite el número de expediente. Rec
+ iba alertas por correo con eSubscription de FERC. Expediente: CP16-454-000
+ \, CP24-70-000.\n\nFuente oficial: https://www.federalregister.gov/documen
+ ts/2026/05/05/2026-08707/rio-grande-lng-llc-rio-grande-lng-train-4-llc-rio
+ -grande-lng-train-5-llc-notice-of-request-for
+URL:https://www.federalregister.gov/documents/2026/05/05/2026-08707/rio-gra
+ nde-lng-llc-rio-grande-lng-train-4-llc-rio-grande-lng-train-5-llc-notice-o
+ f-request-for
+END:VEVENT
+END:VCALENDAR
