@@ -7,7 +7,7 @@ X-WR-CALNAME:Who Decides — RGV — FERC
 X-WR-TIMEZONE:America/Chicago
 BEGIN:VEVENT
 UID:ferc-2025-14836@who-decides
-DTSTAMP:20261206T191624Z
+DTSTAMP:20261208T002951Z
 DTSTART;VALUE=DATE:20250805
 DTEND;VALUE=DATE:20250806
 SUMMARY:[Unverified] FERC notice published: Texas LNG terminal
@@ -22,7 +22,7 @@ URL:https://www.federalregister.gov/documents/2025/08/05/2025-14836/texas-l
 END:VEVENT
 BEGIN:VEVENT
 UID:ferc-2025-14837@who-decides
-DTSTAMP:20261206T191624Z
+DTSTAMP:20261208T002951Z
 DTSTART;VALUE=DATE:20250805
 DTEND;VALUE=DATE:20250806
 SUMMARY:[Unverified] FERC notice published: Rio Bravo Pipeline / Rio Grande
@@ -39,7 +39,7 @@ URL:https://www.federalregister.gov/documents/2025/08/05/2025-14837/rio-gra
 END:VEVENT
 BEGIN:VEVENT
 UID:ferc-2025-22118@who-decides
-DTSTAMP:20261206T191624Z
+DTSTAMP:20261208T002951Z
 DTSTART;VALUE=DATE:20251205
 DTEND;VALUE=DATE:20251206
 SUMMARY:[Unverified] FERC notice published: Rio Grande LNG capacity amendme
@@ -55,7 +55,7 @@ URL:https://www.federalregister.gov/documents/2025/12/05/2025-22118/rio-gra
 END:VEVENT
 BEGIN:VEVENT
 UID:ferc-2025-22118-deadline@who-decides
-DTSTAMP:20261206T191624Z
+DTSTAMP:20261208T002951Z
 DTSTART;VALUE=DATE:20251205
 DTEND;VALUE=DATE:20251206
 SUMMARY:[Unverified] Deadline to intervene or protest (date needs checking)
@@ -71,7 +71,7 @@ URL:https://www.federalregister.gov/documents/2025/12/05/2025-22118/rio-gra
 END:VEVENT
 BEGIN:VEVENT
 UID:ferc-2026-04865@who-decides
-DTSTAMP:20261206T191624Z
+DTSTAMP:20261208T002951Z
 DTSTART;VALUE=DATE:20260312
 DTEND;VALUE=DATE:20260313
 SUMMARY:[Unverified] FERC notice published: Rio Grande LNG Train 6 expansio
@@ -88,7 +88,7 @@ URL:https://www.federalregister.gov/documents/2026/03/12/2026-04865/rio-gra
 END:VEVENT
 BEGIN:VEVENT
 UID:ferc-2026-05171-meeting@who-decides
-DTSTAMP:20261206T191624Z
+DTSTAMP:20261208T002951Z
 DTSTART;VALUE=DATE:20260319
 DTEND;VALUE=DATE:20260320
 SUMMARY:[Unverified] FERC open meeting may act on Rio Bravo Pipeline / Rio 
@@ -104,7 +104,7 @@ URL:https://www.federalregister.gov/documents/2026/03/17/2026-05171/sunshin
 END:VEVENT
 BEGIN:VEVENT
 UID:ferc-2026-04865-deadline@who-decides
-DTSTAMP:20261206T191624Z
+DTSTAMP:20261208T002951Z
 DTSTART;VALUE=DATE:20260408
 DTEND;VALUE=DATE:20260409
 SUMMARY:[Unverified] Deadline: Scoping comments due: Rio Grande LNG Train 6
@@ -121,7 +121,7 @@ URL:https://www.federalregister.gov/documents/2026/03/12/2026-04865/rio-gra
 END:VEVENT
 BEGIN:VEVENT
 UID:ferc-2026-08707@who-decides
-DTSTAMP:20261206T191624Z
+DTSTAMP:20261208T002951Z
 DTSTART;VALUE=DATE:20260505
 DTEND;VALUE=DATE:20260506
 SUMMARY:[Unverified] FERC notice published: Rio Grande LNG Trains 4 and 5 /
@@ -138,7 +138,7 @@ URL:https://www.federalregister.gov/documents/2026/05/05/2026-08707/rio-gra
 END:VEVENT
 BEGIN:VEVENT
 UID:ferc-2026-08707-deadline@who-decides
-DTSTAMP:20261206T191624Z
+DTSTAMP:20261208T002951Z
 DTSTART;VALUE=DATE:20260515
 DTEND;VALUE=DATE:20260516
 SUMMARY:[Unverified] Deadline: Comments due on extension request: Rio Grand
@@ -155,7 +155,7 @@ URL:https://www.federalregister.gov/documents/2026/05/05/2026-08707/rio-gra
 END:VEVENT
 BEGIN:VEVENT
 UID:ferc-2026-11880@who-decides
-DTSTAMP:20261206T191624Z
+DTSTAMP:20261208T002951Z
 DTSTART;VALUE=DATE:20260612
 DTEND;VALUE=DATE:20260613
 SUMMARY:[Unverified] FERC notice published: Rio Grande LNG Train 6 expansio
@@ -171,7 +171,7 @@ URL:https://www.federalregister.gov/documents/2026/06/12/2026-11880/rio-gra
 END:VEVENT
 BEGIN:VEVENT
 UID:ferc-2026-11880-deadline@who-decides
-DTSTAMP:20261206T191624Z
+DTSTAMP:20261208T002951Z
 DTSTART;VALUE=DATE:20260630
 DTEND;VALUE=DATE:20260701
 SUMMARY:[Unverified] Deadline: Deadline to intervene or protest: Rio Grande
@@ -188,7 +188,7 @@ URL:https://www.federalregister.gov/documents/2026/06/12/2026-11880/rio-gra
 END:VEVENT
 BEGIN:VEVENT
 UID:ferc-2026-15695@who-decides
-DTSTAMP:20261206T191624Z
+DTSTAMP:20261208T002951Z
 DTSTART;VALUE=DATE:20260803
 DTEND;VALUE=DATE:20260804
 SUMMARY:[Unverified] FERC notice published: Rio Grande LNG Train 6 expansio
@@ -204,7 +204,7 @@ URL:https://www.federalregister.gov/documents/2026/08/03/2026-15695/rio-gra
 END:VEVENT
 BEGIN:VEVENT
 UID:ferc-2026-16922@who-decides
-DTSTAMP:20261206T191624Z
+DTSTAMP:20261208T002951Z
 DTSTART;VALUE=DATE:20260819
 DTEND;VALUE=DATE:20260820
 SUMMARY:[Unverified] FERC notice published: Rio Grande LNG capacity amendme
@@ -220,7 +220,7 @@ URL:https://www.federalregister.gov/documents/2026/08/19/2026-16922/rio-gra
 END:VEVENT
 BEGIN:VEVENT
 UID:ferc-2026-16922-environmental-assessment-due@who-decides
-DTSTAMP:20261206T191624Z
+DTSTAMP:20261208T002951Z
 DTSTART;VALUE=DATE:20260825
 DTEND;VALUE=DATE:20260826
 SUMMARY:[Unverified] Environmental assessment due: Rio Grande LNG capacity 
@@ -236,7 +236,7 @@ URL:https://www.federalregister.gov/documents/2026/08/19/2026-16922/rio-gra
 END:VEVENT
 BEGIN:VEVENT
 UID:ferc-2026-15695-deadline@who-decides
-DTSTAMP:20261206T191624Z
+DTSTAMP:20261208T002951Z
 DTSTART;VALUE=DATE:20260831
 DTEND;VALUE=DATE:20260901
 SUMMARY:[Unverified] Deadline: Scoping comments due: Rio Grande LNG Train 6
@@ -253,7 +253,7 @@ URL:https://www.federalregister.gov/documents/2026/08/03/2026-15695/rio-gra
 END:VEVENT
 BEGIN:VEVENT
 UID:ferc-2026-17848@who-decides
-DTSTAMP:20261206T191624Z
+DTSTAMP:20261208T002951Z
 DTSTART;VALUE=DATE:20260901
 DTEND;VALUE=DATE:20260902
 SUMMARY:[Unverified] FERC notice published: Rio Grande LNG Train 6 expansio
@@ -270,7 +270,7 @@ URL:https://www.federalregister.gov/documents/2026/09/01/2026-17848/rio-gra
 END:VEVENT
 BEGIN:VEVENT
 UID:ferc-2026-17848-deadline@who-decides
-DTSTAMP:20261206T191624Z
+DTSTAMP:20261208T002951Z
 DTSTART;VALUE=DATE:20260911
 DTEND;VALUE=DATE:20260912
 SUMMARY:[Unverified] Deadline: Scoping comments due: Rio Grande LNG Train 6
@@ -287,7 +287,7 @@ URL:https://www.federalregister.gov/documents/2026/09/01/2026-17848/rio-gra
 END:VEVENT
 BEGIN:VEVENT
 UID:ferc-2026-16922-deadline-for-other-federal-agencies-deci@who-decides
-DTSTAMP:20261206T191624Z
+DTSTAMP:20261208T002951Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:[Unverified] Deadline for other federal agencies' decisions: Rio Gr
@@ -303,7 +303,7 @@ URL:https://www.federalregister.gov/documents/2026/08/19/2026-16922/rio-gra
 END:VEVENT
 BEGIN:VEVENT
 UID:ferc-2026-15695-final-environmental-impact-statement-due@who-decides
-DTSTAMP:20261206T191624Z
+DTSTAMP:20261208T002951Z
 DTSTART;VALUE=DATE:20270625
 DTEND;VALUE=DATE:20270626
 SUMMARY:[Unverified] Final environmental impact statement due: Rio Grande L
@@ -319,7 +319,7 @@ URL:https://www.federalregister.gov/documents/2026/08/03/2026-15695/rio-gra
 END:VEVENT
 BEGIN:VEVENT
 UID:ferc-2026-15695-deadline-for-other-federal-agencies-deci@who-decides
-DTSTAMP:20261206T191624Z
+DTSTAMP:20261208T002951Z
 DTSTART;VALUE=DATE:20270923
 DTEND;VALUE=DATE:20270924
 SUMMARY:[Unverified] Deadline for other federal agencies' decisions: Rio Gr
