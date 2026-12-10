@@ -1,7 +1,7 @@
 {
   "source": "Federal Register API (FERC notices for watched dockets)",
-  "fetched_at": "2026-12-08T00:29:51Z",
-  "since": "2025-06-08",
+  "fetched_at": "2026-12-10T01:29:54Z",
+  "since": "2025-06-10",
   "documents_seen": 12,
   "skipped": [
     "2025-13500 (off-the-record list)",
@@ -14,7 +14,7 @@
       "how_to_participate_en": "File through FERC Online (eComment or eFiling) and cite the docket number. Get email alerts for the docket with FERC eSubscription. Docket: CP16-116-000.",
       "how_to_participate_es": "Presente su participación en FERC Online (eComment o eFiling) y cite el número de expediente. Reciba alertas por correo con eSubscription de FERC. Expediente: CP16-116-000.",
       "source_url": "https://www.federalregister.gov/documents/2025/08/05/2025-14836/texas-lng-brownsville-llc-notice-of-availability-of-the-final-supplemental-environmental-impact",
-      "retrieved_at": "2026-12-08",
+      "retrieved_at": "2026-12-10",
       "needs_review": true,
       "projects": [
         "texas_lng"
@@ -41,7 +41,7 @@
       "how_to_participate_en": "File through FERC Online (eComment or eFiling) and cite the docket number. Get email alerts for the docket with FERC eSubscription. Docket: CP16-454-000, CP16-455-000, CP20-481-000.",
       "how_to_participate_es": "Presente su participación en FERC Online (eComment o eFiling) y cite el número de expediente. Reciba alertas por correo con eSubscription de FERC. Expediente: CP16-454-000, CP16-455-000, CP20-481-000.",
       "source_url": "https://www.federalregister.gov/documents/2025/08/05/2025-14837/rio-grande-lng-llc-rio-bravo-pipeline-company-llc-notice-of-availability-of-the-final-supplemental",
-      "retrieved_at": "2026-12-08",
+      "retrieved_at": "2026-12-10",
       "needs_review": true,
       "projects": [
         "rio_grande_lng"
@@ -68,7 +68,7 @@
       "how_to_participate_en": "File through FERC Online (eComment or eFiling) and cite the docket number. Get email alerts for the docket with FERC eSubscription. Docket: CP26-31-000.",
       "how_to_participate_es": "Presente su participación en FERC Online (eComment o eFiling) y cite el número de expediente. Reciba alertas por correo con eSubscription de FERC. Expediente: CP26-31-000.",
       "source_url": "https://www.federalregister.gov/documents/2025/12/05/2025-22118/rio-grande-lng-llc-rio-grande-lng-train-4-llc-rio-grande-lng-train-5-llc-notice-of-application-and",
-      "retrieved_at": "2026-12-08",
+      "retrieved_at": "2026-12-10",
       "needs_review": true,
       "projects": [
         "rio_grande_lng"
@@ -95,7 +95,7 @@
       "how_to_participate_en": "File through FERC Online (eComment or eFiling) and cite the docket number. Get email alerts for the docket with FERC eSubscription. Docket: CP26-31-000.",
       "how_to_participate_es": "Presente su participación en FERC Online (eComment o eFiling) y cite el número de expediente. Reciba alertas por correo con eSubscription de FERC. Expediente: CP26-31-000.",
       "source_url": "https://www.federalregister.gov/documents/2025/12/05/2025-22118/rio-grande-lng-llc-rio-grande-lng-train-4-llc-rio-grande-lng-train-5-llc-notice-of-application-and",
-      "retrieved_at": "2026-12-08",
+      "retrieved_at": "2026-12-10",
       "needs_review": true,
       "projects": [
         "rio_grande_lng"
@@ -122,7 +122,7 @@
       "how_to_participate_en": "File through FERC Online (eComment or eFiling) and cite the docket number. Get email alerts for the docket with FERC eSubscription. Docket: CP26-532-000.",
       "how_to_participate_es": "Presente su participación en FERC Online (eComment o eFiling) y cite el número de expediente. Reciba alertas por correo con eSubscription de FERC. Expediente: CP26-532-000.",
       "source_url": "https://www.federalregister.gov/documents/2026/03/12/2026-04865/rio-grande-lng-train-6-llc-notice-of-scoping-period-requesting-comments-on-environmental-issues-for",
-      "retrieved_at": "2026-12-08",
+      "retrieved_at": "2026-12-10",
       "needs_review": true,
       "projects": [
         "rio_grande_lng"
@@ -157,7 +157,7 @@
       "how_to_participate_en": "File through FERC Online (eComment or eFiling) and cite the docket number. Get email alerts for the docket with FERC eSubscription. Docket: CP26-532-000.",
       "how_to_participate_es": "Presente su participación en FERC Online (eComment o eFiling) y cite el número de expediente. Reciba alertas por correo con eSubscription de FERC. Expediente: CP26-532-000.",
       "source_url": "https://www.federalregister.gov/documents/2026/03/12/2026-04865/rio-grande-lng-train-6-llc-notice-of-scoping-period-requesting-comments-on-environmental-issues-for",
-      "retrieved_at": "2026-12-08",
+      "retrieved_at": "2026-12-10",
       "needs_review": true,
       "projects": [
         "rio_grande_lng"
@@ -184,7 +184,7 @@
       "how_to_participate_en": "File through FERC Online (eComment or eFiling) and cite the docket number. Get email alerts for the docket with FERC eSubscription. Docket: CP16-454-000, CP16-455-000, CP20-481-000, CP24-70-000.",
       "how_to_participate_es": "Presente su participación en FERC Online (eComment o eFiling) y cite el número de expediente. Reciba alertas por correo con eSubscription de FERC. Expediente: CP16-454-000, CP16-455-000, CP20-481-000, CP24-70-000.",
       "source_url": "https://www.federalregister.gov/documents/2026/03/17/2026-05171/sunshine-act-meeting-notice",
-      "retrieved_at": "2026-12-08",
+      "retrieved_at": "2026-12-10",
       "needs_review": true,
       "projects": [
         "rio_grande_lng"
@@ -211,7 +211,7 @@
       "how_to_participate_en": "File through FERC Online (eComment or eFiling) and cite the docket number. Get email alerts for the docket with FERC eSubscription. Docket: CP16-454-000, CP24-70-000.",
       "how_to_participate_es": "Presente su participación en FERC Online (eComment o eFiling) y cite el número de expediente. Reciba alertas por correo con eSubscription de FERC. Expediente: CP16-454-000, CP24-70-000.",
       "source_url": "https://www.federalregister.gov/documents/2026/05/05/2026-08707/rio-grande-lng-llc-rio-grande-lng-train-4-llc-rio-grande-lng-train-5-llc-notice-of-request-for",
-      "retrieved_at": "2026-12-08",
+      "retrieved_at": "2026-12-10",
       "needs_review": true,
       "projects": [
         "rio_grande_lng"
@@ -246,7 +246,7 @@
       "how_to_participate_en": "File through FERC Online (eComment or eFiling) and cite the docket number. Get email alerts for the docket with FERC eSubscription. Docket: CP16-454-000, CP24-70-000.",
       "how_to_participate_es": "Presente su participación en FERC Online (eComment o eFiling) y cite el número de expediente. Reciba alertas por correo con eSubscription de FERC. Expediente: CP16-454-000, CP24-70-000.",
       "source_url": "https://www.federalregister.gov/documents/2026/05/05/2026-08707/rio-grande-lng-llc-rio-grande-lng-train-4-llc-rio-grande-lng-train-5-llc-notice-of-request-for",
-      "retrieved_at": "2026-12-08",
+      "retrieved_at": "2026-12-10",
       "needs_review": true,
       "projects": [
         "rio_grande_lng"
@@ -273,7 +273,7 @@
       "how_to_participate_en": "File through FERC Online (eComment or eFiling) and cite the docket number. Get email alerts for the docket with FERC eSubscription. Docket: CP26-532-000.",
       "how_to_participate_es": "Presente su participación en FERC Online (eComment o eFiling) y cite el número de expediente. Reciba alertas por correo con eSubscription de FERC. Expediente: CP26-532-000.",
       "source_url": "https://www.federalregister.gov/documents/2026/06/12/2026-11880/rio-grande-lng-train-6-llc-notice-of-application-and-establishing-intervention-deadline",
-      "retrieved_at": "2026-12-08",
+      "retrieved_at": "2026-12-10",
       "needs_review": true,
       "projects": [
         "rio_grande_lng"
@@ -316,7 +316,7 @@
       "how_to_participate_en": "File through FERC Online (eComment or eFiling) and cite the docket number. Get email alerts for the docket with FERC eSubscription. Docket: CP26-532-000.",
       "how_to_participate_es": "Presente su participación en FERC Online (eComment o eFiling) y cite el número de expediente. Reciba alertas por correo con eSubscription de FERC. Expediente: CP26-532-000.",
       "source_url": "https://www.federalregister.gov/documents/2026/06/12/2026-11880/rio-grande-lng-train-6-llc-notice-of-application-and-establishing-intervention-deadline",
-      "retrieved_at": "2026-12-08",
+      "retrieved_at": "2026-12-10",
       "needs_review": true,
       "projects": [
         "rio_grande_lng"
@@ -343,7 +343,7 @@
       "how_to_participate_en": "File through FERC Online (eComment or eFiling) and cite the docket number. Get email alerts for the docket with FERC eSubscription. Docket: CP26-532-000.",
       "how_to_participate_es": "Presente su participación en FERC Online (eComment o eFiling) y cite el número de expediente. Reciba alertas por correo con eSubscription de FERC. Expediente: CP26-532-000.",
       "source_url": "https://www.federalregister.gov/documents/2026/08/03/2026-15695/rio-grande-lng-train-6-llc-notice-of-intent-to-prepare-an-environmental-impact-statement-for-the",
-      "retrieved_at": "2026-12-08",
+      "retrieved_at": "2026-12-10",
       "needs_review": true,
       "projects": [
         "rio_grande_lng"
@@ -378,7 +378,7 @@
       "how_to_participate_en": "File through FERC Online (eComment or eFiling) and cite the docket number. Get email alerts for the docket with FERC eSubscription. Docket: CP26-532-000.",
       "how_to_participate_es": "Presente su participación en FERC Online (eComment o eFiling) y cite el número de expediente. Reciba alertas por correo con eSubscription de FERC. Expediente: CP26-532-000.",
       "source_url": "https://www.federalregister.gov/documents/2026/08/03/2026-15695/rio-grande-lng-train-6-llc-notice-of-intent-to-prepare-an-environmental-impact-statement-for-the",
-      "retrieved_at": "2026-12-08",
+      "retrieved_at": "2026-12-10",
       "needs_review": true,
       "projects": [
         "rio_grande_lng"
@@ -405,7 +405,7 @@
       "how_to_participate_en": "File through FERC Online (eComment or eFiling) and cite the docket number. Get email alerts for the docket with FERC eSubscription. Docket: CP26-532-000.",
       "how_to_participate_es": "Presente su participación en FERC Online (eComment o eFiling) y cite el número de expediente. Reciba alertas por correo con eSubscription de FERC. Expediente: CP26-532-000.",
       "source_url": "https://www.federalregister.gov/documents/2026/08/03/2026-15695/rio-grande-lng-train-6-llc-notice-of-intent-to-prepare-an-environmental-impact-statement-for-the",
-      "retrieved_at": "2026-12-08",
+      "retrieved_at": "2026-12-10",
       "needs_review": true,
       "projects": [
         "rio_grande_lng"
@@ -432,7 +432,7 @@
       "how_to_participate_en": "File through FERC Online (eComment or eFiling) and cite the docket number. Get email alerts for the docket with FERC eSubscription. Docket: CP26-532-000.",
       "how_to_participate_es": "Presente su participación en FERC Online (eComment o eFiling) y cite el número de expediente. Reciba alertas por correo con eSubscription de FERC. Expediente: CP26-532-000.",
       "source_url": "https://www.federalregister.gov/documents/2026/08/03/2026-15695/rio-grande-lng-train-6-llc-notice-of-intent-to-prepare-an-environmental-impact-statement-for-the",
-      "retrieved_at": "2026-12-08",
+      "retrieved_at": "2026-12-10",
       "needs_review": true,
       "projects": [
         "rio_grande_lng"
@@ -459,7 +459,7 @@
       "how_to_participate_en": "File through FERC Online (eComment or eFiling) and cite the docket number. Get email alerts for the docket with FERC eSubscription. Docket: CP26-31-000.",
       "how_to_participate_es": "Presente su participación en FERC Online (eComment o eFiling) y cite el número de expediente. Reciba alertas por correo con eSubscription de FERC. Expediente: CP26-31-000.",
       "source_url": "https://www.federalregister.gov/documents/2026/08/19/2026-16922/rio-grande-lng-llc-rio-grande-lng-train-4-llc-rio-grande-lng-train-5-llc-notice-of-schedule-for-the",
-      "retrieved_at": "2026-12-08",
+      "retrieved_at": "2026-12-10",
       "needs_review": true,
       "projects": [
         "rio_grande_lng"
@@ -486,7 +486,7 @@
       "how_to_participate_en": "File through FERC Online (eComment or eFiling) and cite the docket number. Get email alerts for the docket with FERC eSubscription. Docket: CP26-31-000.",
       "how_to_participate_es": "Presente su participación en FERC Online (eComment o eFiling) y cite el número de expediente. Reciba alertas por correo con eSubscription de FERC. Expediente: CP26-31-000.",
       "source_url": "https://www.federalregister.gov/documents/2026/08/19/2026-16922/rio-grande-lng-llc-rio-grande-lng-train-4-llc-rio-grande-lng-train-5-llc-notice-of-schedule-for-the",
-      "retrieved_at": "2026-12-08",
+      "retrieved_at": "2026-12-10",
       "needs_review": true,
       "projects": [
         "rio_grande_lng"
@@ -513,7 +513,7 @@
       "how_to_participate_en": "File through FERC Online (eComment or eFiling) and cite the docket number. Get email alerts for the docket with FERC eSubscription. Docket: CP26-31-000.",
       "how_to_participate_es": "Presente su participación en FERC Online (eComment o eFiling) y cite el número de expediente. Reciba alertas por correo con eSubscription de FERC. Expediente: CP26-31-000.",
       "source_url": "https://www.federalregister.gov/documents/2026/08/19/2026-16922/rio-grande-lng-llc-rio-grande-lng-train-4-llc-rio-grande-lng-train-5-llc-notice-of-schedule-for-the",
-      "retrieved_at": "2026-12-08",
+      "retrieved_at": "2026-12-10",
       "needs_review": true,
       "projects": [
         "rio_grande_lng"
@@ -540,7 +540,7 @@
       "how_to_participate_en": "File through FERC Online (eComment or eFiling) and cite the docket number. Get email alerts for the docket with FERC eSubscription. Docket: CP26-532-000.",
       "how_to_participate_es": "Presente su participación en FERC Online (eComment o eFiling) y cite el número de expediente. Reciba alertas por correo con eSubscription de FERC. Expediente: CP26-532-000.",
       "source_url": "https://www.federalregister.gov/documents/2026/09/01/2026-17848/rio-grande-lng-train-6-llc-notice-of-rescheduled-virtual-scoping-session-for-the-proposed-rio-grande",
-      "retrieved_at": "2026-12-08",
+      "retrieved_at": "2026-12-10",
       "needs_review": true,
       "projects": [
         "rio_grande_lng"
@@ -575,7 +575,7 @@
       "how_to_participate_en": "File through FERC Online (eComment or eFiling) and cite the docket number. Get email alerts for the docket with FERC eSubscription. Docket: CP26-532-000.",
       "how_to_participate_es": "Presente su participación en FERC Online (eComment o eFiling) y cite el número de expediente. Reciba alertas por correo con eSubscription de FERC. Expediente: CP26-532-000.",
       "source_url": "https://www.federalregister.gov/documents/2026/09/01/2026-17848/rio-grande-lng-train-6-llc-notice-of-rescheduled-virtual-scoping-session-for-the-proposed-rio-grande",
-      "retrieved_at": "2026-12-08",
+      "retrieved_at": "2026-12-10",
       "needs_review": true,
       "projects": [
         "rio_grande_lng"
