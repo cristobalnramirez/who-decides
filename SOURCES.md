@@ -126,7 +126,9 @@ Tax-abatement items and public hearings appear as agenda line items, not as sepa
 
 Lease items: agenda contents were **not verified**. The current agenda PDFs could not be fetched.
 
-**Rating: manual-only** until (a) robots.txt can be read and (b) the Port confirms automated reads of the Commission page are acceptable. If both check out, this becomes **semi-automate** (detect new agenda PDFs on one page, keyword-flag lease/LNG/SpaceX items, all `needs_review`).
+**Update, Dec 2026:** robots.txt was later read from a browser, and it allows everything. A polite daily fetch from GitHub Actions was then tried (descriptive User-Agent, 10-second spacing). The site answered every scheduled run from Dec 2 to Dec 12 with **HTTP 403 Forbidden**, and the automated fetch was removed. We treat a 403 to an honestly identified client as "automated access not allowed" and don't try to get around it.
+
+**Rating: manual-only** (weekly browser save plus `fetch_port.py --html`; steps are in REVIEW.md) until (a) robots.txt can be read and (b) the Port confirms automated reads of the Commission page are acceptable. If both check out, this becomes **semi-automate** (detect new agenda PDFs on one page, keyword-flag lease/LNG/SpaceX items, all `needs_review`).
 
 ---
 

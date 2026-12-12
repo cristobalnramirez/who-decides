@@ -11,7 +11,15 @@ the official minutes.
 Same rules as the FERC fetcher: robots.txt, descriptive User-Agent, 2-second
 spacing, every event needs_review: true, and a failed run keeps the old file.
 
-Usage:  python scripts/fetch_port.py [--html SAVED_PAGE.html]
+MANUAL-ONLY. The Port's site answered every scheduled request from GitHub
+with 403 Forbidden (Dec 2-12, 2026), so the daily workflow no longer runs
+this. Save the Commission page from a browser and parse the saved copy:
+
+    python scripts/fetch_port.py --html port-commission-YYYY-MM-DD.html \
+        --captured-at YYYY-MM-DDTHH:MM:SSZ
+
+Running it without --html still fetches the live page politely. Use that
+only if the Port says automated reads are fine.
 """
 
 from __future__ import annotations

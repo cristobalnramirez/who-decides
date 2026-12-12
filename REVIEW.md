@@ -4,6 +4,19 @@ Items stay labeled "Unverified" on the site until a person checks them and sets
 `needs_review: false` in `data/manual.yaml`. Checks done by an AI agent don't
 count as human review.
 
+## Port of Brownsville: weekly refresh (manual, about 2 minutes)
+
+The Port's site blocks GitHub (HTTP 403), so the daily run skips it. Once the
+Port's data is more than 7 days old, the public page shows a warning.
+
+1. In a browser, open https://www.portofbrownsville.com/commission/ and save it
+   (Ctrl+S, "Webpage, HTML only") as `port-commission-YYYY-MM-DD.html`.
+2. Run `python scripts/fetch_port.py --html port-commission-YYYY-MM-DD.html --captured-at YYYY-MM-DDTHH:MM:SSZ`, using the time you saved it in UTC.
+3. Run `python scripts/build.py`, then commit `data/` and `docs/` and push.
+   Don't commit the saved page.
+
+Claude can do steps 2–3 if you send it the saved file.
+
 ## Port of Brownsville, Oct 20, 2026: meeting summary
 
 - **Entry:** `port-board-2026-10-20` in `data/manual.yaml`

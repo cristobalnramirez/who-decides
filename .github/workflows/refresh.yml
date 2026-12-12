@@ -35,21 +35,19 @@ jobs:
         continue-on-error: true
         run: python scripts/fetch_ferc.py
 
-      - name: Collect Port of Brownsville meeting links
-        id: port
-        continue-on-error: true
-        run: python scripts/fetch_port.py
+      # The Port of Brownsville is manual-only: its site answered every daily request
+      # from GitHub with 403 Forbidden (Dec 2-12, 2026), so this workflow no longer
+      # contacts it. Refresh it by hand: see "Port of Brownsville: weekly refresh" in REVIEW.md.
 
       - name: Report failed sources
-        if: steps.ferc.outcome == 'failure' || steps.port.outcome == 'failure'
+        if: steps.ferc.outcome == 'failure'
         run: |
           {
-            echo "### Some sources did not refresh"
-            [ "${{ steps.ferc.outcome }}" = "failure" ] && echo "- FERC (Federal Register API) failed; previous data kept."
-            [ "${{ steps.port.outcome }}" = "failure" ] && echo "- Port of Brownsville Commission page failed; previous data kept. If this repeats, the site may be blocking GitHub. Fallback: capture the page in a browser and run fetch_port.py --html."
+            echo "### FERC did not refresh"
+            echo "- FERC (Federal Register API) failed; previous data kept."
             echo "The public page shows a warning once a source is more than 7 days old."
           } >> "$GITHUB_STEP_SUMMARY"
-          echo "::warning::One or more sources failed to refresh. See the run summary."
+          echo "::warning::FERC failed to refresh. See the run summary."
 
       - name: Build events.json and calendars
         run: python scripts/build.py
