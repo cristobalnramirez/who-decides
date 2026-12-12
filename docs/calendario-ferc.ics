@@ -7,7 +7,7 @@ X-WR-CALNAME:¿Quién decide? — RGV — FERC
 X-WR-TIMEZONE:America/Chicago
 BEGIN:VEVENT
 UID:ferc-2025-14836@who-decides
-DTSTAMP:20261211T042332Z
+DTSTAMP:20261212T041017Z
 DTSTART;VALUE=DATE:20250805
 DTEND;VALUE=DATE:20250806
 SUMMARY:[Sin verificar] FERC publicó un aviso: Terminal Texas LNG
@@ -23,7 +23,7 @@ URL:https://www.federalregister.gov/documents/2025/08/05/2025-14836/texas-l
 END:VEVENT
 BEGIN:VEVENT
 UID:ferc-2025-14837@who-decides
-DTSTAMP:20261211T042332Z
+DTSTAMP:20261212T041017Z
 DTSTART;VALUE=DATE:20250805
 DTEND;VALUE=DATE:20250806
 SUMMARY:[Sin verificar] FERC publicó un aviso: Gasoducto Rio Bravo / Termi
@@ -41,7 +41,7 @@ URL:https://www.federalregister.gov/documents/2025/08/05/2025-14837/rio-gra
 END:VEVENT
 BEGIN:VEVENT
 UID:ferc-2025-22118@who-decides
-DTSTAMP:20261211T042332Z
+DTSTAMP:20261212T041017Z
 DTSTART;VALUE=DATE:20251205
 DTEND;VALUE=DATE:20251206
 SUMMARY:[Sin verificar] FERC publicó un aviso: Enmienda de capacidad de Ri
@@ -58,7 +58,7 @@ URL:https://www.federalregister.gov/documents/2025/12/05/2025-22118/rio-gra
 END:VEVENT
 BEGIN:VEVENT
 UID:ferc-2025-22118-deadline@who-decides
-DTSTAMP:20261211T042332Z
+DTSTAMP:20261212T041017Z
 DTSTART;VALUE=DATE:20251205
 DTEND;VALUE=DATE:20251206
 SUMMARY:[Sin verificar] Fecha límite para intervenir o protestar (fecha po
@@ -75,7 +75,7 @@ URL:https://www.federalregister.gov/documents/2025/12/05/2025-22118/rio-gra
 END:VEVENT
 BEGIN:VEVENT
 UID:ferc-2026-04865@who-decides
-DTSTAMP:20261211T042332Z
+DTSTAMP:20261212T041017Z
 DTSTART;VALUE=DATE:20260312
 DTEND;VALUE=DATE:20260313
 SUMMARY:[Sin verificar] FERC publicó un aviso: Ampliación Tren 6 de Rio G
@@ -92,7 +92,7 @@ URL:https://www.federalregister.gov/documents/2026/03/12/2026-04865/rio-gra
 END:VEVENT
 BEGIN:VEVENT
 UID:ferc-2026-05171-meeting@who-decides
-DTSTAMP:20261211T042332Z
+DTSTAMP:20261212T041017Z
 DTSTART;VALUE=DATE:20260319
 DTEND;VALUE=DATE:20260320
 SUMMARY:[Sin verificar] Reunión pública de FERC podría decidir sobre Gas
@@ -109,7 +109,7 @@ URL:https://www.federalregister.gov/documents/2026/03/17/2026-05171/sunshin
 END:VEVENT
 BEGIN:VEVENT
 UID:ferc-2026-04865-deadline@who-decides
-DTSTAMP:20261211T042332Z
+DTSTAMP:20261212T041017Z
 DTSTART;VALUE=DATE:20260408
 DTEND;VALUE=DATE:20260409
 SUMMARY:[Sin verificar] Fecha límite: Fecha límite para comentarios sobre
@@ -126,7 +126,7 @@ URL:https://www.federalregister.gov/documents/2026/03/12/2026-04865/rio-gra
 END:VEVENT
 BEGIN:VEVENT
 UID:ferc-2026-08707@who-decides
-DTSTAMP:20261211T042332Z
+DTSTAMP:20261212T041017Z
 DTSTART;VALUE=DATE:20260505
 DTEND;VALUE=DATE:20260506
 SUMMARY:[Sin verificar] FERC publicó un aviso: Terminal Rio Grande LNG / T
@@ -143,7 +143,7 @@ URL:https://www.federalregister.gov/documents/2026/05/05/2026-08707/rio-gra
 END:VEVENT
 BEGIN:VEVENT
 UID:ferc-2026-08707-deadline@who-decides
-DTSTAMP:20261211T042332Z
+DTSTAMP:20261212T041017Z
 DTSTART;VALUE=DATE:20260515
 DTEND;VALUE=DATE:20260516
 SUMMARY:[Sin verificar] Fecha límite: Fecha límite para comentar la solic
@@ -161,7 +161,7 @@ URL:https://www.federalregister.gov/documents/2026/05/05/2026-08707/rio-gra
 END:VEVENT
 BEGIN:VEVENT
 UID:ferc-2026-11880@who-decides
-DTSTAMP:20261211T042332Z
+DTSTAMP:20261212T041017Z
 DTSTART;VALUE=DATE:20260612
 DTEND;VALUE=DATE:20260613
 SUMMARY:[Sin verificar] FERC publicó un aviso: Ampliación Tren 6 de Rio G
@@ -178,7 +178,7 @@ URL:https://www.federalregister.gov/documents/2026/06/12/2026-11880/rio-gra
 END:VEVENT
 BEGIN:VEVENT
 UID:ferc-2026-11880-deadline@who-decides
-DTSTAMP:20261211T042332Z
+DTSTAMP:20261212T041017Z
 DTSTART;VALUE=DATE:20260630
 DTEND;VALUE=DATE:20260701
 SUMMARY:[Sin verificar] Fecha límite: Fecha límite para intervenir o prot
@@ -195,7 +195,7 @@ URL:https://www.federalregister.gov/documents/2026/06/12/2026-11880/rio-gra
 END:VEVENT
 BEGIN:VEVENT
 UID:ferc-2026-15695@who-decides
-DTSTAMP:20261211T042332Z
+DTSTAMP:20261212T041017Z
 DTSTART;VALUE=DATE:20260803
 DTEND;VALUE=DATE:20260804
 SUMMARY:[Sin verificar] FERC publicó un aviso: Ampliación Tren 6 de Rio G
@@ -212,7 +212,7 @@ URL:https://www.federalregister.gov/documents/2026/08/03/2026-15695/rio-gra
 END:VEVENT
 BEGIN:VEVENT
 UID:ferc-2026-16922@who-decides
-DTSTAMP:20261211T042332Z
+DTSTAMP:20261212T041017Z
 DTSTART;VALUE=DATE:20260819
 DTEND;VALUE=DATE:20260820
 SUMMARY:[Sin verificar] FERC publicó un aviso: Enmienda de capacidad de Ri
@@ -229,7 +229,7 @@ URL:https://www.federalregister.gov/documents/2026/08/19/2026-16922/rio-gra
 END:VEVENT
 BEGIN:VEVENT
 UID:ferc-2026-16922-environmental-assessment-due@who-decides
-DTSTAMP:20261211T042332Z
+DTSTAMP:20261212T041017Z
 DTSTART;VALUE=DATE:20260825
 DTEND;VALUE=DATE:20260826
 SUMMARY:[Sin verificar] Se publica la evaluación ambiental: Enmienda de ca
@@ -246,7 +246,7 @@ URL:https://www.federalregister.gov/documents/2026/08/19/2026-16922/rio-gra
 END:VEVENT
 BEGIN:VEVENT
 UID:ferc-2026-15695-deadline@who-decides
-DTSTAMP:20261211T042332Z
+DTSTAMP:20261212T041017Z
 DTSTART;VALUE=DATE:20260831
 DTEND;VALUE=DATE:20260901
 SUMMARY:[Sin verificar] Fecha límite: Fecha límite para comentarios sobre
@@ -263,7 +263,7 @@ URL:https://www.federalregister.gov/documents/2026/08/03/2026-15695/rio-gra
 END:VEVENT
 BEGIN:VEVENT
 UID:ferc-2026-17848@who-decides
-DTSTAMP:20261211T042332Z
+DTSTAMP:20261212T041017Z
 DTSTART;VALUE=DATE:20260901
 DTEND;VALUE=DATE:20260902
 SUMMARY:[Sin verificar] FERC publicó un aviso: Ampliación Tren 6 de Rio G
@@ -280,7 +280,7 @@ URL:https://www.federalregister.gov/documents/2026/09/01/2026-17848/rio-gra
 END:VEVENT
 BEGIN:VEVENT
 UID:ferc-2026-17848-deadline@who-decides
-DTSTAMP:20261211T042332Z
+DTSTAMP:20261212T041017Z
 DTSTART;VALUE=DATE:20260911
 DTEND;VALUE=DATE:20260912
 SUMMARY:[Sin verificar] Fecha límite: Fecha límite para comentarios sobre
@@ -297,7 +297,7 @@ URL:https://www.federalregister.gov/documents/2026/09/01/2026-17848/rio-gra
 END:VEVENT
 BEGIN:VEVENT
 UID:ferc-2026-16922-deadline-for-other-federal-agencies-deci@who-decides
-DTSTAMP:20261211T042332Z
+DTSTAMP:20261212T041017Z
 DTSTART;VALUE=DATE:20261123
 DTEND;VALUE=DATE:20261124
 SUMMARY:[Sin verificar] Fecha límite para las decisiones de otras agencias
@@ -314,7 +314,7 @@ URL:https://www.federalregister.gov/documents/2026/08/19/2026-16922/rio-gra
 END:VEVENT
 BEGIN:VEVENT
 UID:ferc-2026-15695-final-environmental-impact-statement-due@who-decides
-DTSTAMP:20261211T042332Z
+DTSTAMP:20261212T041017Z
 DTSTART;VALUE=DATE:20270625
 DTEND;VALUE=DATE:20270626
 SUMMARY:[Sin verificar] Se publica la declaración final de impacto ambient
@@ -331,7 +331,7 @@ URL:https://www.federalregister.gov/documents/2026/08/03/2026-15695/rio-gra
 END:VEVENT
 BEGIN:VEVENT
 UID:ferc-2026-15695-deadline-for-other-federal-agencies-deci@who-decides
-DTSTAMP:20261211T042332Z
+DTSTAMP:20261212T041017Z
 DTSTART;VALUE=DATE:20270923
 DTEND;VALUE=DATE:20270924
 SUMMARY:[Sin verificar] Fecha límite para las decisiones de otras agencias
